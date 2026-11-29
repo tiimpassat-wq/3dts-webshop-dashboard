@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T14:10:40.278Z",
+  "generated_at": "2026-11-29T14:13:13.664Z",
   "source": "Shopify Admin GraphQL productVariants.inventoryItem.unitCost",
   "required_scopes": [
     "read_products",
