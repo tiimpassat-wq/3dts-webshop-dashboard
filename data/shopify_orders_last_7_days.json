@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-29T14:13:12.784Z",
+  "generated_at": "2026-11-30T16:53:28.212Z",
   "period": "last_7_days",
-  "date_from": "2026-11-23",
-  "date_to_exclusive": "2026-11-30",
+  "date_from": "2026-11-24",
+  "date_to_exclusive": "2026-12-01",
   "timezone": "Europe/Amsterdam",
   "warnings": [],
   "totals": {
-    "order_count": 17,
-    "item_count": 19,
-    "total_order_amount": 363.31,
+    "order_count": 21,
+    "item_count": 26,
+    "total_order_amount": 492.74,
     "shipping_paid_by_customer": 9.3,
     "discount": 0
   },
@@ -458,7 +458,7 @@
       "total_order_amount": 40.98,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
         "Bol-C000LTX9NH"
@@ -566,7 +566,7 @@
       "total_order_amount": 14.65,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [],
       "landing_site": null,
       "referring_site": null,
@@ -599,7 +599,7 @@
       "total_order_amount": 20.49,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
         "Bol-C000LXFH9R"
@@ -618,6 +618,152 @@
           "quantity": 1,
           "product_sale_price": 20.49,
           "original_unit_price": 20.49,
+          "line_discount": 0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "order_number": "#3dts2030",
+      "date": "2026-11-29T21:14:26Z",
+      "channel_source": "bol",
+      "customer_country_code": "NL",
+      "customer_country": "Netherlands",
+      "shipping_paid_by_customer": 0,
+      "shipping_title": null,
+      "discount": 0,
+      "total_order_amount": 37.9,
+      "currency": "EUR",
+      "payment_status": "PAID",
+      "fulfillment_status": "UNFULFILLED",
+      "tags": [
+        "Bol",
+        "Bol-C000M1DXJP"
+      ],
+      "landing_site": null,
+      "referring_site": null,
+      "referral_code": null,
+      "line_items": [
+        {
+          "product_name": "Wandhouder - geschikt voor Bosch 4A fietsoplader - zwart - BPC3400",
+          "variant_id": "58800397255005",
+          "variant_gid": "gid://shopify/ProductVariant/58800397255005",
+          "sku": "Bosch4a-3DTS",
+          "barcode": "9503425233318",
+          "ean": "9503425233318",
+          "quantity": 2,
+          "product_sale_price": 18.95,
+          "original_unit_price": 18.95,
+          "line_discount": 0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "order_number": "#3dts2031",
+      "date": "2026-11-29T22:24:23Z",
+      "channel_source": "bol",
+      "customer_country_code": "NL",
+      "customer_country": "Netherlands",
+      "shipping_paid_by_customer": 0,
+      "shipping_title": null,
+      "discount": 0,
+      "total_order_amount": 37.9,
+      "currency": "EUR",
+      "payment_status": "PAID",
+      "fulfillment_status": "FULFILLED",
+      "tags": [
+        "Bol",
+        "Bol-C000M1KKKD"
+      ],
+      "landing_site": null,
+      "referring_site": null,
+      "referral_code": null,
+      "line_items": [
+        {
+          "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
+          "variant_id": "57512098234717",
+          "variant_gid": "gid://shopify/ProductVariant/57512098234717",
+          "sku": "dc18rc3dts.shop",
+          "barcode": "8721516390011",
+          "ean": "8721516390011",
+          "quantity": 2,
+          "product_sale_price": 18.95,
+          "original_unit_price": 18.95,
+          "line_discount": 0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "order_number": "#3dts2032",
+      "date": "2026-11-30T05:40:07Z",
+      "channel_source": "amazon",
+      "customer_country_code": "FR",
+      "customer_country": "France",
+      "shipping_paid_by_customer": 0,
+      "shipping_title": "Amazon Standard Business Order",
+      "discount": 0,
+      "total_order_amount": 22.65,
+      "currency": "EUR",
+      "payment_status": "PAID",
+      "fulfillment_status": "FULFILLED",
+      "tags": [
+        "A1S25ADMT138N3",
+        "Amazon",
+        "Amazon-FR",
+        "FBM"
+      ],
+      "landing_site": null,
+      "referring_site": null,
+      "referral_code": null,
+      "line_items": [
+        {
+          "product_name": "Support mural compatible avec chargeur double Makita DC18RD",
+          "variant_id": null,
+          "variant_gid": null,
+          "sku": "U0-INRG-KJHL",
+          "barcode": null,
+          "ean": null,
+          "quantity": 1,
+          "product_sale_price": 22.65,
+          "original_unit_price": 22.65,
+          "line_discount": 0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "order_number": "#3dts2033",
+      "date": "2026-11-30T16:44:25Z",
+      "channel_source": "bol",
+      "customer_country_code": "NL",
+      "customer_country": "Netherlands",
+      "shipping_paid_by_customer": 0,
+      "shipping_title": null,
+      "discount": 0,
+      "total_order_amount": 30.98,
+      "currency": "EUR",
+      "payment_status": "PAID",
+      "fulfillment_status": "UNFULFILLED",
+      "tags": [
+        "Bol",
+        "Bol-C000M30R5L"
+      ],
+      "landing_site": null,
+      "referring_site": null,
+      "referral_code": null,
+      "line_items": [
+        {
+          "product_name": "Wandbeugel geschikt voor Unifi U6 Pro - Wit",
+          "variant_id": "57415992607069",
+          "variant_gid": "gid://shopify/ProductVariant/57415992607069",
+          "sku": "3DTS-U6PRO",
+          "barcode": "8721516390127",
+          "ean": "8721516390127",
+          "quantity": 2,
+          "product_sale_price": 15.49,
+          "original_unit_price": 15.49,
           "line_discount": 0,
           "currency": "EUR"
         }

@@ -1,19 +1,12 @@
 {
-  "generated_at": "2026-11-29T14:13:27.935Z",
+  "generated_at": "2026-11-30T16:53:46.015Z",
   "actions": [
     {
       "type": "product controleren",
       "priority": "high",
-      "product_name": "Accuhouder - geschikt voor Bosch Professional 18V - 4 accu's - 4-voudig",
-      "sku": "3DTS-BP18V-4",
-      "reason": "Bol commissie ontbreekt voor order #3dts2026; winst kan te hoog lijken."
-    },
-    {
-      "type": "product controleren",
-      "priority": "high",
-      "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
-      "sku": "dc18rd3dts.shop",
-      "reason": "Bol commissie ontbreekt voor order #3dts2027; winst kan te hoog lijken."
+      "product_name": "Support mural compatible avec chargeur double Makita DC18RD",
+      "sku": "U0-INRG-KJHL",
+      "reason": "Kostprijs ontbreekt in Shopify Cost per item en config/product_costs.json; betrouwbare nettowinst telt deze order niet mee."
     },
     {
       "type": "product controleren",
@@ -23,6 +16,13 @@
       "reason": "Bol commissie ontbreekt voor order #3dts2029; winst kan te hoog lijken."
     },
     {
+      "type": "product controleren",
+      "priority": "high",
+      "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
+      "sku": "dc18rc3dts.shop",
+      "reason": "Bol commissie ontbreekt voor order #3dts2031; winst kan te hoog lijken."
+    },
+    {
       "type": "bundel maken",
       "priority": "medium",
       "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
@@ -39,6 +39,13 @@
     {
       "type": "bundel maken",
       "priority": "medium",
+      "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
+      "sku": "dc18rc3dts.shop",
+      "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
+    },
+    {
+      "type": "bundel maken",
+      "priority": "medium",
       "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
       "sku": "dc18rd3dts.shop",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
@@ -46,8 +53,8 @@
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Verstelbare wandbeugel voor UniFi U6-LR, U6-Lite en U7-Lite",
-      "sku": "Unifikant3DTS.shop",
+      "product_name": "Wandbeugel geschikt voor Unifi U6 Pro - Wit",
+      "sku": "3DTS-U6PRO",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     }
   ]

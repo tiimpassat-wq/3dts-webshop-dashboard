@@ -1,10 +1,9 @@
 # Ontbrekende Productkostprijzen
 
-Gegenereerd: 2026-11-29T14:13:27.936Z
+Gegenereerd: 2026-11-30T16:53:46.015Z
 
 Vul `config/product_costs.json` aan. Gebruik geen schatting als je de echte kostprijs nog niet weet.
 
 | SKU | EAN | Product | Aantal | Omzet | Status | Orders |
 | --- | --- | --- | ---: | ---: | --- | --- |
-
-Geen ontbrekende productkostprijzen gevonden.
+| U0-INRG-KJHL | - | Support mural compatible avec chargeur double Makita DC18RD | 1 | EUR 22.65 | missing | #3dts2032 |
