@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:53:46.015Z",
+  "generated_at": "2026-12-01T23:50:59.698Z",
   "actions": [
     {
       "type": "product controleren",
@@ -13,14 +13,7 @@
       "priority": "high",
       "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
       "sku": "3DTS-DSS501-GRA",
-      "reason": "Bol commissie ontbreekt voor order #3dts2029; winst kan te hoog lijken."
-    },
-    {
-      "type": "product controleren",
-      "priority": "high",
-      "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
-      "sku": "dc18rc3dts.shop",
-      "reason": "Bol commissie ontbreekt voor order #3dts2031; winst kan te hoog lijken."
+      "reason": "Bol commissie ontbreekt voor order #3dts2034; winst kan te hoog lijken."
     },
     {
       "type": "bundel maken",
