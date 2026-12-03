@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-01T23:50:50.775Z",
+  "generated_at": "2026-12-03T04:59:33.626Z",
   "period": "daily",
-  "date_from": "2026-12-01",
-  "date_to_exclusive": "2026-12-02",
+  "date_from": "2026-12-02",
+  "date_to_exclusive": "2026-12-03",
   "source": "bol.com Retailer API",
   "orders": [
     {
-      "bol_order_id": "C000M4KPM1",
-      "order_placed_at": "2026-12-01T12:36:36+01:00",
-      "customer_country_code": "NL",
+      "bol_order_id": "C000M61MRR",
+      "order_placed_at": "2026-12-02T06:35:38+01:00",
+      "customer_country_code": "BE",
       "pickup_point": false,
       "total_order_amount": 20.49,
       "total_commission": 3.19,
@@ -20,14 +20,14 @@
       ],
       "line_items": [
         {
-          "bol_order_item_id": "4042579768",
+          "bol_order_item_id": "4043241889",
           "ean": "8721516390691",
           "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
           "offer_id": "83f38fe8-6b9c-4d2e-ae39-522f5c37a04d",
           "offer_reference": "3DTS-DSS501-GRA",
           "sku": "3DTS-DSS501-GRA",
           "quantity": 1,
-          "quantity_shipped": 1,
+          "quantity_shipped": 0,
           "quantity_cancelled": 0,
           "unit_price": 20.49,
           "total_price": 20.49,
@@ -35,41 +35,7 @@
           "fulfilment_method": "FBR",
           "distribution_party": "RETAILER",
           "cancellation_request": false,
-          "latest_changed_at": "2026-12-01T20:40:21+01:00"
-        }
-      ]
-    },
-    {
-      "bol_order_id": "C000M4WL9H",
-      "order_placed_at": "2026-12-01T15:11:12+01:00",
-      "customer_country_code": "NL",
-      "pickup_point": false,
-      "total_order_amount": 19.95,
-      "total_commission": 3.53,
-      "eans": [
-        "8721516390059"
-      ],
-      "offer_references": [
-        "Bosch18Vgroen3DTS.shop"
-      ],
-      "line_items": [
-        {
-          "bol_order_item_id": "4042709268",
-          "ean": "8721516390059",
-          "product_name": "Accuhouder voor 3 accu’s - geschikt voor Bosch 18V Power For All",
-          "offer_id": "70852b5d-4e5d-4b3d-ab22-7dfb25a9f3a1",
-          "offer_reference": "Bosch18Vgroen3DTS.shop",
-          "sku": "Bosch18Vgroen3DTS.shop",
-          "quantity": 1,
-          "quantity_shipped": 0,
-          "quantity_cancelled": 0,
-          "unit_price": 19.95,
-          "total_price": 19.95,
-          "commission": 3.53,
-          "fulfilment_method": "FBR",
-          "distribution_party": "RETAILER",
-          "cancellation_request": false,
-          "latest_changed_at": "2026-12-01T15:11:49+01:00"
+          "latest_changed_at": "2026-12-02T06:35:45+01:00"
         }
       ]
     }
@@ -77,8 +43,8 @@
   "warnings": [],
   "credentials_configured": true,
   "totals": {
-    "order_count": 2,
-    "total_order_amount": 40.44,
-    "total_commission": 6.72
+    "order_count": 1,
+    "total_order_amount": 20.49,
+    "total_commission": 3.19
   }
 }
