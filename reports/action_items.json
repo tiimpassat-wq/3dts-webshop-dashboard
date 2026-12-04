@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T04:59:44.293Z",
+  "generated_at": "2026-12-04T05:56:32.158Z",
   "actions": [
     {
       "type": "product controleren",
@@ -13,20 +13,20 @@
       "priority": "high",
       "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
       "sku": "3DTS-DSS501-GRA",
-      "reason": "Bol commissie ontbreekt voor order #3dts2036; winst kan te hoog lijken."
+      "reason": "Bol commissie ontbreekt voor order #3dts2038; winst kan te hoog lijken."
     },
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Geleiderailadapter voor Makita DSS501 cirkelzaag",
+      "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
       "sku": "3DTS-DSS501-GRA",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
-      "sku": "dc18rc3dts.shop",
+      "product_name": "Accuhouder - geschikt voor Bosch Professional 18V - 4 accu's - 4-voudig",
+      "sku": "3DTS-BP18V-4",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
     {
@@ -46,8 +46,8 @@
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Accuhouder - geschikt voor Bosch Professional 18V - 4 accu's - 4-voudig",
-      "sku": "3DTS-BP18V-4",
+      "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
+      "sku": "dc18rc3dts.shop",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     }
   ]
