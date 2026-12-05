@@ -1,9 +1,9 @@
 # Ontbrekende Shopify Cost per item
 
-Gegenereerd: 2026-12-04T05:56:32.159Z
+Gegenereerd: 2026-12-05T14:20:16.352Z
 
 Alleen echte verkoopproducten staan hier. Pseudo-producten zoals verzendregels worden genegeerd.
 
 | SKU | EAN | Product | Aantal | Omzet | Huidige bron | Status | Orders |
 | --- | --- | --- | ---: | ---: | --- | --- | --- |
-| U0-INRG-KJHL | - | Support mural compatible avec chargeur double Makita DC18RD | 1 | EUR 22.65 | missing | missing | #3dts2032 |
+| U0-INRG-KJHL | 9509658425575 | Support mural compatible avec chargeur double Makita DC18RD | 1 | EUR 22.65 | product_costs_json | zero_cost | #3dts2032 |
