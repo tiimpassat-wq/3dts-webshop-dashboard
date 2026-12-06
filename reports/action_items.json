@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:20:16.351Z",
+  "generated_at": "2026-12-06T14:23:59.386Z",
   "actions": [
     {
       "type": "product controleren",
@@ -11,16 +11,9 @@
     {
       "type": "product controleren",
       "priority": "high",
-      "product_name": "Accuhouder - geschikt voor Bosch Professional 18V - 4 accu's - 4-voudig",
-      "sku": "3DTS-BP18V-4",
-      "reason": "Bol commissie ontbreekt voor order #3dts2047; winst kan te hoog lijken."
-    },
-    {
-      "type": "product controleren",
-      "priority": "high",
       "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
       "sku": "dc18rd3dts.shop",
-      "reason": "Bol commissie ontbreekt voor order #3dts2050; winst kan te hoog lijken."
+      "reason": "Bol commissie ontbreekt voor order #3dts2049; winst kan te hoog lijken."
     },
     {
       "type": "product controleren",
@@ -28,6 +21,13 @@
       "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
       "sku": "3DTS-DSS501-GRA",
       "reason": "Bol commissie ontbreekt voor order #3dts2051; winst kan te hoog lijken."
+    },
+    {
+      "type": "product controleren",
+      "priority": "high",
+      "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
+      "sku": "dc18rc3dts.shop",
+      "reason": "Bol commissie ontbreekt voor order #3dts2052; winst kan te hoog lijken."
     },
     {
       "type": "bundel maken",
@@ -46,15 +46,15 @@
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
-      "sku": "dc18rc3dts.shop",
+      "product_name": "Accuhouder - geschikt voor Bosch Professional 18V - 4 accu's - 4-voudig",
+      "sku": "3DTS-BP18V-4",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Accuhouder - geschikt voor Bosch Professional 18V - 4 accu's - 4-voudig",
-      "sku": "3DTS-BP18V-4",
+      "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
+      "sku": "dc18rc3dts.shop",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
     {

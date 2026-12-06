@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T14:20:02.008Z",
+  "generated_at": "2026-12-06T14:23:50.165Z",
   "period": "daily",
-  "date_from": "2026-12-04",
-  "date_to_exclusive": "2026-12-05",
+  "date_from": "2026-12-05",
+  "date_to_exclusive": "2026-12-06",
   "source_files": {
     "shopify": "shopify_orders_daily.json",
     "bol_raw": "bol_orders_raw_daily.json"
