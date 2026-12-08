@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-07T16:58:11.886Z",
+  "generated_at": "2026-12-08T16:42:06.109Z",
   "actions": [
     {
       "type": "campagne pauzeren",
       "priority": "high",
       "campaign": "Bol Sponsored Products",
-      "reason": "Bol Ads ROAS laatste 7 dagen is 0; controleer zoektermen en biedingen voordat budget omhoog gaat."
+      "reason": "Bol Ads ROAS laatste 7 dagen is 1.3998; controleer zoektermen en biedingen voordat budget omhoog gaat."
     },
     {
       "type": "product controleren",
