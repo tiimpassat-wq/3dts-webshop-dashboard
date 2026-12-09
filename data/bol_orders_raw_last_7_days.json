@@ -1,44 +1,10 @@
 {
-  "generated_at": "2026-12-08T16:41:53.873Z",
+  "generated_at": "2026-12-09T18:56:20.615Z",
   "period": "last_7_days",
-  "date_from": "2026-12-02",
-  "date_to_exclusive": "2026-12-09",
+  "date_from": "2026-12-03",
+  "date_to_exclusive": "2026-12-10",
   "source": "bol.com Retailer API",
   "orders": [
-    {
-      "bol_order_id": "C000M61MRR",
-      "order_placed_at": "2026-12-02T06:35:38+01:00",
-      "customer_country_code": "BE",
-      "pickup_point": false,
-      "total_order_amount": 20.49,
-      "total_commission": 3.19,
-      "eans": [
-        "8721516390691"
-      ],
-      "offer_references": [
-        "3DTS-DSS501-GRA"
-      ],
-      "line_items": [
-        {
-          "bol_order_item_id": "4043241889",
-          "ean": "8721516390691",
-          "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
-          "offer_id": "83f38fe8-6b9c-4d2e-ae39-522f5c37a04d",
-          "offer_reference": "3DTS-DSS501-GRA",
-          "sku": "3DTS-DSS501-GRA",
-          "quantity": 1,
-          "quantity_shipped": 1,
-          "quantity_cancelled": 0,
-          "unit_price": 20.49,
-          "total_price": 20.49,
-          "commission": 3.19,
-          "fulfilment_method": "FBR",
-          "distribution_party": "RETAILER",
-          "cancellation_request": false,
-          "latest_changed_at": "2026-12-03T19:03:45+01:00"
-        }
-      ]
-    },
     {
       "bol_order_id": "C000MC7XT8",
       "order_placed_at": "2026-12-04T17:49:03+01:00",
@@ -506,40 +472,6 @@
       ]
     },
     {
-      "bol_order_id": "C000MJLHK9",
-      "order_placed_at": "2026-12-07T18:18:31+01:00",
-      "customer_country_code": "NL",
-      "pickup_point": false,
-      "total_order_amount": 19.95,
-      "total_commission": 3.53,
-      "eans": [
-        "9509658425575"
-      ],
-      "offer_references": [
-        "U0-INRG-KJHL"
-      ],
-      "line_items": [
-        {
-          "bol_order_item_id": "4047051323",
-          "ean": "9509658425575",
-          "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
-          "offer_id": "d50f0199-3a3a-4761-9008-56332bff4cc4",
-          "offer_reference": "U0-INRG-KJHL",
-          "sku": "U0-INRG-KJHL",
-          "quantity": 1,
-          "quantity_shipped": 0,
-          "quantity_cancelled": 0,
-          "unit_price": 19.95,
-          "total_price": 19.95,
-          "commission": 3.53,
-          "fulfilment_method": "FBR",
-          "distribution_party": "RETAILER",
-          "cancellation_request": false,
-          "latest_changed_at": "2026-12-07T18:19:19+01:00"
-        }
-      ]
-    },
-    {
       "bol_order_id": "C000MKFC4F",
       "order_placed_at": "2026-12-08T08:19:23+01:00",
       "customer_country_code": "NL",
@@ -561,7 +493,7 @@
           "offer_reference": "3DTS-DSS501-GRA",
           "sku": "3DTS-DSS501-GRA",
           "quantity": 1,
-          "quantity_shipped": 0,
+          "quantity_shipped": 1,
           "quantity_cancelled": 0,
           "unit_price": 20.49,
           "total_price": 20.49,
@@ -569,7 +501,177 @@
           "fulfilment_method": "FBR",
           "distribution_party": "RETAILER",
           "cancellation_request": false,
-          "latest_changed_at": "2026-12-08T08:19:46+01:00"
+          "latest_changed_at": "2026-12-08T18:55:21+01:00"
+        }
+      ]
+    },
+    {
+      "bol_order_id": "C000MJLHK9",
+      "order_placed_at": "2026-12-07T18:18:31+01:00",
+      "customer_country_code": "NL",
+      "pickup_point": false,
+      "total_order_amount": 19.95,
+      "total_commission": 3.53,
+      "eans": [
+        "9509658425575"
+      ],
+      "offer_references": [
+        "U0-INRG-KJHL"
+      ],
+      "line_items": [
+        {
+          "bol_order_item_id": "4047051323",
+          "ean": "9509658425575",
+          "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
+          "offer_id": "d50f0199-3a3a-4761-9008-56332bff4cc4",
+          "offer_reference": "U0-INRG-KJHL",
+          "sku": "U0-INRG-KJHL",
+          "quantity": 1,
+          "quantity_shipped": 1,
+          "quantity_cancelled": 0,
+          "unit_price": 19.95,
+          "total_price": 19.95,
+          "commission": 3.53,
+          "fulfilment_method": "FBR",
+          "distribution_party": "RETAILER",
+          "cancellation_request": false,
+          "latest_changed_at": "2026-12-08T18:50:22+01:00"
+        }
+      ]
+    },
+    {
+      "bol_order_id": "C000MMTNC3",
+      "order_placed_at": "2026-12-09T14:19:09+01:00",
+      "customer_country_code": "NL",
+      "pickup_point": false,
+      "total_order_amount": 37.9,
+      "total_commission": 6.77,
+      "eans": [
+        "9509658425575"
+      ],
+      "offer_references": [
+        "U0-INRG-KJHL"
+      ],
+      "line_items": [
+        {
+          "bol_order_item_id": "4048512010",
+          "ean": "9509658425575",
+          "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
+          "offer_id": "d50f0199-3a3a-4761-9008-56332bff4cc4",
+          "offer_reference": "U0-INRG-KJHL",
+          "sku": "U0-INRG-KJHL",
+          "quantity": 2,
+          "quantity_shipped": 2,
+          "quantity_cancelled": 0,
+          "unit_price": 18.95,
+          "total_price": 37.9,
+          "commission": 6.77,
+          "fulfilment_method": "FBR",
+          "distribution_party": "RETAILER",
+          "cancellation_request": false,
+          "latest_changed_at": "2026-12-09T18:20:17+01:00"
+        }
+      ]
+    },
+    {
+      "bol_order_id": "C000MLWH3F",
+      "order_placed_at": "2026-12-08T21:30:11+01:00",
+      "customer_country_code": "NL",
+      "pickup_point": false,
+      "total_order_amount": 16.95,
+      "total_commission": 1.05,
+      "eans": [
+        "8721516390073"
+      ],
+      "offer_references": [
+        "Unifidesk3DTS.Shop"
+      ],
+      "line_items": [
+        {
+          "bol_order_item_id": "4048069775",
+          "ean": "8721516390073",
+          "product_name": "UniFi Access Point Standaard – Geschikt voor U6-LR, U6+, U7 Pro & AC-Pro – Bureau Houder",
+          "offer_id": "ddd73a94-13f5-48e6-bad7-a31adea896ec",
+          "offer_reference": "Unifidesk3DTS.Shop",
+          "sku": "Unifidesk3DTS.Shop",
+          "quantity": 1,
+          "quantity_shipped": 1,
+          "quantity_cancelled": 0,
+          "unit_price": 16.95,
+          "total_price": 16.95,
+          "commission": 1.05,
+          "fulfilment_method": "FBR",
+          "distribution_party": "RETAILER",
+          "cancellation_request": false,
+          "latest_changed_at": "2026-12-09T18:20:11+01:00"
+        }
+      ]
+    },
+    {
+      "bol_order_id": "C000MLF1NM",
+      "order_placed_at": "2026-12-08T18:18:35+01:00",
+      "customer_country_code": "NL",
+      "pickup_point": false,
+      "total_order_amount": 17.49,
+      "total_commission": 1.07,
+      "eans": [
+        "8721516390592"
+      ],
+      "offer_references": [
+        "Unifikant3DTS.shop"
+      ],
+      "line_items": [
+        {
+          "bol_order_item_id": "4047869565",
+          "ean": "8721516390592",
+          "product_name": "UniFi Access Point Wandbeugel – Kantelbaar / Verstelbare Mount – Geschikt voor UAP-AC-LR, U6-LR, U6-Lite en U7-Lite – Wit",
+          "offer_id": "3c22c742-be8a-44fe-b296-01c8a787c2b9",
+          "offer_reference": "Unifikant3DTS.shop",
+          "sku": "Unifikant3DTS.shop",
+          "quantity": 1,
+          "quantity_shipped": 1,
+          "quantity_cancelled": 0,
+          "unit_price": 17.49,
+          "total_price": 17.49,
+          "commission": 1.07,
+          "fulfilment_method": "FBR",
+          "distribution_party": "RETAILER",
+          "cancellation_request": false,
+          "latest_changed_at": "2026-12-09T16:50:32+01:00"
+        }
+      ]
+    },
+    {
+      "bol_order_id": "C000MLK97N",
+      "order_placed_at": "2026-12-08T19:25:33+01:00",
+      "customer_country_code": "NL",
+      "pickup_point": false,
+      "total_order_amount": 21.49,
+      "total_commission": 4.37,
+      "eans": [
+        "9501537169884"
+      ],
+      "offer_references": [
+        "3DTS"
+      ],
+      "line_items": [
+        {
+          "bol_order_item_id": "4047929771",
+          "ean": "9501537169884",
+          "product_name": "Accuhouder - geschikt voor Bosch Professional 18V - 4 accu's",
+          "offer_id": "9893575b-c8e4-4f32-b2e8-e26c4a8c2b86",
+          "offer_reference": "3DTS",
+          "sku": "3DTS",
+          "quantity": 1,
+          "quantity_shipped": 1,
+          "quantity_cancelled": 0,
+          "unit_price": 21.49,
+          "total_price": 21.49,
+          "commission": 4.37,
+          "fulfilment_method": "FBR",
+          "distribution_party": "RETAILER",
+          "cancellation_request": false,
+          "latest_changed_at": "2026-12-09T16:50:31+01:00"
         }
       ]
     }
@@ -577,8 +679,8 @@
   "warnings": [],
   "credentials_configured": true,
   "totals": {
-    "order_count": 17,
-    "total_order_amount": 417.73,
-    "total_commission": 72.05
+    "order_count": 20,
+    "total_order_amount": 491.07,
+    "total_commission": 82.12
   }
 }
