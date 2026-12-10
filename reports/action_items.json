@@ -1,52 +1,31 @@
 {
-  "generated_at": "2026-12-09T18:56:30.400Z",
+  "generated_at": "2026-12-10T20:52:07.584Z",
   "actions": [
-    {
-      "type": "product controleren",
-      "priority": "high",
-      "product_name": "UniFi Access Point Wandbeugel – Kantelbaar / Verstelbare Mount – Geschikt voor UAP-AC-LR, U6-LR, U6-Lite en U7-Lite – Wit",
-      "sku": "Unifikant3DTS.shop",
-      "reason": "Bol commissie ontbreekt voor order #3dts2064; winst kan te hoog lijken."
-    },
-    {
-      "type": "product controleren",
-      "priority": "high",
-      "product_name": "Accuhouder - geschikt voor Bosch Professional 18V - 4 accu's - 4-voudig",
-      "sku": "3DTS-BP18V-4",
-      "reason": "Bol commissie ontbreekt voor order #3dts2065; winst kan te hoog lijken."
-    },
-    {
-      "type": "product controleren",
-      "priority": "high",
-      "product_name": "UniFi Access Point Standaard – Geschikt voor U6-LR, U6+, U7 Pro & AC-Pro – Bureau Houder",
-      "sku": "Unifidesk3DTS.Shop",
-      "reason": "Bol commissie ontbreekt voor order #3dts2067; winst kan te hoog lijken."
-    },
     {
       "type": "product controleren",
       "priority": "high",
       "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
       "sku": "3DTS-DSS501-GRA",
-      "reason": "Bol commissie ontbreekt voor order #3dts2054; winst kan te hoog lijken."
+      "reason": "Bol commissie ontbreekt voor order #3dts2063; winst kan te hoog lijken."
     },
     {
       "type": "product controleren",
       "priority": "high",
-      "product_name": "Adaptateur pour rail de guidage 3DTS - Compatible avec Makita DSS501 - Noir",
-      "sku": "3DTS-DSS501-GRA",
-      "reason": "Bol commissie ontbreekt voor order #3dts2059; winst kan te hoog lijken."
+      "product_name": "Accuhouder geschikt voor Hilti Nuron 22V - Wandmontage",
+      "sku": "Hiltinuronaccu3dts.shop",
+      "reason": "Bol commissie ontbreekt voor order #3dts2072; winst kan te hoog lijken."
     },
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Support mural compatible avec chargeur double Makita DC18RD",
+      "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
       "sku": "dc18rd3dts.shop",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Geleiderailadapter voor Makita DSS501 cirkelzaag",
+      "product_name": "Guide rail adapter for Makita DSS501 | 3D-printed PETG saw accessory",
       "sku": "3DTS-DSS501-GRA",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
@@ -60,15 +39,15 @@
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Accuhouder - geschikt voor Bosch Professional 18V - 4 accu's - 4-voudig",
-      "sku": "3DTS-BP18V-4",
+      "product_name": "Accuhouder Hilti Nuron voor wandmontage",
+      "sku": "Hiltinuronaccu3dts.shop",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Accuhouder Hilti Nuron voor wandmontage",
-      "sku": "Hiltinuronaccu3dts.shop",
+      "product_name": "Accuhouder - geschikt voor Bosch Professional 18V - 4 accu's - 4-voudig",
+      "sku": "3DTS-BP18V-4",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     }
   ]
