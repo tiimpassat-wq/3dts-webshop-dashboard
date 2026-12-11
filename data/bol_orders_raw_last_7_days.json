@@ -1,44 +1,10 @@
 {
-  "generated_at": "2026-12-10T20:51:52.060Z",
+  "generated_at": "2026-12-11T21:56:44.380Z",
   "period": "last_7_days",
-  "date_from": "2026-12-04",
-  "date_to_exclusive": "2026-12-11",
+  "date_from": "2026-12-05",
+  "date_to_exclusive": "2026-12-12",
   "source": "bol.com Retailer API",
   "orders": [
-    {
-      "bol_order_id": "C000MC7XT8",
-      "order_placed_at": "2026-12-04T17:49:03+01:00",
-      "customer_country_code": "NL",
-      "pickup_point": false,
-      "total_order_amount": 21.49,
-      "total_commission": 4.37,
-      "eans": [
-        "9501537169884"
-      ],
-      "offer_references": [
-        "3DTS"
-      ],
-      "line_items": [
-        {
-          "bol_order_item_id": "4045118005",
-          "ean": "9501537169884",
-          "product_name": "Accuhouder - geschikt voor Bosch Professional 18V - 4 accu's",
-          "offer_id": "9893575b-c8e4-4f32-b2e8-e26c4a8c2b86",
-          "offer_reference": "3DTS",
-          "sku": "3DTS",
-          "quantity": 1,
-          "quantity_shipped": 1,
-          "quantity_cancelled": 0,
-          "unit_price": 21.49,
-          "total_price": 21.49,
-          "commission": 4.37,
-          "fulfilment_method": "FBR",
-          "distribution_party": "RETAILER",
-          "cancellation_request": false,
-          "latest_changed_at": "2026-12-05T09:50:22+01:00"
-        }
-      ]
-    },
     {
       "bol_order_id": "C000MF1CWW",
       "order_placed_at": "2026-12-06T08:39:18+01:00",
@@ -710,6 +676,72 @@
       ]
     },
     {
+      "bol_order_id": "C000MW504L",
+      "order_placed_at": "2026-12-11T21:43:17+01:00",
+      "customer_country_code": "NL",
+      "pickup_point": false,
+      "total_order_amount": 19.95,
+      "total_commission": 3.53,
+      "eans": [
+        "9509658425575"
+      ],
+      "offer_references": [
+        "U0-INRG-KJHL"
+      ],
+      "line_items": [
+        {
+          "bol_order_item_id": "4050439088",
+          "ean": "9509658425575",
+          "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
+          "offer_id": "d50f0199-3a3a-4761-9008-56332bff4cc4",
+          "offer_reference": "U0-INRG-KJHL",
+          "sku": "U0-INRG-KJHL",
+          "quantity": 1,
+          "quantity_shipped": 0,
+          "quantity_cancelled": 0,
+          "unit_price": 19.95,
+          "total_price": 19.95,
+          "commission": 3.53,
+          "fulfilment_method": "FBR",
+          "distribution_party": "RETAILER",
+          "cancellation_request": false,
+          "latest_changed_at": "2026-12-11T21:43:45+01:00"
+        }
+      ]
+    },
+    {
+      "bol_order_id": "C000MTK4D1",
+      "order_placed_at": "2026-12-11T15:51:16+01:00",
+      "customer_country_code": "BE",
+      "pickup_point": false,
+      "total_order_amount": 15.49,
+      "total_commission": 1.01,
+      "eans": [
+        "9502163482132"
+      ],
+      "offer_references": [],
+      "line_items": [
+        {
+          "bol_order_item_id": "4050188406",
+          "ean": "9502163482132",
+          "product_name": "Wandbeugel voor switch - geschikt voor Unifi USW Lite 8 & 16 POE",
+          "offer_id": "9452ecb2-fb08-40ca-9bac-5ecac48d376c",
+          "offer_reference": null,
+          "sku": null,
+          "quantity": 1,
+          "quantity_shipped": 0,
+          "quantity_cancelled": 0,
+          "unit_price": 15.49,
+          "total_price": 15.49,
+          "commission": 1.01,
+          "fulfilment_method": "FBR",
+          "distribution_party": "RETAILER",
+          "cancellation_request": false,
+          "latest_changed_at": "2026-12-11T15:51:46+01:00"
+        }
+      ]
+    },
+    {
       "bol_order_id": "C000MPLFH0",
       "order_placed_at": "2026-12-10T13:41:53+01:00",
       "customer_country_code": "NL",
@@ -731,7 +763,7 @@
           "offer_reference": "Hiltinuronaccu3dts.shop",
           "sku": "Hiltinuronaccu3dts.shop",
           "quantity": 1,
-          "quantity_shipped": 0,
+          "quantity_shipped": 1,
           "quantity_cancelled": 0,
           "unit_price": 28.95,
           "total_price": 28.95,
@@ -739,7 +771,7 @@
           "fulfilment_method": "FBR",
           "distribution_party": "RETAILER",
           "cancellation_request": false,
-          "latest_changed_at": "2026-12-10T13:42:15+01:00"
+          "latest_changed_at": "2026-12-11T15:25:28+01:00"
         }
       ]
     }
@@ -747,8 +779,8 @@
   "warnings": [],
   "credentials_configured": true,
   "totals": {
-    "order_count": 22,
-    "total_order_amount": 522.56,
-    "total_commission": 87.56
+    "order_count": 23,
+    "total_order_amount": 536.51,
+    "total_commission": 87.73
   }
 }

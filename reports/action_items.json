@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-10T20:52:07.584Z",
+  "generated_at": "2026-12-11T21:56:58.070Z",
   "actions": [
-    {
-      "type": "product controleren",
-      "priority": "high",
-      "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
-      "sku": "3DTS-DSS501-GRA",
-      "reason": "Bol commissie ontbreekt voor order #3dts2063; winst kan te hoog lijken."
-    },
     {
       "type": "product controleren",
       "priority": "high",
       "product_name": "Accuhouder geschikt voor Hilti Nuron 22V - Wandmontage",
       "sku": "Hiltinuronaccu3dts.shop",
       "reason": "Bol commissie ontbreekt voor order #3dts2072; winst kan te hoog lijken."
+    },
+    {
+      "type": "product controleren",
+      "priority": "high",
+      "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
+      "sku": "3DTS-DSS501-GRA",
+      "reason": "Bol commissie ontbreekt voor order #3dts2070; winst kan te hoog lijken."
     },
     {
       "type": "bundel maken",
@@ -25,7 +25,7 @@
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Guide rail adapter for Makita DSS501 | 3D-printed PETG saw accessory",
+      "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
       "sku": "3DTS-DSS501-GRA",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
@@ -34,20 +34,6 @@
       "priority": "medium",
       "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
       "sku": "dc18rc3dts.shop",
-      "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
-    },
-    {
-      "type": "bundel maken",
-      "priority": "medium",
-      "product_name": "Accuhouder Hilti Nuron voor wandmontage",
-      "sku": "Hiltinuronaccu3dts.shop",
-      "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
-    },
-    {
-      "type": "bundel maken",
-      "priority": "medium",
-      "product_name": "Accuhouder - geschikt voor Bosch Professional 18V - 4 accu's - 4-voudig",
-      "sku": "3DTS-BP18V-4",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     }
   ]
