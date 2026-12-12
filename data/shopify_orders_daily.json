@@ -1,57 +1,57 @@
 {
-  "generated_at": "2026-12-11T21:56:38.507Z",
+  "generated_at": "2026-12-12T20:42:50.273Z",
   "period": "daily",
-  "date_from": "2026-12-10",
-  "date_to_exclusive": "2026-12-11",
+  "date_from": "2026-12-11",
+  "date_to_exclusive": "2026-12-12",
   "timezone": "Europe/Amsterdam",
   "warnings": [],
   "totals": {
-    "order_count": 4,
-    "item_count": 8,
-    "total_order_amount": 156.34,
-    "shipping_paid_by_customer": 1.95,
+    "order_count": 2,
+    "item_count": 2,
+    "total_order_amount": 35.44,
+    "shipping_paid_by_customer": 0,
     "discount": 0
   },
   "orders": [
     {
-      "order_number": "#3dts2070",
-      "date": "2026-12-10T07:34:20Z",
+      "order_number": "#3dts2074",
+      "date": "2026-12-11T14:54:51Z",
       "channel_source": "bol",
-      "customer_country_code": "NL",
-      "customer_country": "Netherlands",
+      "customer_country_code": "BE",
+      "customer_country": "Belgium",
       "shipping_paid_by_customer": 0,
       "shipping_title": null,
       "discount": 0,
-      "total_order_amount": 20.49,
+      "total_order_amount": 15.49,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "FULFILLED",
+      "fulfillment_status": "UNFULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MP4DWC"
+        "Bol-C000MTK4D1"
       ],
       "landing_site": null,
       "referring_site": null,
       "referral_code": null,
       "line_items": [
         {
-          "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
-          "variant_id": "66045779870045",
-          "variant_gid": "gid://shopify/ProductVariant/66045779870045",
-          "sku": "3DTS-DSS501-GRA",
-          "barcode": "8721516390691",
-          "ean": "8721516390691",
+          "product_name": "Wandbeugel voor switch - geschikt voor Unifi USW Lite 8 & 16 POE",
+          "variant_id": "62781995286877",
+          "variant_gid": "gid://shopify/ProductVariant/62781995286877",
+          "sku": "627819952868_0CD6",
+          "barcode": "8721516390394",
+          "ean": "8721516390394",
           "quantity": 1,
-          "product_sale_price": 20.49,
-          "original_unit_price": 20.49,
+          "product_sale_price": 15.49,
+          "original_unit_price": 15.49,
           "line_discount": 0,
           "currency": "EUR"
         }
       ]
     },
     {
-      "order_number": "#3dts2071",
-      "date": "2026-12-10T10:19:22Z",
+      "order_number": "#3dts2075",
+      "date": "2026-12-11T20:44:20Z",
       "channel_source": "bol",
       "customer_country_code": "NL",
       "customer_country": "Netherlands",
@@ -61,99 +61,25 @@
       "total_order_amount": 19.95,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "FULFILLED",
+      "fulfillment_status": "UNFULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MPCD8M"
+        "Bol-C000MW504L"
       ],
       "landing_site": null,
       "referring_site": null,
       "referral_code": null,
       "line_items": [
         {
-          "product_name": "Accuhouder voor 3 accu’s - geschikt voor Bosch 18V Power For All - 3",
-          "variant_id": "57883475214685",
-          "variant_gid": "gid://shopify/ProductVariant/57883475214685",
-          "sku": "Bosch18Vgroen3DTS.shop",
-          "barcode": "08721516390059",
-          "ean": "08721516390059",
-          "quantity": 1,
-          "product_sale_price": 19.95,
-          "original_unit_price": 19.95,
-          "line_discount": 0,
-          "currency": "EUR"
-        }
-      ]
-    },
-    {
-      "order_number": "#3dts2072",
-      "date": "2026-12-10T12:44:22Z",
-      "channel_source": "bol",
-      "customer_country_code": "NL",
-      "customer_country": "Netherlands",
-      "shipping_paid_by_customer": 0,
-      "shipping_title": null,
-      "discount": 0,
-      "total_order_amount": 28.95,
-      "currency": "EUR",
-      "payment_status": "PAID",
-      "fulfillment_status": "FULFILLED",
-      "tags": [
-        "Bol",
-        "Bol-C000MPLFH0"
-      ],
-      "landing_site": null,
-      "referring_site": null,
-      "referral_code": null,
-      "line_items": [
-        {
-          "product_name": "Accuhouder geschikt voor Hilti Nuron 22V - Wandmontage",
-          "variant_id": "58706483183965",
-          "variant_gid": "gid://shopify/ProductVariant/58706483183965",
-          "sku": "Hiltinuronaccu3dts.shop",
-          "barcode": "08721516390066",
-          "ean": "08721516390066",
-          "quantity": 1,
-          "product_sale_price": 28.95,
-          "original_unit_price": 28.95,
-          "line_discount": 0,
-          "currency": "EUR"
-        }
-      ]
-    },
-    {
-      "order_number": "#3dts2073",
-      "date": "2026-12-10T18:39:54Z",
-      "channel_source": "amazon",
-      "customer_country_code": "BE",
-      "customer_country": "Belgium",
-      "shipping_paid_by_customer": 1.95,
-      "shipping_title": "Amazon Standard",
-      "discount": 0,
-      "total_order_amount": 86.95,
-      "currency": "EUR",
-      "payment_status": "PAID",
-      "fulfillment_status": "FULFILLED",
-      "tags": [
-        "A1S25ADMT138N3",
-        "Amazon",
-        "Amazon-NL",
-        "FBM"
-      ],
-      "landing_site": null,
-      "referring_site": null,
-      "referral_code": null,
-      "line_items": [
-        {
-          "product_name": "Wandhouder geschikt voor Makita DC18RD duo-oplader - PETG zwart",
+          "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
           "variant_id": "58085095440733",
           "variant_gid": "gid://shopify/ProductVariant/58085095440733",
           "sku": "dc18rd3dts.shop",
           "barcode": "8721516390004",
           "ean": "8721516390004",
-          "quantity": 5,
-          "product_sale_price": 17,
-          "original_unit_price": 17,
+          "quantity": 1,
+          "product_sale_price": 19.95,
+          "original_unit_price": 19.95,
           "line_discount": 0,
           "currency": "EUR"
         }
