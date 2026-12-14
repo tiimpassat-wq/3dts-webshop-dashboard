@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-13T19:54:47.234Z",
+  "generated_at": "2026-12-14T22:35:38.942Z",
   "actions": [
+    {
+      "type": "campagne pauzeren",
+      "priority": "high",
+      "campaign": "Bol Sponsored Products",
+      "reason": "Bol Ads ROAS laatste 7 dagen is 0; controleer zoektermen en biedingen voordat budget omhoog gaat."
+    },
     {
       "type": "product controleren",
       "priority": "high",
@@ -18,8 +24,15 @@
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Adaptateur pour rail de guidage 3DTS - Compatible avec Makita DSS501 - Noir",
+      "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
       "sku": "3DTS-DSS501-GRA",
+      "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
+    },
+    {
+      "type": "bundel maken",
+      "priority": "medium",
+      "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
+      "sku": "dc18rc3dts.shop",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
     {

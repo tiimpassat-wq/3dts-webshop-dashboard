@@ -1,105 +1,20 @@
 {
-  "generated_at": "2026-12-13T19:54:40.194Z",
+  "generated_at": "2026-12-14T22:35:28.613Z",
   "period": "daily",
-  "date_from": "2026-12-12",
-  "date_to_exclusive": "2026-12-13",
+  "date_from": "2026-12-13",
+  "date_to_exclusive": "2026-12-14",
   "source_files": {
     "shopify": "shopify_orders_daily.json",
     "bol_raw": "bol_orders_raw_daily.json"
   },
   "summary": {
-    "bol_orders": 2,
-    "matched_orders": 2,
+    "bol_orders": 0,
+    "matched_orders": 0,
     "missing_in_shopify": 0,
-    "total_bol_revenue": 48.47,
-    "total_bol_commission": 3.09
+    "total_bol_revenue": 0,
+    "total_bol_commission": 0
   },
   "warnings": [],
-  "matches": [
-    {
-      "match_status": "matched",
-      "match_method": "identifier_or_sku_tag_source",
-      "confidence": 0.95,
-      "shopify_order_number": "#3dts2076",
-      "shopify_order_date": "2026-12-12T09:59:08Z",
-      "shopify_total_order_amount": 32.98,
-      "channel": "bol.com",
-      "bol": {
-        "bol_order_id": "C000M8FFW2",
-        "order_placed_at": "2026-12-12T10:45:20+01:00",
-        "customer_country_code": "BE",
-        "pickup_point": false,
-        "total_order_amount": 32.98,
-        "total_commission": 2.08,
-        "eans": [
-          "9509139739962"
-        ],
-        "offer_references": [],
-        "line_items": [
-          {
-            "bol_order_item_id": "4050630314",
-            "ean": "9509139739962",
-            "product_name": "Wandhouder - Compatibel met UniFi U6 & U7 - Wandmontage Access Point",
-            "offer_id": "9702100d-d796-4b61-b975-cfedcc85088a",
-            "offer_reference": null,
-            "sku": null,
-            "quantity": 2,
-            "quantity_shipped": 2,
-            "quantity_cancelled": 0,
-            "unit_price": 16.49,
-            "total_price": 32.98,
-            "commission": 2.08,
-            "fulfilment_method": "FBR",
-            "distribution_party": "RETAILER",
-            "cancellation_request": false,
-            "latest_changed_at": "2026-12-12T22:06:09+01:00"
-          }
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "match_status": "matched",
-      "match_method": "identifier_or_sku_tag_source",
-      "confidence": 0.95,
-      "shopify_order_number": "#3dts2077",
-      "shopify_order_date": "2026-12-12T13:44:21Z",
-      "shopify_total_order_amount": 15.49,
-      "channel": "bol.com",
-      "bol": {
-        "bol_order_id": "C000MX1T7P",
-        "order_placed_at": "2026-12-12T14:41:45+01:00",
-        "customer_country_code": "NL",
-        "pickup_point": false,
-        "total_order_amount": 15.49,
-        "total_commission": 1.01,
-        "eans": [
-          "9502163482132"
-        ],
-        "offer_references": [],
-        "line_items": [
-          {
-            "bol_order_item_id": "4050822479",
-            "ean": "9502163482132",
-            "product_name": "Wandbeugel voor switch - geschikt voor Unifi USW Lite 8 & 16 POE",
-            "offer_id": "9452ecb2-fb08-40ca-9bac-5ecac48d376c",
-            "offer_reference": null,
-            "sku": null,
-            "quantity": 1,
-            "quantity_shipped": 0,
-            "quantity_cancelled": 0,
-            "unit_price": 15.49,
-            "total_price": 15.49,
-            "commission": 1.01,
-            "fulfilment_method": "FBR",
-            "distribution_party": "RETAILER",
-            "cancellation_request": false,
-            "latest_changed_at": "2026-12-12T14:42:17+01:00"
-          }
-        ]
-      },
-      "warnings": []
-    }
-  ],
+  "matches": [],
   "unmatched_bol_orders": []
 }
