@@ -1,6 +1,13 @@
 {
-  "generated_at": "2026-12-16T01:08:51.154Z",
+  "generated_at": "2026-12-16T15:57:53.171Z",
   "actions": [
+    {
+      "type": "product controleren",
+      "priority": "high",
+      "product_name": "Wandbeugel voor switch - geschikt voor Unifi USW Lite 8 & 16 POE",
+      "sku": "627819952868_0CD6",
+      "reason": "Bol commissie ontbreekt voor order #3dts2083; winst kan te hoog lijken."
+    },
     {
       "type": "product controleren",
       "priority": "high",
@@ -13,6 +20,13 @@
       "priority": "medium",
       "product_name": "Wandhouder geschikt voor Makita DC18RD duo-oplader - PETG zwart",
       "sku": "dc18rd3dts.shop",
+      "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
+    },
+    {
+      "type": "bundel maken",
+      "priority": "medium",
+      "product_name": "Accuhouder geschikt voor Hilti Nuron 22V - Wandmontage",
+      "sku": "Hiltinuronaccu3dts.shop",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
     {
@@ -34,13 +48,6 @@
       "priority": "medium",
       "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
       "sku": "dc18rc3dts.shop",
-      "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
-    },
-    {
-      "type": "bundel maken",
-      "priority": "medium",
-      "product_name": "Accuhouder Hikoki / Hitachi / Metabo 18V - Zwart / 3 voudig",
-      "sku": "57425463443805_Zwart3voudig5B086",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     }
   ]

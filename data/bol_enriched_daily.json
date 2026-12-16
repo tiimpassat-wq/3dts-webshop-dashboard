@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:08:45.185Z",
+  "generated_at": "2026-12-16T15:57:38.042Z",
   "period": "daily",
   "date_from": "2026-12-15",
   "date_to_exclusive": "2026-12-16",
@@ -8,11 +8,11 @@
     "bol_raw": "bol_orders_raw_daily.json"
   },
   "summary": {
-    "bol_orders": 2,
-    "matched_orders": 2,
+    "bol_orders": 1,
+    "matched_orders": 1,
     "missing_in_shopify": 0,
-    "total_bol_revenue": 35.98,
-    "total_bol_commission": 4.2
+    "total_bol_revenue": 20.49,
+    "total_bol_commission": 3.19
   },
   "warnings": [],
   "matches": [
@@ -55,48 +55,6 @@
             "distribution_party": "RETAILER",
             "cancellation_request": false,
             "latest_changed_at": "2026-12-15T22:52:46+01:00"
-          }
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "match_status": "matched",
-      "match_method": "identifier_or_sku_tag_source",
-      "confidence": 0.95,
-      "shopify_order_number": "#3dts2083",
-      "shopify_order_date": "2026-12-15T17:04:21Z",
-      "shopify_total_order_amount": 15.49,
-      "channel": "bol.com",
-      "bol": {
-        "bol_order_id": "C000N57WJ3",
-        "order_placed_at": "2026-12-15T18:03:00+01:00",
-        "customer_country_code": "NL",
-        "pickup_point": false,
-        "total_order_amount": 15.49,
-        "total_commission": 1.01,
-        "eans": [
-          "9502163482132"
-        ],
-        "offer_references": [],
-        "line_items": [
-          {
-            "bol_order_item_id": "4053658868",
-            "ean": "9502163482132",
-            "product_name": "Wandbeugel voor switch - geschikt voor Unifi USW Lite 8 & 16 POE",
-            "offer_id": "9452ecb2-fb08-40ca-9bac-5ecac48d376c",
-            "offer_reference": null,
-            "sku": null,
-            "quantity": 1,
-            "quantity_shipped": 0,
-            "quantity_cancelled": 0,
-            "unit_price": 15.49,
-            "total_price": 15.49,
-            "commission": 1.01,
-            "fulfilment_method": "FBR",
-            "distribution_party": "RETAILER",
-            "cancellation_request": false,
-            "latest_changed_at": "2026-12-15T18:03:15+01:00"
           }
         ]
       },

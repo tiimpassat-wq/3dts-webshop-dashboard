@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:08:42.669Z",
+  "generated_at": "2026-12-16T15:57:35.031Z",
   "period": "daily",
   "date_from": "2026-12-15",
   "date_to_exclusive": "2026-12-16",
@@ -38,45 +38,13 @@
           "latest_changed_at": "2026-12-15T22:52:46+01:00"
         }
       ]
-    },
-    {
-      "bol_order_id": "C000N57WJ3",
-      "order_placed_at": "2026-12-15T18:03:00+01:00",
-      "customer_country_code": "NL",
-      "pickup_point": false,
-      "total_order_amount": 15.49,
-      "total_commission": 1.01,
-      "eans": [
-        "9502163482132"
-      ],
-      "offer_references": [],
-      "line_items": [
-        {
-          "bol_order_item_id": "4053658868",
-          "ean": "9502163482132",
-          "product_name": "Wandbeugel voor switch - geschikt voor Unifi USW Lite 8 & 16 POE",
-          "offer_id": "9452ecb2-fb08-40ca-9bac-5ecac48d376c",
-          "offer_reference": null,
-          "sku": null,
-          "quantity": 1,
-          "quantity_shipped": 0,
-          "quantity_cancelled": 0,
-          "unit_price": 15.49,
-          "total_price": 15.49,
-          "commission": 1.01,
-          "fulfilment_method": "FBR",
-          "distribution_party": "RETAILER",
-          "cancellation_request": false,
-          "latest_changed_at": "2026-12-15T18:03:15+01:00"
-        }
-      ]
     }
   ],
   "warnings": [],
   "credentials_configured": true,
   "totals": {
-    "order_count": 2,
-    "total_order_amount": 35.98,
-    "total_commission": 4.2
+    "order_count": 1,
+    "total_order_amount": 20.49,
+    "total_commission": 3.19
   }
 }

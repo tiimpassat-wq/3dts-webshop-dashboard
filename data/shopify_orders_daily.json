@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:08:41.195Z",
+  "generated_at": "2026-12-16T15:57:32.880Z",
   "period": "daily",
   "date_from": "2026-12-15",
   "date_to_exclusive": "2026-12-16",
@@ -25,7 +25,7 @@
       "total_order_amount": 15.49,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
         "Bol-C000N57WJ3"
@@ -61,7 +61,7 @@
       "total_order_amount": 14.65,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [],
       "landing_site": "https://3dts.shop/products/geleiderailadapter-makita-dss501-cirkelzaag",
       "referring_site": null,

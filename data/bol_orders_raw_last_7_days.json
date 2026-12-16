@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:08:45.502Z",
+  "generated_at": "2026-12-16T15:57:38.910Z",
   "period": "last_7_days",
   "date_from": "2026-12-10",
   "date_to_exclusive": "2026-12-17",
@@ -206,40 +206,6 @@
       ]
     },
     {
-      "bol_order_id": "C000N3CK1K",
-      "order_placed_at": "2026-12-14T19:34:19+01:00",
-      "customer_country_code": "NL",
-      "pickup_point": false,
-      "total_order_amount": 19.95,
-      "total_commission": 3.53,
-      "eans": [
-        "9509192768565"
-      ],
-      "offer_references": [
-        "3DTS"
-      ],
-      "line_items": [
-        {
-          "bol_order_item_id": "4052792113",
-          "ean": "9509192768565",
-          "product_name": "Accuhouder geschikt voor Parkside 20V - Wandmontage (4 Accu's)",
-          "offer_id": "5f048402-ef70-4c43-81e0-66b97a46e8db",
-          "offer_reference": "3DTS",
-          "sku": "3DTS",
-          "quantity": 1,
-          "quantity_shipped": 0,
-          "quantity_cancelled": 0,
-          "unit_price": 19.95,
-          "total_price": 19.95,
-          "commission": 3.53,
-          "fulfilment_method": "FBR",
-          "distribution_party": "RETAILER",
-          "cancellation_request": false,
-          "latest_changed_at": "2026-12-14T19:35:50+01:00"
-        }
-      ]
-    },
-    {
       "bol_order_id": "C000N2P377",
       "order_placed_at": "2026-12-14T14:41:27+01:00",
       "customer_country_code": "NL",
@@ -440,6 +406,40 @@
       ]
     },
     {
+      "bol_order_id": "C000N3CK1K",
+      "order_placed_at": "2026-12-14T19:34:19+01:00",
+      "customer_country_code": "NL",
+      "pickup_point": false,
+      "total_order_amount": 19.95,
+      "total_commission": 3.53,
+      "eans": [
+        "9509192768565"
+      ],
+      "offer_references": [
+        "3DTS"
+      ],
+      "line_items": [
+        {
+          "bol_order_item_id": "4052792113",
+          "ean": "9509192768565",
+          "product_name": "Accuhouder geschikt voor Parkside 20V - Wandmontage (4 Accu's)",
+          "offer_id": "5f048402-ef70-4c43-81e0-66b97a46e8db",
+          "offer_reference": "3DTS",
+          "sku": "3DTS",
+          "quantity": 1,
+          "quantity_shipped": 1,
+          "quantity_cancelled": 0,
+          "unit_price": 19.95,
+          "total_price": 19.95,
+          "commission": 3.53,
+          "fulfilment_method": "FBR",
+          "distribution_party": "RETAILER",
+          "cancellation_request": false,
+          "latest_changed_at": "2026-12-16T16:55:36+01:00"
+        }
+      ]
+    },
+    {
       "bol_order_id": "C000N57WJ3",
       "order_placed_at": "2026-12-15T18:03:00+01:00",
       "customer_country_code": "NL",
@@ -459,7 +459,7 @@
           "offer_reference": null,
           "sku": null,
           "quantity": 1,
-          "quantity_shipped": 0,
+          "quantity_shipped": 1,
           "quantity_cancelled": 0,
           "unit_price": 15.49,
           "total_price": 15.49,
@@ -467,7 +467,75 @@
           "fulfilment_method": "FBR",
           "distribution_party": "RETAILER",
           "cancellation_request": false,
-          "latest_changed_at": "2026-12-15T18:03:15+01:00"
+          "latest_changed_at": "2026-12-16T16:55:30+01:00"
+        }
+      ]
+    },
+    {
+      "bol_order_id": "C000N775K6",
+      "order_placed_at": "2026-12-16T16:40:01+01:00",
+      "customer_country_code": "NL",
+      "pickup_point": false,
+      "total_order_amount": 19.95,
+      "total_commission": 3.53,
+      "eans": [
+        "9509658425575"
+      ],
+      "offer_references": [
+        "U0-INRG-KJHL"
+      ],
+      "line_items": [
+        {
+          "bol_order_item_id": "4054557772",
+          "ean": "9509658425575",
+          "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
+          "offer_id": "d50f0199-3a3a-4761-9008-56332bff4cc4",
+          "offer_reference": "U0-INRG-KJHL",
+          "sku": "U0-INRG-KJHL",
+          "quantity": 1,
+          "quantity_shipped": 0,
+          "quantity_cancelled": 0,
+          "unit_price": 19.95,
+          "total_price": 19.95,
+          "commission": 3.53,
+          "fulfilment_method": "FBR",
+          "distribution_party": "RETAILER",
+          "cancellation_request": false,
+          "latest_changed_at": "2026-12-16T16:40:18+01:00"
+        }
+      ]
+    },
+    {
+      "bol_order_id": "C000N6NHPW",
+      "order_placed_at": "2026-12-16T12:21:16+01:00",
+      "customer_country_code": "NL",
+      "pickup_point": false,
+      "total_order_amount": 50.98,
+      "total_commission": 9.95,
+      "eans": [
+        "9503764519746"
+      ],
+      "offer_references": [
+        "Hiltinuronaccu3dts.shop"
+      ],
+      "line_items": [
+        {
+          "bol_order_item_id": "4054325992",
+          "ean": "9503764519746",
+          "product_name": "Accuhouder geschikt voor Hilti Nuron 22V - Wandmontage",
+          "offer_id": "46a9ea81-bcbb-4ab4-82e0-93c3607908ec",
+          "offer_reference": "Hiltinuronaccu3dts.shop",
+          "sku": "Hiltinuronaccu3dts.shop",
+          "quantity": 2,
+          "quantity_shipped": 0,
+          "quantity_cancelled": 2,
+          "unit_price": 25.49,
+          "total_price": 50.98,
+          "commission": 9.95,
+          "fulfilment_method": "FBR",
+          "distribution_party": "RETAILER",
+          "cancellation_request": true,
+          "latest_changed_at": "2026-12-16T12:33:05+01:00"
         }
       ]
     }
@@ -475,8 +543,8 @@
   "warnings": [],
   "credentials_configured": true,
   "totals": {
-    "order_count": 14,
-    "total_order_amount": 309.6,
-    "total_commission": 45.09
+    "order_count": 16,
+    "total_order_amount": 380.53,
+    "total_commission": 58.57
   }
 }
