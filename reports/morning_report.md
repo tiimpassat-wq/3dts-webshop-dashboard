@@ -1,24 +1,26 @@
 # 3DTS Morning Report
 
-Gegenereerd: 2026-12-14T22:35:38.942Z
+Gegenereerd: 2026-12-16T01:08:51.154Z
 
 ## Samenvatting gisteren
 
-- Omzet gisteren: EUR 20.49
-- Betrouwbare nettowinst gisteren: EUR 5.59
+- Omzet gisteren: EUR 80.23
+- Betrouwbare nettowinst gisteren: EUR 36.70
 - Geschatte/onvolledige nettowinst gisteren: EUR 0.00
-- Totale nettowinstindicatie gisteren: EUR 5.59
-- Orders gisteren: 1
-- Orders met betrouwbare kostprijs gisteren: 1
-- Orders met Shopify kostprijs gisteren: 1
+- Totale nettowinstindicatie gisteren: EUR 36.70
+- Orders gisteren: 4
+- Orders met betrouwbare kostprijs gisteren: 4
+- Orders met Shopify kostprijs gisteren: 4
 - Orders met fallback kostprijs gisteren: 0
 - Orders met ontbrekende kostprijs gisteren: 0
 - Winststatus gisteren: betrouwbaar
-- Gemiddelde winst per order: EUR 5.59
+- Gemiddelde winst per order: EUR 9.18
 
 ## Top 5 winstgevende producten (indicatief)
 
-- 3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart (3DTS-DSS501-GRA): EUR 5.59 nettowinst, 27.28% marge
+- Accuhouder Hikoki / Hitachi / Metabo 18V - Zwart / 3 voudig (57425463443805_Zwart3voudig5B086): EUR 15.96 nettowinst, 70.95% marge
+- Geleiderailadapter voor Makita DSS501 cirkelzaag (3DTS-DSS501-GRA): EUR 7.98 nettowinst, 26.16% marge
+- Wandbeugel voor switch - geschikt voor Unifi USW Lite 8 & 16 POE (627819952868_0CD6): EUR 7.88 nettowinst, 50.87% marge
 
 ## Producten met lage marge (indicatief)
 
@@ -26,28 +28,28 @@ Gegenereerd: 2026-12-14T22:35:38.942Z
 
 ## Shopify vs Google Ads
 
-- Shopify omzet gisteren: EUR 20.49
-- Shopify direct omzet gisteren: EUR 0.00
+- Shopify omzet gisteren: EUR 80.23
+- Shopify direct omzet gisteren: EUR 29.60
 - Google Ads kosten gisteren: EUR 0.00
 - Google Ads ROAS gisteren: onbekend
-- Laatste 7 dagen omzet: EUR 505.65
+- Laatste 7 dagen omzet: EUR 443.96
 - Laatste 7 dagen Google Ads kosten: EUR 0.00
-- Laatste 7 dagen betrouwbare nettowinst: EUR 203.81
+- Laatste 7 dagen betrouwbare nettowinst: EUR 186.58
 - Laatste 7 dagen geschatte/onvolledige nettowinst: EUR 0.00
 
 ## Bol.com
 
-- Bol omzet gisteren: EUR 20.49
-- Bol winst gisteren: EUR 5.59
-- Bol commissie gisteren: EUR 0.00
-- Bol Ads kosten gisteren: EUR 3.55
-- Winst na Bol Ads gisteren: EUR 5.59
-- Bol omzet laatste 7 dagen: EUR 405.75
-- Bol winst laatste 7 dagen: EUR 139.80
-- Bol commissie laatste 7 dagen: EUR 52.97
-- Bol Ads kosten laatste 7 dagen: EUR 14.17
-- Bol Ads ROAS laatste 7 dagen: 0
-- Bol orders gematcht laatste 7 dagen: 16
+- Bol omzet gisteren: EUR 50.63
+- Bol winst gisteren: EUR 15.70
+- Bol commissie gisteren: EUR 4.20
+- Bol Ads kosten gisteren: EUR 2.06
+- Winst na Bol Ads gisteren: EUR 15.70
+- Bol omzet laatste 7 dagen: EUR 312.76
+- Bol winst laatste 7 dagen: EUR 104.92
+- Bol commissie laatste 7 dagen: EUR 40.72
+- Bol Ads kosten laatste 7 dagen: EUR 13.83
+- Bol Ads ROAS laatste 7 dagen: 3.457
+- Bol orders gematcht laatste 7 dagen: 13
 - Bol orders niet in Shopify gevonden laatste 7 dagen: 1
 
 ## AI-adviezen
@@ -55,7 +57,6 @@ Gegenereerd: 2026-12-14T22:35:38.942Z
 - Verzendkosten liggen hoger dan wat klanten betalen; verhoog gratis-verzending drempel of bundel producten.
 - Er zijn bol-orders die niet in Shopify gematcht zijn; controleer Market Sync voordat omzet dubbel of juist niet wordt meegenomen.
 - Voor sommige bol-orders ontbreekt commissie; voeg EAN/referentie goed toe of controleer bol Retailer API toegang.
-- Bol Sponsored Products kost relatief veel; verlaag biedingen of pauzeer campagnes met lage marge.
 
 ## Datakwaliteit
 
