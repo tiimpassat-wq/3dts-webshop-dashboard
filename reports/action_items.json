@@ -1,13 +1,6 @@
 {
-  "generated_at": "2026-12-16T15:57:53.171Z",
+  "generated_at": "2026-12-17T11:39:57.881Z",
   "actions": [
-    {
-      "type": "product controleren",
-      "priority": "high",
-      "product_name": "Wandbeugel voor switch - geschikt voor Unifi USW Lite 8 & 16 POE",
-      "sku": "627819952868_0CD6",
-      "reason": "Bol commissie ontbreekt voor order #3dts2083; winst kan te hoog lijken."
-    },
     {
       "type": "product controleren",
       "priority": "high",
@@ -18,8 +11,8 @@
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Wandhouder geschikt voor Makita DC18RD duo-oplader - PETG zwart",
-      "sku": "dc18rd3dts.shop",
+      "product_name": "Geleiderailadapter voor Makita DSS501 cirkelzaag",
+      "sku": "3DTS-DSS501-GRA",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
     {
@@ -27,13 +20,6 @@
       "priority": "medium",
       "product_name": "Accuhouder geschikt voor Hilti Nuron 22V - Wandmontage",
       "sku": "Hiltinuronaccu3dts.shop",
-      "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
-    },
-    {
-      "type": "bundel maken",
-      "priority": "medium",
-      "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
-      "sku": "3DTS-DSS501-GRA",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
     {
@@ -48,6 +34,13 @@
       "priority": "medium",
       "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
       "sku": "dc18rc3dts.shop",
+      "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
+    },
+    {
+      "type": "bundel maken",
+      "priority": "medium",
+      "product_name": "Wandhouder - Compatibel met UniFi U6 & U7 - Wandmontage Access Point",
+      "sku": "574402509868_74BE",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     }
   ]

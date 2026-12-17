@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:57:34.211Z",
+  "generated_at": "2026-12-17T11:39:42.490Z",
   "source": "Shopify Admin GraphQL productVariants.inventoryItem.unitCost",
   "required_scopes": [
     "read_products",
@@ -9,8 +9,8 @@
   "warnings": [],
   "totals": {
     "variants": 87,
-    "with_unit_cost": 74,
-    "missing_unit_cost": 13
+    "with_unit_cost": 80,
+    "missing_unit_cost": 7
   },
   "variants": [
     {
@@ -24,7 +24,7 @@
       "product_title": "Wandbeugel voor UniFi AC Pro / U6 Pro",
       "variant_title": "Wit",
       "verkoopprijs": 9.5,
-      "unit_cost_amount": 3.53,
+      "unit_cost_amount": 3.16,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -38,8 +38,8 @@
       "ean": "08721516390035",
       "product_title": "Machinehouder Makita 18V LXT voor wandmontage",
       "variant_title": "Zwart",
-      "verkoopprijs": 8.95,
-      "unit_cost_amount": 3.48,
+      "verkoopprijs": 9.5,
+      "unit_cost_amount": 3.98,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -53,8 +53,8 @@
       "ean": "8721516390134",
       "product_title": "Accuhouder Hikoki / Hitachi / Metabo 18V",
       "variant_title": "Zwart / 2 voudig",
-      "verkoopprijs": 6,
-      "unit_cost_amount": 1,
+      "verkoopprijs": 8.95,
+      "unit_cost_amount": 3.52,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -84,7 +84,7 @@
       "product_title": "Wandhouder UniFi U6 / U7 Access Points",
       "variant_title": "Default Title",
       "verkoopprijs": 10.95,
-      "unit_cost_amount": 4.47,
+      "unit_cost_amount": 3.92,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -99,7 +99,7 @@
       "product_title": "Wandhouder voor Makita DC18RC oplader",
       "variant_title": "Default Title",
       "verkoopprijs": 9.95,
-      "unit_cost_amount": 3.87,
+      "unit_cost_amount": 3.45,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -128,8 +128,8 @@
       "ean": "9504277995188",
       "product_title": "Accuhouder Milwaukee M18",
       "variant_title": "Default Title",
-      "verkoopprijs": 7.95,
-      "unit_cost_amount": 4,
+      "verkoopprijs": 12.6,
+      "unit_cost_amount": 6.71,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -143,10 +143,10 @@
       "ean": "8721516390509",
       "product_title": "Accuhouder Makita 12V CXT – 1 tot 4 accu’s",
       "variant_title": "3-voudig",
-      "verkoopprijs": 6.95,
-      "unit_cost_amount": 0,
-      "unit_cost_currency_code": null,
-      "has_unit_cost": false
+      "verkoopprijs": 7.85,
+      "unit_cost_amount": 2.51,
+      "unit_cost_currency_code": "EUR",
+      "has_unit_cost": true
     },
     {
       "product_id": "15419918319965",
@@ -159,7 +159,7 @@
       "product_title": "Accuhouder Makita 12V CXT – 1 tot 4 accu’s",
       "variant_title": "4-voudig",
       "verkoopprijs": 8.95,
-      "unit_cost_amount": 2.91,
+      "unit_cost_amount": 3.15,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -173,8 +173,8 @@
       "ean": "8721516390523",
       "product_title": "Accuhouder Makita 12V CXT – 1 tot 4 accu’s",
       "variant_title": "2-voudig",
-      "verkoopprijs": 4.95,
-      "unit_cost_amount": 2.5,
+      "verkoopprijs": 7.7,
+      "unit_cost_amount": 2.4,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -188,8 +188,8 @@
       "ean": "8721516390530",
       "product_title": "Accuhouder Makita 12V CXT – 1 tot 4 accu’s",
       "variant_title": "1-voudig",
-      "verkoopprijs": 5.95,
-      "unit_cost_amount": 0.5,
+      "verkoopprijs": 7.6,
+      "unit_cost_amount": 2.29,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -249,7 +249,7 @@
       "product_title": "Wandbeugel UniFi AC Lite / nanoHD / AC LR / U6 Lite",
       "variant_title": "Default Title",
       "verkoopprijs": 8.95,
-      "unit_cost_amount": 2.6,
+      "unit_cost_amount": 2.45,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -264,7 +264,7 @@
       "product_title": "Accuhouder Makita 18V LXT – 3- of 4-voudig",
       "variant_title": "3-voudig",
       "verkoopprijs": 9.75,
-      "unit_cost_amount": 4.08,
+      "unit_cost_amount": 3.86,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -278,8 +278,8 @@
       "ean": "8721516390097",
       "product_title": "Accuhouder Makita 18V LXT – 3- of 4-voudig",
       "variant_title": "4-voudig",
-      "verkoopprijs": 12.5,
-      "unit_cost_amount": 6.33,
+      "verkoopprijs": 13.9,
+      "unit_cost_amount": 7.97,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -294,7 +294,7 @@
       "product_title": "Accuhouder Bosch Power For All 18V – 3-voudig",
       "variant_title": "3",
       "verkoopprijs": 10.95,
-      "unit_cost_amount": 3.61,
+      "unit_cost_amount": 3.47,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -309,7 +309,7 @@
       "product_title": "Accuhouder Bosch Professional 18V – 2- of 4-voudig",
       "variant_title": "4-voudig",
       "verkoopprijs": 11.95,
-      "unit_cost_amount": 5,
+      "unit_cost_amount": 4.14,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -369,7 +369,7 @@
       "product_title": "Wandhouder voor Makita DC18RD duo oplader",
       "variant_title": "Default Title",
       "verkoopprijs": 11.95,
-      "unit_cost_amount": 4.3,
+      "unit_cost_amount": 3.76,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -384,7 +384,7 @@
       "product_title": "Accuhouder CAS-accusysteem voor wandmontage",
       "variant_title": "Default Title",
       "verkoopprijs": 11.95,
-      "unit_cost_amount": 5.27,
+      "unit_cost_amount": 5.61,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -429,7 +429,7 @@
       "product_title": "Wandmontagebeugel voor UniFi UAP AC Pro",
       "variant_title": "Default Title",
       "verkoopprijs": 9.95,
-      "unit_cost_amount": 3.07,
+      "unit_cost_amount": 3.12,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -444,7 +444,7 @@
       "product_title": "Accuhouder voor DeWalt accu’s – wandmontage",
       "variant_title": "Default Title",
       "verkoopprijs": 11.95,
-      "unit_cost_amount": 5.61,
+      "unit_cost_amount": 5.18,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -459,7 +459,7 @@
       "product_title": "Accuhouder Einhell Power X-Change voor wandmontage",
       "variant_title": "Default Title",
       "verkoopprijs": 8.95,
-      "unit_cost_amount": 5,
+      "unit_cost_amount": 2.94,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -489,7 +489,7 @@
       "product_title": "Accuhouder Hilti Nuron voor wandmontage",
       "variant_title": "Default Title",
       "verkoopprijs": 18.95,
-      "unit_cost_amount": 11.51,
+      "unit_cost_amount": 10.22,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -503,8 +503,8 @@
       "ean": "8721516390233",
       "product_title": "Wandhouder Makita multitool – DTM51 / DTM52",
       "variant_title": "DTM52",
-      "verkoopprijs": 8,
-      "unit_cost_amount": 5,
+      "verkoopprijs": 8.2,
+      "unit_cost_amount": 2.83,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -518,8 +518,8 @@
       "ean": "8721516390240",
       "product_title": "Wandhouder Makita multitool – DTM51 / DTM52",
       "variant_title": "DTM51",
-      "verkoopprijs": 8,
-      "unit_cost_amount": 0.5,
+      "verkoopprijs": 9.3,
+      "unit_cost_amount": 3.79,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -534,7 +534,7 @@
       "product_title": "Machinehouder Hilti Nuron voor wandmontage",
       "variant_title": "Default Title",
       "verkoopprijs": 8.5,
-      "unit_cost_amount": 3.63,
+      "unit_cost_amount": 2.86,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -549,7 +549,7 @@
       "product_title": "Wandhouder Bosch 4A fietsoplader – BPC3400 / BPC3403",
       "variant_title": "BPC3400",
       "verkoopprijs": 12.95,
-      "unit_cost_amount": 5.35,
+      "unit_cost_amount": 4.52,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -578,8 +578,8 @@
       "ean": "8721516390271",
       "product_title": "Accuhouder Panasonic 18V / 14,4V voor wandmontage",
       "variant_title": "18V",
-      "verkoopprijs": 5.95,
-      "unit_cost_amount": 1,
+      "verkoopprijs": 8.45,
+      "unit_cost_amount": 3.04,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -593,8 +593,8 @@
       "ean": "8721516390318",
       "product_title": "Accuhouder Panasonic 18V / 14,4V voor wandmontage",
       "variant_title": "14.4V",
-      "verkoopprijs": 4.95,
-      "unit_cost_amount": 1,
+      "verkoopprijs": 8.4,
+      "unit_cost_amount": 2.98,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -623,8 +623,8 @@
       "ean": "8721516390325",
       "product_title": "Machinehouder Bosch 12V – recht of schuin",
       "variant_title": "Recht",
-      "verkoopprijs": 9,
-      "unit_cost_amount": 3.11,
+      "verkoopprijs": 9.85,
+      "unit_cost_amount": 4.3,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -638,8 +638,8 @@
       "ean": "8721516390332",
       "product_title": "Machinehouder Bosch 12V – recht of schuin",
       "variant_title": "Schuin",
-      "verkoopprijs": 11,
-      "unit_cost_amount": 3.2,
+      "verkoopprijs": 15.8,
+      "unit_cost_amount": 9.74,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -653,10 +653,10 @@
       "ean": "8721516390349",
       "product_title": "Wandhouder Bosch GWS 12V met schijvenopbergvak",
       "variant_title": "Default Title",
-      "verkoopprijs": 7,
-      "unit_cost_amount": 0,
-      "unit_cost_currency_code": null,
-      "has_unit_cost": false
+      "verkoopprijs": 10.4,
+      "unit_cost_amount": 4.8,
+      "unit_cost_currency_code": "EUR",
+      "has_unit_cost": true
     },
     {
       "product_id": "15738515095901",
@@ -668,10 +668,10 @@
       "ean": "8721516390356",
       "product_title": "Machinehouder Makita 40V XGT voor wandmontage",
       "variant_title": "Default Title",
-      "verkoopprijs": 6,
-      "unit_cost_amount": 0,
-      "unit_cost_currency_code": null,
-      "has_unit_cost": false
+      "verkoopprijs": 8.05,
+      "unit_cost_amount": 2.7,
+      "unit_cost_currency_code": "EUR",
+      "has_unit_cost": true
     },
     {
       "product_id": "15738523648349",
@@ -684,7 +684,7 @@
       "product_title": "Accuhouder Makita 40V XGT voor wandmontage",
       "variant_title": "Default Title",
       "verkoopprijs": 9.95,
-      "unit_cost_amount": 4.02,
+      "unit_cost_amount": 4.03,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -729,7 +729,7 @@
       "product_title": "Montagebeugel UniFi USW Lite 8 / 16 PoE",
       "variant_title": "Default Title",
       "verkoopprijs": 7.95,
-      "unit_cost_amount": 2.27,
+      "unit_cost_amount": 2.22,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -744,7 +744,7 @@
       "product_title": "Accuhouder Milwaukee M18 – 4-voudige wandhouder",
       "variant_title": "Default Title",
       "verkoopprijs": 14.95,
-      "unit_cost_amount": 6.98,
+      "unit_cost_amount": 6.71,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -758,8 +758,8 @@
       "ean": "8721516390417",
       "product_title": "Accuhouder Hikoki / Hitachi / Metabo 18V",
       "variant_title": "Zwart / 3 voudig",
-      "verkoopprijs": 7.5,
-      "unit_cost_amount": 1,
+      "verkoopprijs": 9.8,
+      "unit_cost_amount": 4.24,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -774,7 +774,7 @@
       "product_title": "Accuhouder HBM 20V – 2-voudige wandhouder",
       "variant_title": "Default Title",
       "verkoopprijs": 11.95,
-      "unit_cost_amount": 4.49,
+      "unit_cost_amount": 4.11,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -789,7 +789,7 @@
       "product_title": "Accuhouder Parkside 20V – 2-, 3- of 4-voudig",
       "variant_title": "4-voudig",
       "verkoopprijs": 13.95,
-      "unit_cost_amount": 2,
+      "unit_cost_amount": 7.14,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -803,8 +803,8 @@
       "ean": "8721516390448",
       "product_title": "Accuhouder Parkside 20V – 2-, 3- of 4-voudig",
       "variant_title": "3-voudig",
-      "verkoopprijs": 11.95,
-      "unit_cost_amount": 2,
+      "verkoopprijs": 12.4,
+      "unit_cost_amount": 6.58,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -818,8 +818,8 @@
       "ean": "8721516390455",
       "product_title": "Accuhouder Parkside 20V – 2-, 3- of 4-voudig",
       "variant_title": "2-voudig",
-      "verkoopprijs": 10.95,
-      "unit_cost_amount": 5.04,
+      "verkoopprijs": 11.9,
+      "unit_cost_amount": 6.14,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -894,7 +894,7 @@
       "product_title": "Ubiquiti USG Wall Mount – Slimme Wandhouder met Ventilatie",
       "variant_title": "Wit",
       "verkoopprijs": 9.95,
-      "unit_cost_amount": 3.73,
+      "unit_cost_amount": 4.34,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -909,7 +909,7 @@
       "product_title": "Accuhouder Milwaukee M12 – 3-voudige wandhouder",
       "variant_title": "Default Title",
       "verkoopprijs": 10.95,
-      "unit_cost_amount": 3.75,
+      "unit_cost_amount": 3.35,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -924,7 +924,7 @@
       "product_title": "Bureaustandaard UniFi U6-LR / U6+ / U7 Pro / AC-Pro",
       "variant_title": "Default Title",
       "verkoopprijs": 10.95,
-      "unit_cost_amount": 3.63,
+      "unit_cost_amount": 3.52,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -938,8 +938,8 @@
       "ean": "8721516390080",
       "product_title": "LP en Vinyl Houder – PETG Standaard voor Vinyl Platen",
       "variant_title": "Default Title",
-      "verkoopprijs": 7.95,
-      "unit_cost_amount": 5.75,
+      "verkoopprijs": 10.7,
+      "unit_cost_amount": 5.01,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -969,7 +969,7 @@
       "product_title": "UniFi Access Point Wandbeugel – Verstelbare / Kantelbare Mount – Geschikt voor UAP-AC-LR, U6-LR, U6-Lite & U7-Lite",
       "variant_title": "Default Title",
       "verkoopprijs": 10.95,
-      "unit_cost_amount": 4.3,
+      "unit_cost_amount": 3.43,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -984,7 +984,7 @@
       "product_title": "Makita Muurbeugel – DSP601 / 36V (2x18V) Invalcirkelzaag",
       "variant_title": "Default Title",
       "verkoopprijs": 8.95,
-      "unit_cost_amount": 2.5,
+      "unit_cost_amount": 2.4,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -999,7 +999,7 @@
       "product_title": "UniFi Cloud Key Gen2 Plus Verhoogde Wallmount",
       "variant_title": "Default Title",
       "verkoopprijs": 9.95,
-      "unit_cost_amount": 3.07,
+      "unit_cost_amount": 3.36,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -1014,9 +1014,9 @@
       "product_title": "Makita DHR Wandhouder – 3D Geprint (PETG)",
       "variant_title": "Default Title",
       "verkoopprijs": 10.95,
-      "unit_cost_amount": 0,
-      "unit_cost_currency_code": null,
-      "has_unit_cost": false
+      "unit_cost_amount": 3.99,
+      "unit_cost_currency_code": "EUR",
+      "has_unit_cost": true
     },
     {
       "product_id": "16040652669277",
@@ -1043,10 +1043,10 @@
       "ean": "8721516390646",
       "product_title": "Reciprozaag Wandhouder – Universeel (PETG 3D Geprint)",
       "variant_title": "Default Title",
-      "verkoopprijs": 8.95,
-      "unit_cost_amount": 0,
-      "unit_cost_currency_code": null,
-      "has_unit_cost": false
+      "verkoopprijs": 10.9,
+      "unit_cost_amount": 5.29,
+      "unit_cost_currency_code": "EUR",
+      "has_unit_cost": true
     },
     {
       "product_id": "16202363208029",
@@ -1119,9 +1119,9 @@
       "product_title": "Wandhouder TP-Link EAP650 / EAP653 / EAP723",
       "variant_title": "Default Title",
       "verkoopprijs": 9.95,
-      "unit_cost_amount": 0,
-      "unit_cost_currency_code": null,
-      "has_unit_cost": false
+      "unit_cost_amount": 3.53,
+      "unit_cost_currency_code": "EUR",
+      "has_unit_cost": true
     },
     {
       "product_id": "16278002368861",
@@ -1134,7 +1134,7 @@
       "product_title": "Makita DC18RC opbergset – laderhouder + accuhouder",
       "variant_title": "Default Title",
       "verkoopprijs": 21.95,
-      "unit_cost_amount": 10.2,
+      "unit_cost_amount": 10.06,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -1149,7 +1149,7 @@
       "product_title": "Makita DC18RD opbergset – laderhouder + accuhouder",
       "variant_title": "Default Title",
       "verkoopprijs": 23.95,
-      "unit_cost_amount": 10.63,
+      "unit_cost_amount": 10.37,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -1209,7 +1209,7 @@
       "product_title": "Accuhouder Bosch Professional 18V – 2- of 4-voudig",
       "variant_title": "2-voudig",
       "verkoopprijs": 8.95,
-      "unit_cost_amount": 3.48,
+      "unit_cost_amount": 3.21,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
@@ -1223,8 +1223,8 @@
       "ean": "8721516390691",
       "product_title": "Geleiderailadapter voor Makita DSS501 cirkelzaag",
       "variant_title": "Default Title",
-      "verkoopprijs": 10,
-      "unit_cost_amount": 5.75,
+      "verkoopprijs": 10.6,
+      "unit_cost_amount": 4.99,
       "unit_cost_currency_code": "EUR",
       "has_unit_cost": true
     },
