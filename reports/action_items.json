@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T11:39:57.881Z",
+  "generated_at": "2026-12-18T11:17:20.383Z",
   "actions": [
     {
       "type": "product controleren",
       "priority": "high",
       "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
       "sku": "3DTS-DSS501-GRA",
-      "reason": "Bol commissie ontbreekt voor order #3dts2086; winst kan te hoog lijken."
+      "reason": "Bol commissie ontbreekt voor order #3dts2094; winst kan te hoog lijken."
     },
     {
       "type": "bundel maken",
@@ -25,15 +25,15 @@
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Wandbeugel voor switch - geschikt voor Unifi USW Lite 8 & 16 POE",
-      "sku": "627819952868_0CD6",
+      "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
+      "sku": "dc18rc3dts.shop",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
-      "sku": "dc18rc3dts.shop",
+      "product_name": "Wandbeugel voor switch - geschikt voor Unifi USW Lite 8 & 16 POE",
+      "sku": "627819952868_0CD6",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
     {
