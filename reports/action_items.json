@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-18T11:17:20.383Z",
+  "generated_at": "2026-12-19T10:45:20.725Z",
   "actions": [
     {
       "type": "product controleren",
       "priority": "high",
       "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
       "sku": "3DTS-DSS501-GRA",
-      "reason": "Bol commissie ontbreekt voor order #3dts2094; winst kan te hoog lijken."
+      "reason": "Bol commissie ontbreekt voor order #3dts2096; winst kan te hoog lijken."
     },
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Geleiderailadapter voor Makita DSS501 cirkelzaag",
+      "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
       "sku": "3DTS-DSS501-GRA",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
@@ -32,15 +32,15 @@
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Wandbeugel voor switch - geschikt voor Unifi USW Lite 8 & 16 POE",
-      "sku": "627819952868_0CD6",
+      "product_name": "UniFi Access Point Wandbeugel – Kantelbaar / Verstelbare Mount – Geschikt voor UAP-AC-LR, U6-LR, U6-Lite en U7-Lite – Wit",
+      "sku": "Unifikant3DTS.shop",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Wandhouder - Compatibel met UniFi U6 & U7 - Wandmontage Access Point",
-      "sku": "574402509868_74BE",
+      "product_name": "Accuhouder Hikoki / Hitachi / Metabo 18V - Zwart / 3 voudig",
+      "sku": "57425463443805_Zwart3voudig5B086",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     }
   ]
