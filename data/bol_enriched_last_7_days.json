@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-19T10:45:20.056Z",
+  "generated_at": "2026-12-20T10:48:56.436Z",
   "period": "last_7_days",
-  "date_from": "2026-12-13",
-  "date_to_exclusive": "2026-12-20",
+  "date_from": "2026-12-14",
+  "date_to_exclusive": "2026-12-21",
   "source_files": {
     "shopify": "shopify_orders_last_7_days.json",
     "bol_raw": "bol_orders_raw_last_7_days.json"
   },
   "summary": {
-    "bol_orders": 15,
-    "matched_orders": 14,
-    "missing_in_shopify": 1,
-    "total_bol_revenue": 361.62,
-    "total_bol_commission": 58.81
+    "bol_orders": 16,
+    "matched_orders": 16,
+    "missing_in_shopify": 0,
+    "total_bol_revenue": 390.24,
+    "total_bol_commission": 63.23
   },
   "warnings": [],
   "matches": [
@@ -20,8 +20,8 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2079",
-      "shopify_order_date": "2026-12-13T15:39:27Z",
+      "shopify_order_number": "#3dts2080",
+      "shopify_order_date": "2026-12-14T13:44:21Z",
       "shopify_total_order_amount": 20.49,
       "channel": "bol.com",
       "bol": {
@@ -55,94 +55,6 @@
             "distribution_party": "RETAILER",
             "cancellation_request": false,
             "latest_changed_at": "2026-12-14T15:31:09+01:00"
-          }
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "match_status": "matched",
-      "match_method": "identifier_or_sku_tag_source",
-      "confidence": 0.95,
-      "shopify_order_number": "#3dts2080",
-      "shopify_order_date": "2026-12-14T13:44:21Z",
-      "shopify_total_order_amount": 20.49,
-      "channel": "bol.com",
-      "bol": {
-        "bol_order_id": "C000N0X42M",
-        "order_placed_at": "2026-12-13T16:35:04+01:00",
-        "customer_country_code": "NL",
-        "pickup_point": false,
-        "total_order_amount": 20.49,
-        "total_commission": 3.19,
-        "eans": [
-          "8721516390691"
-        ],
-        "offer_references": [
-          "3DTS-DSS501-GRA"
-        ],
-        "line_items": [
-          {
-            "bol_order_item_id": "4051668920",
-            "ean": "8721516390691",
-            "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
-            "offer_id": "83f38fe8-6b9c-4d2e-ae39-522f5c37a04d",
-            "offer_reference": "3DTS-DSS501-GRA",
-            "sku": "3DTS-DSS501-GRA",
-            "quantity": 1,
-            "quantity_shipped": 1,
-            "quantity_cancelled": 0,
-            "unit_price": 20.49,
-            "total_price": 20.49,
-            "commission": 3.19,
-            "fulfilment_method": "FBR",
-            "distribution_party": "RETAILER",
-            "cancellation_request": false,
-            "latest_changed_at": "2026-12-14T15:26:09+01:00"
-          }
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "match_status": "matched",
-      "match_method": "date_amount_country_product_fallback",
-      "confidence": 0.75,
-      "shopify_order_number": "#3dts2091",
-      "shopify_order_date": "2026-12-16T20:39:20Z",
-      "shopify_total_order_amount": 21.49,
-      "channel": "bol.com",
-      "bol": {
-        "bol_order_id": "C000LT0P10",
-        "order_placed_at": "2026-12-13T20:53:40+01:00",
-        "customer_country_code": "BE",
-        "pickup_point": false,
-        "total_order_amount": 21.49,
-        "total_commission": 4.37,
-        "eans": [
-          "9504331234987"
-        ],
-        "offer_references": [
-          "3DTS"
-        ],
-        "line_items": [
-          {
-            "bol_order_item_id": "4051945825",
-            "ean": "9504331234987",
-            "product_name": "Accubeugel geschikt voor CAS accu's - Metabo, Hikoki, Mafell, Würth",
-            "offer_id": "de3394d6-77df-4fe2-9e47-fcde07a7e7ab",
-            "offer_reference": "3DTS",
-            "sku": "3DTS",
-            "quantity": 1,
-            "quantity_shipped": 1,
-            "quantity_cancelled": 0,
-            "unit_price": 21.49,
-            "total_price": 21.49,
-            "commission": 4.37,
-            "fulfilment_method": "FBR",
-            "distribution_party": "RETAILER",
-            "cancellation_request": false,
-            "latest_changed_at": "2026-12-14T15:26:08+01:00"
           }
         ]
       },
@@ -412,141 +324,53 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
+      "shopify_order_number": "#3dts2091",
+      "shopify_order_date": "2026-12-16T20:39:20Z",
+      "shopify_total_order_amount": 21.49,
+      "channel": "bol.com",
+      "bol": {
+        "bol_order_id": "C000N7X15P",
+        "order_placed_at": "2026-12-16T21:36:05+01:00",
+        "customer_country_code": "NL",
+        "pickup_point": false,
+        "total_order_amount": 21.49,
+        "total_commission": 4.37,
+        "eans": [
+          "9501537169884"
+        ],
+        "offer_references": [
+          "3DTS"
+        ],
+        "line_items": [
+          {
+            "bol_order_item_id": "4054869699",
+            "ean": "9501537169884",
+            "product_name": "Accuhouder - geschikt voor Bosch Professional 18V - 4 accu's",
+            "offer_id": "9893575b-c8e4-4f32-b2e8-e26c4a8c2b86",
+            "offer_reference": "3DTS",
+            "sku": "3DTS",
+            "quantity": 1,
+            "quantity_shipped": 1,
+            "quantity_cancelled": 0,
+            "unit_price": 21.49,
+            "total_price": 21.49,
+            "commission": 4.37,
+            "fulfilment_method": "FBR",
+            "distribution_party": "RETAILER",
+            "cancellation_request": false,
+            "latest_changed_at": "2026-12-17T18:50:25+01:00"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "match_status": "matched",
+      "match_method": "identifier_or_sku_tag_source",
+      "confidence": 0.95,
       "shopify_order_number": "#3dts2086",
       "shopify_order_date": "2026-12-15T21:54:21Z",
       "shopify_total_order_amount": 20.49,
-      "channel": "bol.com",
-      "bol": {
-        "bol_order_id": "C000N98L93",
-        "order_placed_at": "2026-12-17T17:34:40+01:00",
-        "customer_country_code": "BE",
-        "pickup_point": false,
-        "total_order_amount": 23.55,
-        "total_commission": 3.65,
-        "eans": [
-          "8721516390691"
-        ],
-        "offer_references": [
-          "3DTS-DSS501-GRA"
-        ],
-        "line_items": [
-          {
-            "bol_order_item_id": "4055485474",
-            "ean": "8721516390691",
-            "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
-            "offer_id": "83f38fe8-6b9c-4d2e-ae39-522f5c37a04d",
-            "offer_reference": "3DTS-DSS501-GRA",
-            "sku": "3DTS-DSS501-GRA",
-            "quantity": 1,
-            "quantity_shipped": 0,
-            "quantity_cancelled": 0,
-            "unit_price": 23.55,
-            "total_price": 23.55,
-            "commission": 3.65,
-            "fulfilment_method": "FBR",
-            "distribution_party": "RETAILER",
-            "cancellation_request": false,
-            "latest_changed_at": "2026-12-17T17:35:16+01:00"
-          }
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "match_status": "matched",
-      "match_method": "identifier_or_sku_tag_source",
-      "confidence": 0.95,
-      "shopify_order_number": "#3dts2090",
-      "shopify_order_date": "2026-12-16T19:29:36Z",
-      "shopify_total_order_amount": 20.5,
-      "channel": "bol.com",
-      "bol": {
-        "bol_order_id": "C000ND0LM4",
-        "order_placed_at": "2026-12-18T14:56:25+01:00",
-        "customer_country_code": "NL",
-        "pickup_point": false,
-        "total_order_amount": 23.55,
-        "total_commission": 3.65,
-        "eans": [
-          "8721516390691"
-        ],
-        "offer_references": [
-          "3DTS-DSS501-GRA"
-        ],
-        "line_items": [
-          {
-            "bol_order_item_id": "4056224448",
-            "ean": "8721516390691",
-            "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
-            "offer_id": "83f38fe8-6b9c-4d2e-ae39-522f5c37a04d",
-            "offer_reference": "3DTS-DSS501-GRA",
-            "sku": "3DTS-DSS501-GRA",
-            "quantity": 1,
-            "quantity_shipped": 0,
-            "quantity_cancelled": 0,
-            "unit_price": 23.55,
-            "total_price": 23.55,
-            "commission": 3.65,
-            "fulfilment_method": "FBR",
-            "distribution_party": "RETAILER",
-            "cancellation_request": false,
-            "latest_changed_at": "2026-12-18T14:57:19+01:00"
-          }
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "match_status": "matched",
-      "match_method": "identifier_or_sku_tag_source",
-      "confidence": 0.95,
-      "shopify_order_number": "#3dts2095",
-      "shopify_order_date": "2026-12-18T09:34:39Z",
-      "shopify_total_order_amount": 18.7,
-      "channel": "bol.com",
-      "bol": {
-        "bol_order_id": "C000NCDF73",
-        "order_placed_at": "2026-12-18T10:30:02+01:00",
-        "customer_country_code": "BE",
-        "pickup_point": false,
-        "total_order_amount": 18.7,
-        "total_commission": 1.11,
-        "eans": [
-          "8721516390592"
-        ],
-        "offer_references": [
-          "Unifikant3DTS.shop"
-        ],
-        "line_items": [
-          {
-            "bol_order_item_id": "4055985145",
-            "ean": "8721516390592",
-            "product_name": "UniFi Access Point Wandbeugel – Kantelbaar / Verstelbare Mount – Geschikt voor UAP-AC-LR, U6-LR, U6-Lite en U7-Lite – Wit",
-            "offer_id": "3c22c742-be8a-44fe-b296-01c8a787c2b9",
-            "offer_reference": "Unifikant3DTS.shop",
-            "sku": "Unifikant3DTS.shop",
-            "quantity": 1,
-            "quantity_shipped": 0,
-            "quantity_cancelled": 0,
-            "unit_price": 18.7,
-            "total_price": 18.7,
-            "commission": 1.11,
-            "fulfilment_method": "FBR",
-            "distribution_party": "RETAILER",
-            "cancellation_request": false,
-            "latest_changed_at": "2026-12-18T10:30:48+01:00"
-          }
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "match_status": "matched",
-      "match_method": "identifier_or_sku_tag_source",
-      "confidence": 0.95,
-      "shopify_order_number": "#3dts2093",
-      "shopify_order_date": "2026-12-17T16:04:21Z",
-      "shopify_total_order_amount": 23.55,
       "channel": "bol.com",
       "bol": {
         "bol_order_id": "C000N97T9T",
@@ -588,8 +412,96 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2094",
-      "shopify_order_date": "2026-12-17T16:39:23Z",
+      "shopify_order_number": "#3dts2090",
+      "shopify_order_date": "2026-12-16T19:29:36Z",
+      "shopify_total_order_amount": 20.5,
+      "channel": "bol.com",
+      "bol": {
+        "bol_order_id": "C000NHF8K6",
+        "order_placed_at": "2026-12-19T21:15:08+01:00",
+        "customer_country_code": "NL",
+        "pickup_point": false,
+        "total_order_amount": 23.55,
+        "total_commission": 3.65,
+        "eans": [
+          "8721516390691"
+        ],
+        "offer_references": [
+          "3DTS-DSS501-GRA"
+        ],
+        "line_items": [
+          {
+            "bol_order_item_id": "4057312226",
+            "ean": "8721516390691",
+            "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
+            "offer_id": "83f38fe8-6b9c-4d2e-ae39-522f5c37a04d",
+            "offer_reference": "3DTS-DSS501-GRA",
+            "sku": "3DTS-DSS501-GRA",
+            "quantity": 1,
+            "quantity_shipped": 0,
+            "quantity_cancelled": 0,
+            "unit_price": 23.55,
+            "total_price": 23.55,
+            "commission": 3.65,
+            "fulfilment_method": "FBR",
+            "distribution_party": "RETAILER",
+            "cancellation_request": false,
+            "latest_changed_at": "2026-12-19T21:16:19+01:00"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "match_status": "matched",
+      "match_method": "identifier_or_sku_tag_source",
+      "confidence": 0.95,
+      "shopify_order_number": "#3dts2099",
+      "shopify_order_date": "2026-12-19T18:39:39Z",
+      "shopify_total_order_amount": 23.5,
+      "channel": "bol.com",
+      "bol": {
+        "bol_order_id": "C000NH8HWP",
+        "order_placed_at": "2026-12-19T19:35:35+01:00",
+        "customer_country_code": "BE",
+        "pickup_point": false,
+        "total_order_amount": 23.5,
+        "total_commission": 4.68,
+        "eans": [
+          "9509658425575"
+        ],
+        "offer_references": [
+          "U0-INRG-KJHL"
+        ],
+        "line_items": [
+          {
+            "bol_order_item_id": "4057241002",
+            "ean": "9509658425575",
+            "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
+            "offer_id": "d50f0199-3a3a-4761-9008-56332bff4cc4",
+            "offer_reference": "U0-INRG-KJHL",
+            "sku": "U0-INRG-KJHL",
+            "quantity": 1,
+            "quantity_shipped": 0,
+            "quantity_cancelled": 0,
+            "unit_price": 23.5,
+            "total_price": 23.5,
+            "commission": 4.68,
+            "fulfilment_method": "FBR",
+            "distribution_party": "RETAILER",
+            "cancellation_request": false,
+            "latest_changed_at": "2026-12-19T19:35:47+01:00"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "match_status": "matched",
+      "match_method": "identifier_or_sku_tag_source",
+      "confidence": 0.95,
+      "shopify_order_number": "#3dts2093",
+      "shopify_order_date": "2026-12-17T16:04:21Z",
       "shopify_total_order_amount": 23.55,
       "channel": "bol.com",
       "bol": {
@@ -614,6 +526,182 @@
             "offer_reference": "3DTS-DSS501-GRA",
             "sku": "3DTS-DSS501-GRA",
             "quantity": 1,
+            "quantity_shipped": 1,
+            "quantity_cancelled": 0,
+            "unit_price": 23.55,
+            "total_price": 23.55,
+            "commission": 3.65,
+            "fulfilment_method": "FBR",
+            "distribution_party": "RETAILER",
+            "cancellation_request": false,
+            "latest_changed_at": "2026-12-19T15:07:24+01:00"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "match_status": "matched",
+      "match_method": "identifier_or_sku_tag_source",
+      "confidence": 0.95,
+      "shopify_order_number": "#3dts2094",
+      "shopify_order_date": "2026-12-17T16:39:23Z",
+      "shopify_total_order_amount": 23.55,
+      "channel": "bol.com",
+      "bol": {
+        "bol_order_id": "C000ND0LM4",
+        "order_placed_at": "2026-12-18T14:56:25+01:00",
+        "customer_country_code": "NL",
+        "pickup_point": false,
+        "total_order_amount": 23.55,
+        "total_commission": 3.65,
+        "eans": [
+          "8721516390691"
+        ],
+        "offer_references": [
+          "3DTS-DSS501-GRA"
+        ],
+        "line_items": [
+          {
+            "bol_order_item_id": "4056224448",
+            "ean": "8721516390691",
+            "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
+            "offer_id": "83f38fe8-6b9c-4d2e-ae39-522f5c37a04d",
+            "offer_reference": "3DTS-DSS501-GRA",
+            "sku": "3DTS-DSS501-GRA",
+            "quantity": 1,
+            "quantity_shipped": 1,
+            "quantity_cancelled": 0,
+            "unit_price": 23.55,
+            "total_price": 23.55,
+            "commission": 3.65,
+            "fulfilment_method": "FBR",
+            "distribution_party": "RETAILER",
+            "cancellation_request": false,
+            "latest_changed_at": "2026-12-19T13:45:21+01:00"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "match_status": "matched",
+      "match_method": "identifier_or_sku_tag_source",
+      "confidence": 0.95,
+      "shopify_order_number": "#3dts2095",
+      "shopify_order_date": "2026-12-18T09:34:39Z",
+      "shopify_total_order_amount": 18.7,
+      "channel": "bol.com",
+      "bol": {
+        "bol_order_id": "C000NCDF73",
+        "order_placed_at": "2026-12-18T10:30:02+01:00",
+        "customer_country_code": "BE",
+        "pickup_point": false,
+        "total_order_amount": 18.7,
+        "total_commission": 1.11,
+        "eans": [
+          "8721516390592"
+        ],
+        "offer_references": [
+          "Unifikant3DTS.shop"
+        ],
+        "line_items": [
+          {
+            "bol_order_item_id": "4055985145",
+            "ean": "8721516390592",
+            "product_name": "UniFi Access Point Wandbeugel – Kantelbaar / Verstelbare Mount – Geschikt voor UAP-AC-LR, U6-LR, U6-Lite en U7-Lite – Wit",
+            "offer_id": "3c22c742-be8a-44fe-b296-01c8a787c2b9",
+            "offer_reference": "Unifikant3DTS.shop",
+            "sku": "Unifikant3DTS.shop",
+            "quantity": 1,
+            "quantity_shipped": 1,
+            "quantity_cancelled": 0,
+            "unit_price": 18.7,
+            "total_price": 18.7,
+            "commission": 1.11,
+            "fulfilment_method": "FBR",
+            "distribution_party": "RETAILER",
+            "cancellation_request": false,
+            "latest_changed_at": "2026-12-19T13:42:54+01:00"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "match_status": "matched",
+      "match_method": "identifier_or_sku_tag_source",
+      "confidence": 0.95,
+      "shopify_order_number": "#3dts2096",
+      "shopify_order_date": "2026-12-18T13:59:22Z",
+      "shopify_total_order_amount": 23.55,
+      "channel": "bol.com",
+      "bol": {
+        "bol_order_id": "C000N98L93",
+        "order_placed_at": "2026-12-17T17:34:40+01:00",
+        "customer_country_code": "BE",
+        "pickup_point": false,
+        "total_order_amount": 23.55,
+        "total_commission": 3.65,
+        "eans": [
+          "8721516390691"
+        ],
+        "offer_references": [
+          "3DTS-DSS501-GRA"
+        ],
+        "line_items": [
+          {
+            "bol_order_item_id": "4055485474",
+            "ean": "8721516390691",
+            "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
+            "offer_id": "83f38fe8-6b9c-4d2e-ae39-522f5c37a04d",
+            "offer_reference": "3DTS-DSS501-GRA",
+            "sku": "3DTS-DSS501-GRA",
+            "quantity": 1,
+            "quantity_shipped": 1,
+            "quantity_cancelled": 0,
+            "unit_price": 23.55,
+            "total_price": 23.55,
+            "commission": 3.65,
+            "fulfilment_method": "FBR",
+            "distribution_party": "RETAILER",
+            "cancellation_request": false,
+            "latest_changed_at": "2026-12-19T13:40:55+01:00"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "match_status": "matched",
+      "match_method": "identifier_or_sku_tag_source",
+      "confidence": 0.95,
+      "shopify_order_number": "#3dts2097",
+      "shopify_order_date": "2026-12-18T23:04:21Z",
+      "shopify_total_order_amount": 23.55,
+      "channel": "bol.com",
+      "bol": {
+        "bol_order_id": "C000NJ1X6H",
+        "order_placed_at": "2026-12-20T11:09:20+01:00",
+        "customer_country_code": "BE",
+        "pickup_point": false,
+        "total_order_amount": 23.55,
+        "total_commission": 3.65,
+        "eans": [
+          "8721516390691"
+        ],
+        "offer_references": [
+          "3DTS-DSS501-GRA"
+        ],
+        "line_items": [
+          {
+            "bol_order_item_id": "4057560630",
+            "ean": "8721516390691",
+            "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
+            "offer_id": "83f38fe8-6b9c-4d2e-ae39-522f5c37a04d",
+            "offer_reference": "3DTS-DSS501-GRA",
+            "sku": "3DTS-DSS501-GRA",
+            "quantity": 1,
             "quantity_shipped": 0,
             "quantity_cancelled": 0,
             "unit_price": 23.55,
@@ -622,54 +710,12 @@
             "fulfilment_method": "FBR",
             "distribution_party": "RETAILER",
             "cancellation_request": false,
-            "latest_changed_at": "2026-12-19T00:03:46+01:00"
+            "latest_changed_at": "2026-12-20T11:09:47+01:00"
           }
         ]
       },
       "warnings": []
     }
   ],
-  "unmatched_bol_orders": [
-    {
-      "match_status": "bol_order_missing_in_shopify",
-      "channel": "bol.com",
-      "bol": {
-        "bol_order_id": "C000N7X15P",
-        "order_placed_at": "2026-12-16T21:36:05+01:00",
-        "customer_country_code": "NL",
-        "pickup_point": false,
-        "total_order_amount": 21.49,
-        "total_commission": 4.37,
-        "eans": [
-          "9501537169884"
-        ],
-        "offer_references": [
-          "3DTS"
-        ],
-        "line_items": [
-          {
-            "bol_order_item_id": "4054869699",
-            "ean": "9501537169884",
-            "product_name": "Accuhouder - geschikt voor Bosch Professional 18V - 4 accu's",
-            "offer_id": "9893575b-c8e4-4f32-b2e8-e26c4a8c2b86",
-            "offer_reference": "3DTS",
-            "sku": "3DTS",
-            "quantity": 1,
-            "quantity_shipped": 1,
-            "quantity_cancelled": 0,
-            "unit_price": 21.49,
-            "total_price": 21.49,
-            "commission": 4.37,
-            "fulfilment_method": "FBR",
-            "distribution_party": "RETAILER",
-            "cancellation_request": false,
-            "latest_changed_at": "2026-12-17T18:50:25+01:00"
-          }
-        ]
-      },
-      "warnings": [
-        "bol_order_missing_in_shopify"
-      ]
-    }
-  ]
+  "unmatched_bol_orders": []
 }
