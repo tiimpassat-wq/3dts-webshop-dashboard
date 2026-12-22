@@ -1,89 +1,18 @@
 {
-  "generated_at": "2026-12-21T12:57:14.578Z",
+  "generated_at": "2026-12-22T12:40:42.681Z",
   "period": "last_30_days",
-  "date_from": "2026-11-22",
-  "date_to_exclusive": "2026-12-22",
+  "date_from": "2026-11-23",
+  "date_to_exclusive": "2026-12-23",
   "timezone": "Europe/Amsterdam",
   "warnings": [],
   "totals": {
-    "order_count": 101,
-    "item_count": 124,
-    "total_order_amount": 2416.95,
-    "shipping_paid_by_customer": 83.34,
+    "order_count": 100,
+    "item_count": 122,
+    "total_order_amount": 2380.55,
+    "shipping_paid_by_customer": 78.69,
     "discount": 0
   },
   "orders": [
-    {
-      "order_number": "#3dts2011",
-      "date": "2026-11-22T19:37:03Z",
-      "channel_source": "amazon-fr",
-      "customer_country_code": "FR",
-      "customer_country": "France",
-      "shipping_paid_by_customer": 0,
-      "shipping_title": "Amazon Standard",
-      "discount": 0,
-      "total_order_amount": 45.3,
-      "currency": "EUR",
-      "payment_status": "PAID",
-      "fulfillment_status": "FULFILLED",
-      "tags": [
-        "A1S25ADMT138N3",
-        "Amazon",
-        "Amazon-FR",
-        "FBM"
-      ],
-      "landing_site": null,
-      "referring_site": null,
-      "referral_code": null,
-      "line_items": [
-        {
-          "product_name": "Support mural compatible avec chargeur double Makita DC18RD",
-          "variant_id": null,
-          "variant_gid": null,
-          "sku": "U0-INRG-KJHL",
-          "barcode": null,
-          "ean": null,
-          "quantity": 2,
-          "product_sale_price": 22.65,
-          "original_unit_price": 22.65,
-          "line_discount": 0,
-          "currency": "EUR"
-        }
-      ]
-    },
-    {
-      "order_number": "#3dts2012",
-      "date": "2026-11-22T20:37:45Z",
-      "channel_source": "web",
-      "customer_country_code": "NL",
-      "customer_country": "Netherlands",
-      "shipping_paid_by_customer": 4.65,
-      "shipping_title": "Nederland",
-      "discount": 0,
-      "total_order_amount": 14.65,
-      "currency": "EUR",
-      "payment_status": "PAID",
-      "fulfillment_status": "FULFILLED",
-      "tags": [],
-      "landing_site": "https://3dts.shop/products/geleiderailadapter-makita-dss501-cirkelzaag",
-      "referring_site": "https://www.google.com/",
-      "referral_code": null,
-      "line_items": [
-        {
-          "product_name": "Geleiderailadapter voor Makita DSS501 cirkelzaag",
-          "variant_id": "66045779870045",
-          "variant_gid": "gid://shopify/ProductVariant/66045779870045",
-          "sku": "3DTS-DSS501-GRA",
-          "barcode": "8721516390691",
-          "ean": "8721516390691",
-          "quantity": 1,
-          "product_sale_price": 10,
-          "original_unit_price": 10,
-          "line_discount": 0,
-          "currency": "EUR"
-        }
-      ]
-    },
     {
       "order_number": "#3dts2013",
       "date": "2026-11-25T07:09:25Z",
@@ -99,7 +28,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000LJD884"
+        "Bol-C000LJD884",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -135,7 +65,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000LJM3WT"
+        "Bol-C000LJM3WT",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -171,7 +102,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000LLNDJL"
+        "Bol-C000LLNDJL",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -207,7 +139,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000LLT760"
+        "Bol-C000LLT760",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -243,7 +176,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000LM4K05"
+        "Bol-C000LM4K05",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -279,7 +213,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000LMCDNJ"
+        "Bol-C000LMCDNJ",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -391,7 +326,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000LP737X"
+        "Bol-C000LP737X",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -427,7 +363,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000LRP3H1"
+        "Bol-C000LRP3H1",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -496,7 +433,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000LT35HD"
+        "Bol-C000LT35HD",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -532,7 +470,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000LTX9NH"
+        "Bol-C000LTX9NH",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -568,7 +507,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000LW1FM0"
+        "Bol-C000LW1FM0",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -604,7 +544,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000LW5P6W"
+        "Bol-C000LW5P6W",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -673,7 +614,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000LXFH9R"
+        "Bol-C000LXFH9R",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -709,7 +651,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000M1DXJP"
+        "Bol-C000M1DXJP",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -745,7 +688,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000M1KKKD"
+        "Bol-C000M1KKKD",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -819,7 +763,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000M30R5L"
+        "Bol-C000M30R5L",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -855,7 +800,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000M37LMP"
+        "Bol-C000M37LMP",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -891,7 +837,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000M39F9W"
+        "Bol-C000M39F9W",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -927,7 +874,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000M4KPM1"
+        "Bol-C000M4KPM1",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -963,7 +911,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000M4WL9H"
+        "Bol-C000M4WL9H",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -999,7 +948,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000M61MRR"
+        "Bol-C000M61MRR",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1210,7 +1160,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000J4KMJR"
+        "Bol-C000J4KMJR",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1315,7 +1266,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MC7XT8"
+        "Bol-C000MC7XT8",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1384,7 +1336,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MCT9LK"
+        "Bol-C000MCT9LK",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1420,7 +1373,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MCWMMN"
+        "Bol-C000MCWMMN",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1456,7 +1410,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MD01MD"
+        "Bol-C000MD01MD",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1492,7 +1447,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MD1W27"
+        "Bol-C000MD1W27",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1564,7 +1520,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MDNDPK"
+        "Bol-C000MDNDPK",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1600,7 +1557,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MDTL5W"
+        "Bol-C000MDTL5W",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1636,7 +1594,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MF1CWW"
+        "Bol-C000MF1CWW",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1672,7 +1631,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MFNPFD"
+        "Bol-C000MFNPFD",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1708,7 +1668,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MFNNPT"
+        "Bol-C000MFNNPT",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1744,7 +1705,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000LXKK2P"
+        "Bol-C000LXKK2P",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1780,7 +1742,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MHTWC1"
+        "Bol-C000MHTWC1",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1816,7 +1779,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MJHK7P"
+        "Bol-C000MJHK7P",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1852,7 +1816,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MJLHK9"
+        "Bol-C000MJLHK9",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1888,7 +1853,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MKFC4F"
+        "Bol-C000MKFC4F",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1924,7 +1890,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MLF1NM"
+        "Bol-C000MLF1NM",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1960,7 +1927,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MLK97N"
+        "Bol-C000MLK97N",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2034,7 +2002,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MLWH3F"
+        "Bol-C000MLWH3F",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2070,7 +2039,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MMTNC3"
+        "Bol-C000MMTNC3",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2139,7 +2109,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MP4DWC"
+        "Bol-C000MP4DWC",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2175,7 +2146,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MPCD8M"
+        "Bol-C000MPCD8M",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2211,7 +2183,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MPLFH0"
+        "Bol-C000MPLFH0",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2285,7 +2258,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MTK4D1"
+        "Bol-C000MTK4D1",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2321,7 +2295,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MW504L"
+        "Bol-C000MW504L",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2357,7 +2332,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000M8FFW2"
+        "Bol-C000M8FFW2",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2393,7 +2369,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000MX1T7P"
+        "Bol-C000MX1T7P",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2462,7 +2439,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000N0X42M"
+        "Bol-C000N0X42M",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2498,7 +2476,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000N2P377"
+        "Bol-C000N2P377",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2534,7 +2513,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000N396N7"
+        "Bol-C000N396N7",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2570,7 +2550,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000N3CK1K"
+        "Bol-C000N3CK1K",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2606,7 +2587,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000N57WJ3"
+        "Bol-C000N57WJ3",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2708,7 +2690,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000N62H35"
+        "Bol-C000N62H35",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2744,7 +2727,8 @@
       "fulfillment_status": "UNFULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000N6NHPW"
+        "Bol-C000N6NHPW",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2813,7 +2797,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000N775K6"
+        "Bol-C000N775K6",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2886,7 +2871,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000N7X15P"
+        "Bol-C000N7X15P",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2955,7 +2941,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000N97T9T"
+        "Bol-C000N97T9T",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -2991,7 +2978,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000N98L93"
+        "Bol-C000N98L93",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -3027,7 +3015,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NCDF73"
+        "Bol-C000NCDF73",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -3063,7 +3052,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000ND0LM4"
+        "Bol-C000ND0LM4",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -3099,7 +3089,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NDX56K"
+        "Bol-C000NDX56K",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -3173,7 +3164,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NH8HWP"
+        "Bol-C000NH8HWP",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -3209,7 +3201,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NHF8K6"
+        "Bol-C000NHF8K6",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -3245,7 +3238,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NJ1X6H"
+        "Bol-C000NJ1X6H",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -3281,7 +3275,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NJ4957"
+        "Bol-C000NJ4957",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -3317,7 +3312,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NJ84W8"
+        "Bol-C000NJ84W8",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -3353,7 +3349,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NJFW6P"
+        "Bol-C000NJFW6P",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -3386,10 +3383,11 @@
       "total_order_amount": 23.55,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NJK92M"
+        "Bol-C000NJK92M",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -3422,10 +3420,11 @@
       "total_order_amount": 23.55,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NJLNP9"
+        "Bol-C000NJLNP9",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -3458,7 +3457,7 @@
       "total_order_amount": 23.95,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [
         "Amazon",
         "Amazon-BE",
@@ -3495,10 +3494,11 @@
       "total_order_amount": 23.1,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NKHMHD"
+        "Bol-C000NKHMHD",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -3531,10 +3531,11 @@
       "total_order_amount": 23.55,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NKXKCR"
+        "Bol-C000NKXKCR",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -3567,10 +3568,11 @@
       "total_order_amount": 23.1,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NL0R75"
+        "Bol-C000NL0R75",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -3603,10 +3605,11 @@
       "total_order_amount": 23.5,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NL1MJN"
+        "Bol-C000NL1MJN",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -3622,6 +3625,43 @@
           "quantity": 1,
           "product_sale_price": 23.5,
           "original_unit_price": 23.5,
+          "line_discount": 0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "order_number": "#3dts2112",
+      "date": "2026-12-21T17:04:21Z",
+      "channel_source": "bol",
+      "customer_country_code": "NL",
+      "customer_country": "Netherlands",
+      "shipping_paid_by_customer": 0,
+      "shipping_title": null,
+      "discount": 0,
+      "total_order_amount": 23.55,
+      "currency": "EUR",
+      "payment_status": "PAID",
+      "fulfillment_status": "FULFILLED",
+      "tags": [
+        "Bol",
+        "Bol-C000NM1ML1",
+        "judgeme_excluded"
+      ],
+      "landing_site": null,
+      "referring_site": null,
+      "referral_code": null,
+      "line_items": [
+        {
+          "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
+          "variant_id": "66045779870045",
+          "variant_gid": "gid://shopify/ProductVariant/66045779870045",
+          "sku": "3DTS-DSS501-GRA",
+          "barcode": "8721516390691",
+          "ean": "8721516390691",
+          "quantity": 1,
+          "product_sale_price": 23.55,
+          "original_unit_price": 23.55,
           "line_discount": 0,
           "currency": "EUR"
         }

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-21T12:57:16.883Z",
+  "generated_at": "2026-12-22T12:40:48.934Z",
   "period": "last_7_days",
-  "date_from": "2026-12-15",
-  "date_to_exclusive": "2026-12-22",
+  "date_from": "2026-12-16",
+  "date_to_exclusive": "2026-12-23",
   "source": "bol.com Retailer API",
   "orders": [
     {
@@ -36,72 +36,6 @@
           "distribution_party": "RETAILER",
           "cancellation_request": false,
           "latest_changed_at": "2026-12-16T19:25:26+01:00"
-        }
-      ]
-    },
-    {
-      "bol_order_id": "C000N62H35",
-      "order_placed_at": "2026-12-15T22:52:31+01:00",
-      "customer_country_code": "NL",
-      "pickup_point": false,
-      "total_order_amount": 20.49,
-      "total_commission": 3.19,
-      "eans": [
-        "8721516390691"
-      ],
-      "offer_references": [
-        "3DTS-DSS501-GRA"
-      ],
-      "line_items": [
-        {
-          "bol_order_item_id": "4054026079",
-          "ean": "8721516390691",
-          "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
-          "offer_id": "83f38fe8-6b9c-4d2e-ae39-522f5c37a04d",
-          "offer_reference": "3DTS-DSS501-GRA",
-          "sku": "3DTS-DSS501-GRA",
-          "quantity": 1,
-          "quantity_shipped": 1,
-          "quantity_cancelled": 0,
-          "unit_price": 20.49,
-          "total_price": 20.49,
-          "commission": 3.19,
-          "fulfilment_method": "FBR",
-          "distribution_party": "RETAILER",
-          "cancellation_request": false,
-          "latest_changed_at": "2026-12-16T17:05:31+01:00"
-        }
-      ]
-    },
-    {
-      "bol_order_id": "C000N57WJ3",
-      "order_placed_at": "2026-12-15T18:03:00+01:00",
-      "customer_country_code": "NL",
-      "pickup_point": false,
-      "total_order_amount": 15.49,
-      "total_commission": 1.01,
-      "eans": [
-        "9502163482132"
-      ],
-      "offer_references": [],
-      "line_items": [
-        {
-          "bol_order_item_id": "4053658868",
-          "ean": "9502163482132",
-          "product_name": "Wandbeugel voor switch - geschikt voor Unifi USW Lite 8 & 16 POE",
-          "offer_id": "9452ecb2-fb08-40ca-9bac-5ecac48d376c",
-          "offer_reference": null,
-          "sku": null,
-          "quantity": 1,
-          "quantity_shipped": 1,
-          "quantity_cancelled": 0,
-          "unit_price": 15.49,
-          "total_price": 15.49,
-          "commission": 1.01,
-          "fulfilment_method": "FBR",
-          "distribution_party": "RETAILER",
-          "cancellation_request": false,
-          "latest_changed_at": "2026-12-16T16:55:30+01:00"
         }
       ]
     },
@@ -344,38 +278,6 @@
       ]
     },
     {
-      "bol_order_id": "C000NKHMHD",
-      "order_placed_at": "2026-12-20T22:56:23+01:00",
-      "customer_country_code": "NL",
-      "pickup_point": false,
-      "total_order_amount": 23.1,
-      "total_commission": 4.62,
-      "eans": [
-        "9504741952723"
-      ],
-      "offer_references": [],
-      "line_items": [
-        {
-          "bol_order_item_id": "4058210711",
-          "ean": "9504741952723",
-          "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
-          "offer_id": "4f7f61fc-dd0b-4e4a-b0ff-f1006587d7ea",
-          "offer_reference": null,
-          "sku": null,
-          "quantity": 1,
-          "quantity_shipped": 0,
-          "quantity_cancelled": 0,
-          "unit_price": 23.1,
-          "total_price": 23.1,
-          "commission": 4.62,
-          "fulfilment_method": "FBR",
-          "distribution_party": "RETAILER",
-          "cancellation_request": false,
-          "latest_changed_at": "2026-12-20T22:57:17+01:00"
-        }
-      ]
-    },
-    {
       "bol_order_id": "C000NH8HWP",
       "order_placed_at": "2026-12-19T19:35:35+01:00",
       "customer_country_code": "BE",
@@ -410,8 +312,106 @@
       ]
     },
     {
-      "bol_order_id": "C000NJLNP9",
-      "order_placed_at": "2026-12-20T15:59:43+01:00",
+      "bol_order_id": "C000NL1MJN",
+      "order_placed_at": "2026-12-21T10:53:09+01:00",
+      "customer_country_code": "NL",
+      "pickup_point": false,
+      "total_order_amount": 23.5,
+      "total_commission": 4.68,
+      "eans": [
+        "9509658425575"
+      ],
+      "offer_references": [
+        "U0-INRG-KJHL"
+      ],
+      "line_items": [
+        {
+          "bol_order_item_id": "4058443626",
+          "ean": "9509658425575",
+          "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
+          "offer_id": "d50f0199-3a3a-4761-9008-56332bff4cc4",
+          "offer_reference": "U0-INRG-KJHL",
+          "sku": "U0-INRG-KJHL",
+          "quantity": 1,
+          "quantity_shipped": 1,
+          "quantity_cancelled": 0,
+          "unit_price": 23.5,
+          "total_price": 23.5,
+          "commission": 4.68,
+          "fulfilment_method": "FBR",
+          "distribution_party": "RETAILER",
+          "cancellation_request": false,
+          "latest_changed_at": "2026-12-21T17:25:17+01:00"
+        }
+      ]
+    },
+    {
+      "bol_order_id": "C000NL0R75",
+      "order_placed_at": "2026-12-21T10:34:49+01:00",
+      "customer_country_code": "NL",
+      "pickup_point": false,
+      "total_order_amount": 23.1,
+      "total_commission": 4.62,
+      "eans": [
+        "9504741952723"
+      ],
+      "offer_references": [],
+      "line_items": [
+        {
+          "bol_order_item_id": "4058430916",
+          "ean": "9504741952723",
+          "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
+          "offer_id": "4f7f61fc-dd0b-4e4a-b0ff-f1006587d7ea",
+          "offer_reference": null,
+          "sku": null,
+          "quantity": 1,
+          "quantity_shipped": 1,
+          "quantity_cancelled": 0,
+          "unit_price": 23.1,
+          "total_price": 23.1,
+          "commission": 4.62,
+          "fulfilment_method": "FBR",
+          "distribution_party": "RETAILER",
+          "cancellation_request": false,
+          "latest_changed_at": "2026-12-21T17:20:32+01:00"
+        }
+      ]
+    },
+    {
+      "bol_order_id": "C000NKHMHD",
+      "order_placed_at": "2026-12-20T22:56:23+01:00",
+      "customer_country_code": "NL",
+      "pickup_point": false,
+      "total_order_amount": 23.1,
+      "total_commission": 4.62,
+      "eans": [
+        "9504741952723"
+      ],
+      "offer_references": [],
+      "line_items": [
+        {
+          "bol_order_item_id": "4058210711",
+          "ean": "9504741952723",
+          "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
+          "offer_id": "4f7f61fc-dd0b-4e4a-b0ff-f1006587d7ea",
+          "offer_reference": null,
+          "sku": null,
+          "quantity": 1,
+          "quantity_shipped": 1,
+          "quantity_cancelled": 0,
+          "unit_price": 23.1,
+          "total_price": 23.1,
+          "commission": 4.62,
+          "fulfilment_method": "FBR",
+          "distribution_party": "RETAILER",
+          "cancellation_request": false,
+          "latest_changed_at": "2026-12-21T17:20:16+01:00"
+        }
+      ]
+    },
+    {
+      "bol_order_id": "C000NKXKCR",
+      "order_placed_at": "2026-12-21T10:11:24+01:00",
       "customer_country_code": "NL",
       "pickup_point": false,
       "total_order_amount": 23.55,
@@ -424,14 +424,14 @@
       ],
       "line_items": [
         {
-          "bol_order_item_id": "4057823703",
+          "bol_order_item_id": "4058408618",
           "ean": "8721516390691",
           "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
           "offer_id": "83f38fe8-6b9c-4d2e-ae39-522f5c37a04d",
           "offer_reference": "3DTS-DSS501-GRA",
           "sku": "3DTS-DSS501-GRA",
           "quantity": 1,
-          "quantity_shipped": 0,
+          "quantity_shipped": 1,
           "quantity_cancelled": 0,
           "unit_price": 23.55,
           "total_price": 23.55,
@@ -439,7 +439,7 @@
           "fulfilment_method": "FBR",
           "distribution_party": "RETAILER",
           "cancellation_request": false,
-          "latest_changed_at": "2026-12-20T16:00:49+01:00"
+          "latest_changed_at": "2026-12-21T17:15:30+01:00"
         }
       ]
     },
@@ -465,7 +465,7 @@
           "offer_reference": "3DTS-DSS501-GRA",
           "sku": "3DTS-DSS501-GRA",
           "quantity": 1,
-          "quantity_shipped": 0,
+          "quantity_shipped": 1,
           "quantity_cancelled": 0,
           "unit_price": 23.55,
           "total_price": 23.55,
@@ -473,41 +473,41 @@
           "fulfilment_method": "FBR",
           "distribution_party": "RETAILER",
           "cancellation_request": false,
-          "latest_changed_at": "2026-12-20T15:31:51+01:00"
+          "latest_changed_at": "2026-12-21T17:10:32+01:00"
         }
       ]
     },
     {
-      "bol_order_id": "C000NL1MJN",
-      "order_placed_at": "2026-12-21T10:53:09+01:00",
+      "bol_order_id": "C000NJLNP9",
+      "order_placed_at": "2026-12-20T15:59:43+01:00",
       "customer_country_code": "NL",
       "pickup_point": false,
-      "total_order_amount": 23.5,
-      "total_commission": 4.68,
+      "total_order_amount": 23.55,
+      "total_commission": 3.65,
       "eans": [
-        "9509658425575"
+        "8721516390691"
       ],
       "offer_references": [
-        "U0-INRG-KJHL"
+        "3DTS-DSS501-GRA"
       ],
       "line_items": [
         {
-          "bol_order_item_id": "4058443626",
-          "ean": "9509658425575",
-          "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
-          "offer_id": "d50f0199-3a3a-4761-9008-56332bff4cc4",
-          "offer_reference": "U0-INRG-KJHL",
-          "sku": "U0-INRG-KJHL",
+          "bol_order_item_id": "4057823703",
+          "ean": "8721516390691",
+          "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
+          "offer_id": "83f38fe8-6b9c-4d2e-ae39-522f5c37a04d",
+          "offer_reference": "3DTS-DSS501-GRA",
+          "sku": "3DTS-DSS501-GRA",
           "quantity": 1,
-          "quantity_shipped": 0,
+          "quantity_shipped": 1,
           "quantity_cancelled": 0,
-          "unit_price": 23.5,
-          "total_price": 23.5,
-          "commission": 4.68,
+          "unit_price": 23.55,
+          "total_price": 23.55,
+          "commission": 3.65,
           "fulfilment_method": "FBR",
           "distribution_party": "RETAILER",
           "cancellation_request": false,
-          "latest_changed_at": "2026-12-21T10:53:45+01:00"
+          "latest_changed_at": "2026-12-21T17:10:26+01:00"
         }
       ]
     },
@@ -542,38 +542,6 @@
           "distribution_party": "RETAILER",
           "cancellation_request": false,
           "latest_changed_at": "2026-12-21T10:40:38+01:00"
-        }
-      ]
-    },
-    {
-      "bol_order_id": "C000NL0R75",
-      "order_placed_at": "2026-12-21T10:34:49+01:00",
-      "customer_country_code": "NL",
-      "pickup_point": false,
-      "total_order_amount": 23.1,
-      "total_commission": 4.62,
-      "eans": [
-        "9504741952723"
-      ],
-      "offer_references": [],
-      "line_items": [
-        {
-          "bol_order_item_id": "4058430916",
-          "ean": "9504741952723",
-          "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
-          "offer_id": "4f7f61fc-dd0b-4e4a-b0ff-f1006587d7ea",
-          "offer_reference": null,
-          "sku": null,
-          "quantity": 1,
-          "quantity_shipped": 0,
-          "quantity_cancelled": 0,
-          "unit_price": 23.1,
-          "total_price": 23.1,
-          "commission": 4.62,
-          "fulfilment_method": "FBR",
-          "distribution_party": "RETAILER",
-          "cancellation_request": false,
-          "latest_changed_at": "2026-12-21T10:35:52+01:00"
         }
       ]
     },
@@ -714,8 +682,8 @@
       ]
     },
     {
-      "bol_order_id": "C000NKXKCR",
-      "order_placed_at": "2026-12-21T10:11:24+01:00",
+      "bol_order_id": "C000NM1ML1",
+      "order_placed_at": "2026-12-21T18:03:46+01:00",
       "customer_country_code": "NL",
       "pickup_point": false,
       "total_order_amount": 23.55,
@@ -728,14 +696,14 @@
       ],
       "line_items": [
         {
-          "bol_order_item_id": "4058408618",
+          "bol_order_item_id": "4058872938",
           "ean": "8721516390691",
           "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
           "offer_id": "83f38fe8-6b9c-4d2e-ae39-522f5c37a04d",
           "offer_reference": "3DTS-DSS501-GRA",
           "sku": "3DTS-DSS501-GRA",
           "quantity": 1,
-          "quantity_shipped": 0,
+          "quantity_shipped": 1,
           "quantity_cancelled": 0,
           "unit_price": 23.55,
           "total_price": 23.55,
@@ -743,7 +711,7 @@
           "fulfilment_method": "FBR",
           "distribution_party": "RETAILER",
           "cancellation_request": false,
-          "latest_changed_at": "2026-12-21T10:12:20+01:00"
+          "latest_changed_at": "2026-12-22T11:50:27+01:00"
         }
       ]
     }
@@ -751,8 +719,8 @@
   "warnings": [],
   "credentials_configured": true,
   "totals": {
-    "order_count": 22,
-    "total_order_amount": 518.05,
-    "total_commission": 83.02
+    "order_count": 21,
+    "total_order_amount": 505.62,
+    "total_commission": 82.47
   }
 }

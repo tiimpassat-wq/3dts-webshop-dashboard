@@ -1,156 +1,18 @@
 {
-  "generated_at": "2026-12-21T12:57:13.663Z",
+  "generated_at": "2026-12-22T12:40:41.880Z",
   "period": "last_7_days",
-  "date_from": "2026-12-15",
-  "date_to_exclusive": "2026-12-22",
+  "date_from": "2026-12-16",
+  "date_to_exclusive": "2026-12-23",
   "timezone": "Europe/Amsterdam",
   "warnings": [],
   "totals": {
-    "order_count": 29,
-    "item_count": 33,
-    "total_order_amount": 693.55,
-    "shipping_paid_by_customer": 23.5,
+    "order_count": 26,
+    "item_count": 28,
+    "total_order_amount": 636.87,
+    "shipping_paid_by_customer": 11.75,
     "discount": 0
   },
   "orders": [
-    {
-      "order_number": "#3dts2083",
-      "date": "2026-12-15T17:04:21Z",
-      "channel_source": "bol",
-      "customer_country_code": "NL",
-      "customer_country": "Netherlands",
-      "shipping_paid_by_customer": 0,
-      "shipping_title": null,
-      "discount": 0,
-      "total_order_amount": 15.49,
-      "currency": "EUR",
-      "payment_status": "PAID",
-      "fulfillment_status": "FULFILLED",
-      "tags": [
-        "Bol",
-        "Bol-C000N57WJ3"
-      ],
-      "landing_site": null,
-      "referring_site": null,
-      "referral_code": null,
-      "line_items": [
-        {
-          "product_name": "Wandbeugel voor switch - geschikt voor Unifi USW Lite 8 & 16 POE",
-          "variant_id": "62781995286877",
-          "variant_gid": "gid://shopify/ProductVariant/62781995286877",
-          "sku": "627819952868_0CD6",
-          "barcode": "8721516390394",
-          "ean": "8721516390394",
-          "quantity": 1,
-          "product_sale_price": 15.49,
-          "original_unit_price": 15.49,
-          "line_discount": 0,
-          "currency": "EUR"
-        }
-      ]
-    },
-    {
-      "order_number": "#3dts2084",
-      "date": "2026-12-15T18:40:35Z",
-      "channel_source": "web",
-      "customer_country_code": "NL",
-      "customer_country": "Netherlands",
-      "shipping_paid_by_customer": 4.65,
-      "shipping_title": "Nederland",
-      "discount": 0,
-      "total_order_amount": 14.65,
-      "currency": "EUR",
-      "payment_status": "PAID",
-      "fulfillment_status": "FULFILLED",
-      "tags": [],
-      "landing_site": "https://3dts.shop/products/geleiderailadapter-makita-dss501-cirkelzaag",
-      "referring_site": null,
-      "referral_code": null,
-      "line_items": [
-        {
-          "product_name": "Geleiderailadapter voor Makita DSS501 cirkelzaag",
-          "variant_id": "66045779870045",
-          "variant_gid": "gid://shopify/ProductVariant/66045779870045",
-          "sku": "3DTS-DSS501-GRA",
-          "barcode": "8721516390691",
-          "ean": "8721516390691",
-          "quantity": 1,
-          "product_sale_price": 10,
-          "original_unit_price": 10,
-          "line_discount": 0,
-          "currency": "EUR"
-        }
-      ]
-    },
-    {
-      "order_number": "#3dts2085",
-      "date": "2026-12-15T20:10:41Z",
-      "channel_source": "web",
-      "customer_country_code": "NL",
-      "customer_country": "Netherlands",
-      "shipping_paid_by_customer": 7.1,
-      "shipping_title": "Pakket",
-      "discount": 0,
-      "total_order_amount": 29.6,
-      "currency": "EUR",
-      "payment_status": "PAID",
-      "fulfillment_status": "FULFILLED",
-      "tags": [],
-      "landing_site": "https://3dts.shop/",
-      "referring_site": "https://www.google.com/",
-      "referral_code": null,
-      "line_items": [
-        {
-          "product_name": "Accuhouder Hikoki / Hitachi / Metabo 18V - Zwart / 3 voudig",
-          "variant_id": "62826209804637",
-          "variant_gid": "gid://shopify/ProductVariant/62826209804637",
-          "sku": "57425463443805_Zwart3voudig5B086",
-          "barcode": "8721516390417",
-          "ean": "8721516390417",
-          "quantity": 3,
-          "product_sale_price": 7.5,
-          "original_unit_price": 7.5,
-          "line_discount": 0,
-          "currency": "EUR"
-        }
-      ]
-    },
-    {
-      "order_number": "#3dts2086",
-      "date": "2026-12-15T21:54:21Z",
-      "channel_source": "bol",
-      "customer_country_code": "NL",
-      "customer_country": "Netherlands",
-      "shipping_paid_by_customer": 0,
-      "shipping_title": null,
-      "discount": 0,
-      "total_order_amount": 20.49,
-      "currency": "EUR",
-      "payment_status": "PAID",
-      "fulfillment_status": "FULFILLED",
-      "tags": [
-        "Bol",
-        "Bol-C000N62H35"
-      ],
-      "landing_site": null,
-      "referring_site": null,
-      "referral_code": null,
-      "line_items": [
-        {
-          "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
-          "variant_id": "66045779870045",
-          "variant_gid": "gid://shopify/ProductVariant/66045779870045",
-          "sku": "3DTS-DSS501-GRA",
-          "barcode": "8721516390691",
-          "ean": "8721516390691",
-          "quantity": 1,
-          "product_sale_price": 20.49,
-          "original_unit_price": 20.49,
-          "line_discount": 0,
-          "currency": "EUR"
-        }
-      ]
-    },
     {
       "order_number": "#3dts2087",
       "date": "2026-12-16T11:24:21Z",
@@ -166,7 +28,8 @@
       "fulfillment_status": "UNFULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000N6NHPW"
+        "Bol-C000N6NHPW",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -235,7 +98,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000N775K6"
+        "Bol-C000N775K6",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -308,7 +172,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000N7X15P"
+        "Bol-C000N7X15P",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -377,7 +242,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000N97T9T"
+        "Bol-C000N97T9T",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -413,7 +279,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000N98L93"
+        "Bol-C000N98L93",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -449,7 +316,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NCDF73"
+        "Bol-C000NCDF73",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -485,7 +353,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000ND0LM4"
+        "Bol-C000ND0LM4",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -521,7 +390,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NDX56K"
+        "Bol-C000NDX56K",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -595,7 +465,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NH8HWP"
+        "Bol-C000NH8HWP",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -631,7 +502,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NHF8K6"
+        "Bol-C000NHF8K6",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -667,7 +539,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NJ1X6H"
+        "Bol-C000NJ1X6H",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -703,7 +576,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NJ4957"
+        "Bol-C000NJ4957",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -739,7 +613,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NJ84W8"
+        "Bol-C000NJ84W8",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -775,7 +650,8 @@
       "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NJFW6P"
+        "Bol-C000NJFW6P",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -808,10 +684,11 @@
       "total_order_amount": 23.55,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NJK92M"
+        "Bol-C000NJK92M",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -844,10 +721,11 @@
       "total_order_amount": 23.55,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NJLNP9"
+        "Bol-C000NJLNP9",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -880,7 +758,7 @@
       "total_order_amount": 23.95,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [
         "Amazon",
         "Amazon-BE",
@@ -917,10 +795,11 @@
       "total_order_amount": 23.1,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NKHMHD"
+        "Bol-C000NKHMHD",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -953,10 +832,11 @@
       "total_order_amount": 23.55,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NKXKCR"
+        "Bol-C000NKXKCR",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -989,10 +869,11 @@
       "total_order_amount": 23.1,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NL0R75"
+        "Bol-C000NL0R75",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1025,10 +906,11 @@
       "total_order_amount": 23.5,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NL1MJN"
+        "Bol-C000NL1MJN",
+        "judgeme_excluded"
       ],
       "landing_site": null,
       "referring_site": null,
@@ -1044,6 +926,43 @@
           "quantity": 1,
           "product_sale_price": 23.5,
           "original_unit_price": 23.5,
+          "line_discount": 0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "order_number": "#3dts2112",
+      "date": "2026-12-21T17:04:21Z",
+      "channel_source": "bol",
+      "customer_country_code": "NL",
+      "customer_country": "Netherlands",
+      "shipping_paid_by_customer": 0,
+      "shipping_title": null,
+      "discount": 0,
+      "total_order_amount": 23.55,
+      "currency": "EUR",
+      "payment_status": "PAID",
+      "fulfillment_status": "FULFILLED",
+      "tags": [
+        "Bol",
+        "Bol-C000NM1ML1",
+        "judgeme_excluded"
+      ],
+      "landing_site": null,
+      "referring_site": null,
+      "referral_code": null,
+      "line_items": [
+        {
+          "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
+          "variant_id": "66045779870045",
+          "variant_gid": "gid://shopify/ProductVariant/66045779870045",
+          "sku": "3DTS-DSS501-GRA",
+          "barcode": "8721516390691",
+          "ean": "8721516390691",
+          "quantity": 1,
+          "product_sale_price": 23.55,
+          "original_unit_price": 23.55,
           "line_discount": 0,
           "currency": "EUR"
         }
