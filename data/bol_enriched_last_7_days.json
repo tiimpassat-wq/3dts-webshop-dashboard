@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-22T12:40:57.320Z",
+  "generated_at": "2026-12-23T12:17:17.271Z",
   "period": "last_7_days",
-  "date_from": "2026-12-16",
-  "date_to_exclusive": "2026-12-23",
+  "date_from": "2026-12-17",
+  "date_to_exclusive": "2026-12-24",
   "source_files": {
     "shopify": "shopify_orders_last_7_days.json",
     "bol_raw": "bol_orders_raw_last_7_days.json"
@@ -11,8 +11,8 @@
     "bol_orders": 21,
     "matched_orders": 21,
     "missing_in_shopify": 0,
-    "total_bol_revenue": 505.62,
-    "total_bol_commission": 82.47
+    "total_bol_revenue": 496.6,
+    "total_bol_commission": 76.35
   },
   "warnings": [],
   "matches": [
@@ -20,141 +20,9 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2089",
-      "shopify_order_date": "2026-12-16T15:44:21Z",
-      "shopify_total_order_amount": 19.95,
-      "channel": "bol.com",
-      "bol": {
-        "bol_order_id": "C000N775K6",
-        "order_placed_at": "2026-12-16T16:40:01+01:00",
-        "customer_country_code": "NL",
-        "pickup_point": false,
-        "total_order_amount": 19.95,
-        "total_commission": 3.53,
-        "eans": [
-          "9509658425575"
-        ],
-        "offer_references": [
-          "U0-INRG-KJHL"
-        ],
-        "line_items": [
-          {
-            "bol_order_item_id": "4054557772",
-            "ean": "9509658425575",
-            "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
-            "offer_id": "d50f0199-3a3a-4761-9008-56332bff4cc4",
-            "offer_reference": "U0-INRG-KJHL",
-            "sku": "U0-INRG-KJHL",
-            "quantity": 1,
-            "quantity_shipped": 1,
-            "quantity_cancelled": 0,
-            "unit_price": 19.95,
-            "total_price": 19.95,
-            "commission": 3.53,
-            "fulfilment_method": "FBR",
-            "distribution_party": "RETAILER",
-            "cancellation_request": false,
-            "latest_changed_at": "2026-12-16T19:25:26+01:00"
-          }
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "match_status": "matched",
-      "match_method": "identifier_or_sku_tag_source",
-      "confidence": 0.95,
-      "shopify_order_number": "#3dts2087",
-      "shopify_order_date": "2026-12-16T11:24:21Z",
-      "shopify_total_order_amount": 50.98,
-      "channel": "bol.com",
-      "bol": {
-        "bol_order_id": "C000N6NHPW",
-        "order_placed_at": "2026-12-16T12:21:16+01:00",
-        "customer_country_code": "NL",
-        "pickup_point": false,
-        "total_order_amount": 50.98,
-        "total_commission": 9.95,
-        "eans": [
-          "9503764519746"
-        ],
-        "offer_references": [
-          "Hiltinuronaccu3dts.shop"
-        ],
-        "line_items": [
-          {
-            "bol_order_item_id": "4054325992",
-            "ean": "9503764519746",
-            "product_name": "Accuhouder geschikt voor Hilti Nuron 22V - Wandmontage",
-            "offer_id": "46a9ea81-bcbb-4ab4-82e0-93c3607908ec",
-            "offer_reference": "Hiltinuronaccu3dts.shop",
-            "sku": "Hiltinuronaccu3dts.shop",
-            "quantity": 2,
-            "quantity_shipped": 0,
-            "quantity_cancelled": 2,
-            "unit_price": 25.49,
-            "total_price": 50.98,
-            "commission": 9.95,
-            "fulfilment_method": "FBR",
-            "distribution_party": "RETAILER",
-            "cancellation_request": true,
-            "latest_changed_at": "2026-12-16T12:33:05+01:00"
-          }
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "match_status": "matched",
-      "match_method": "identifier_or_sku_tag_source",
-      "confidence": 0.95,
-      "shopify_order_number": "#3dts2091",
-      "shopify_order_date": "2026-12-16T20:39:20Z",
-      "shopify_total_order_amount": 21.49,
-      "channel": "bol.com",
-      "bol": {
-        "bol_order_id": "C000N7X15P",
-        "order_placed_at": "2026-12-16T21:36:05+01:00",
-        "customer_country_code": "NL",
-        "pickup_point": false,
-        "total_order_amount": 21.49,
-        "total_commission": 4.37,
-        "eans": [
-          "9501537169884"
-        ],
-        "offer_references": [
-          "3DTS"
-        ],
-        "line_items": [
-          {
-            "bol_order_item_id": "4054869699",
-            "ean": "9501537169884",
-            "product_name": "Accuhouder - geschikt voor Bosch Professional 18V - 4 accu's",
-            "offer_id": "9893575b-c8e4-4f32-b2e8-e26c4a8c2b86",
-            "offer_reference": "3DTS",
-            "sku": "3DTS",
-            "quantity": 1,
-            "quantity_shipped": 1,
-            "quantity_cancelled": 0,
-            "unit_price": 21.49,
-            "total_price": 21.49,
-            "commission": 4.37,
-            "fulfilment_method": "FBR",
-            "distribution_party": "RETAILER",
-            "cancellation_request": false,
-            "latest_changed_at": "2026-12-17T18:50:25+01:00"
-          }
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "match_status": "matched",
-      "match_method": "identifier_or_sku_tag_source",
-      "confidence": 0.95,
-      "shopify_order_number": "#3dts2090",
-      "shopify_order_date": "2026-12-16T19:29:36Z",
-      "shopify_total_order_amount": 20.5,
+      "shopify_order_number": "#3dts2093",
+      "shopify_order_date": "2026-12-17T16:04:21Z",
+      "shopify_total_order_amount": 23.55,
       "channel": "bol.com",
       "bol": {
         "bol_order_id": "C000N97T9T",
@@ -196,8 +64,8 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2093",
-      "shopify_order_date": "2026-12-17T16:04:21Z",
+      "shopify_order_number": "#3dts2094",
+      "shopify_order_date": "2026-12-17T16:39:23Z",
       "shopify_total_order_amount": 23.55,
       "channel": "bol.com",
       "bol": {
@@ -240,8 +108,8 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2094",
-      "shopify_order_date": "2026-12-17T16:39:23Z",
+      "shopify_order_number": "#3dts2096",
+      "shopify_order_date": "2026-12-18T13:59:22Z",
       "shopify_total_order_amount": 23.55,
       "channel": "bol.com",
       "bol": {
@@ -328,8 +196,8 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2096",
-      "shopify_order_date": "2026-12-18T13:59:22Z",
+      "shopify_order_number": "#3dts2097",
+      "shopify_order_date": "2026-12-18T23:04:21Z",
       "shopify_total_order_amount": 23.55,
       "channel": "bol.com",
       "bol": {
@@ -544,8 +412,8 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2097",
-      "shopify_order_date": "2026-12-18T23:04:21Z",
+      "shopify_order_number": "#3dts2100",
+      "shopify_order_date": "2026-12-19T20:19:20Z",
       "shopify_total_order_amount": 23.55,
       "channel": "bol.com",
       "bol": {
@@ -588,8 +456,8 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2100",
-      "shopify_order_date": "2026-12-19T20:19:20Z",
+      "shopify_order_number": "#3dts2101",
+      "shopify_order_date": "2026-12-20T10:14:30Z",
       "shopify_total_order_amount": 23.55,
       "channel": "bol.com",
       "bol": {
@@ -632,8 +500,8 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2101",
-      "shopify_order_date": "2026-12-20T10:14:30Z",
+      "shopify_order_number": "#3dts2103",
+      "shopify_order_date": "2026-12-20T12:14:22Z",
       "shopify_total_order_amount": 23.55,
       "channel": "bol.com",
       "bol": {
@@ -676,8 +544,8 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2103",
-      "shopify_order_date": "2026-12-20T12:14:22Z",
+      "shopify_order_number": "#3dts2104",
+      "shopify_order_date": "2026-12-20T13:44:21Z",
       "shopify_total_order_amount": 23.55,
       "channel": "bol.com",
       "bol": {
@@ -764,8 +632,8 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2104",
-      "shopify_order_date": "2026-12-20T13:44:21Z",
+      "shopify_order_number": "#3dts2105",
+      "shopify_order_date": "2026-12-20T14:34:21Z",
       "shopify_total_order_amount": 23.55,
       "channel": "bol.com",
       "bol": {
@@ -808,8 +676,8 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2105",
-      "shopify_order_date": "2026-12-20T14:34:21Z",
+      "shopify_order_number": "#3dts2106",
+      "shopify_order_date": "2026-12-20T15:04:21Z",
       "shopify_total_order_amount": 23.55,
       "channel": "bol.com",
       "bol": {
@@ -852,9 +720,9 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2106",
-      "shopify_order_date": "2026-12-20T15:04:21Z",
-      "shopify_total_order_amount": 23.55,
+      "shopify_order_number": "#3dts2107",
+      "shopify_order_date": "2026-12-20T16:42:38Z",
+      "shopify_total_order_amount": 23.95,
       "channel": "bol.com",
       "bol": {
         "bol_order_id": "C000NJ1X6H",
@@ -896,9 +764,9 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2107",
-      "shopify_order_date": "2026-12-20T16:42:38Z",
-      "shopify_total_order_amount": 23.95,
+      "shopify_order_number": "#3dts2109",
+      "shopify_order_date": "2026-12-21T09:14:21Z",
+      "shopify_total_order_amount": 23.55,
       "channel": "bol.com",
       "bol": {
         "bol_order_id": "C000NM1ML1",
@@ -931,6 +799,138 @@
             "distribution_party": "RETAILER",
             "cancellation_request": false,
             "latest_changed_at": "2026-12-22T11:50:27+01:00"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "match_status": "matched",
+      "match_method": "identifier_or_sku_tag_source",
+      "confidence": 0.95,
+      "shopify_order_number": "#3dts2113",
+      "shopify_order_date": "2026-12-22T20:18:32Z",
+      "shopify_total_order_amount": 34.8,
+      "channel": "bol.com",
+      "bol": {
+        "bol_order_id": "C000NP7M95",
+        "order_placed_at": "2026-12-22T20:02:35+01:00",
+        "customer_country_code": "BE",
+        "pickup_point": false,
+        "total_order_amount": 34.8,
+        "total_commission": 2.13,
+        "eans": [
+          "9504496393390"
+        ],
+        "offer_references": [
+          "3DTS"
+        ],
+        "line_items": [
+          {
+            "bol_order_item_id": "4059837849",
+            "ean": "9504496393390",
+            "product_name": "Wandbeugel geschikt voor Unifi U6 Pro",
+            "offer_id": "deb245b2-0cac-4c73-9bcc-0c42c342316b",
+            "offer_reference": "3DTS",
+            "sku": "3DTS",
+            "quantity": 2,
+            "quantity_shipped": 2,
+            "quantity_cancelled": 0,
+            "unit_price": 17.4,
+            "total_price": 34.8,
+            "commission": 2.13,
+            "fulfilment_method": "FBR",
+            "distribution_party": "RETAILER",
+            "cancellation_request": false,
+            "latest_changed_at": "2026-12-23T08:51:32+01:00"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "match_status": "matched",
+      "match_method": "identifier_or_sku_tag_source",
+      "confidence": 0.95,
+      "shopify_order_number": "#3dts2114",
+      "shopify_order_date": "2026-12-23T06:24:22Z",
+      "shopify_total_order_amount": 24.3,
+      "channel": "bol.com",
+      "bol": {
+        "bol_order_id": "C000NPPMRW",
+        "order_placed_at": "2026-12-23T07:21:32+01:00",
+        "customer_country_code": "BE",
+        "pickup_point": false,
+        "total_order_amount": 24.3,
+        "total_commission": 4.8,
+        "eans": [
+          "8721516390752"
+        ],
+        "offer_references": [
+          "3DTS-B6699809804B4DCC"
+        ],
+        "line_items": [
+          {
+            "bol_order_item_id": "4060067009",
+            "ean": "8721516390752",
+            "product_name": "Wandhouder voor Makita DUB186 bladblazer met 18V-accuhouder – zwart mat PETG",
+            "offer_id": "3d93db0f-a4ef-49ff-9c0a-0e20dee1e0c7",
+            "offer_reference": "3DTS-B6699809804B4DCC",
+            "sku": "3DTS-B6699809804B4DCC",
+            "quantity": 1,
+            "quantity_shipped": 0,
+            "quantity_cancelled": 1,
+            "unit_price": 24.3,
+            "total_price": 24.3,
+            "commission": 4.8,
+            "fulfilment_method": "FBR",
+            "distribution_party": "RETAILER",
+            "cancellation_request": true,
+            "latest_changed_at": "2026-12-23T08:08:34+01:00"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "match_status": "matched",
+      "match_method": "identifier_or_sku_tag_source",
+      "confidence": 0.95,
+      "shopify_order_number": "#3dts2115",
+      "shopify_order_date": "2026-12-23T07:04:23Z",
+      "shopify_total_order_amount": 24.3,
+      "channel": "bol.com",
+      "bol": {
+        "bol_order_id": "C000NPT03N",
+        "order_placed_at": "2026-12-23T08:03:38+01:00",
+        "customer_country_code": "BE",
+        "pickup_point": false,
+        "total_order_amount": 24.3,
+        "total_commission": 4.8,
+        "eans": [
+          "8721516390752"
+        ],
+        "offer_references": [
+          "3DTS-B6699809804B4DCC"
+        ],
+        "line_items": [
+          {
+            "bol_order_item_id": "4060077470",
+            "ean": "8721516390752",
+            "product_name": "Wandhouder voor Makita DUB186 bladblazer met 18V-accuhouder – zwart mat PETG",
+            "offer_id": "3d93db0f-a4ef-49ff-9c0a-0e20dee1e0c7",
+            "offer_reference": "3DTS-B6699809804B4DCC",
+            "sku": "3DTS-B6699809804B4DCC",
+            "quantity": 1,
+            "quantity_shipped": 0,
+            "quantity_cancelled": 0,
+            "unit_price": 24.3,
+            "total_price": 24.3,
+            "commission": 4.8,
+            "fulfilment_method": "FBR",
+            "distribution_party": "RETAILER",
+            "cancellation_request": false,
+            "latest_changed_at": "2026-12-23T08:04:15+01:00"
           }
         ]
       },

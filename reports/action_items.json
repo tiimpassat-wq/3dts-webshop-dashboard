@@ -1,12 +1,18 @@
 {
-  "generated_at": "2026-12-22T12:40:57.985Z",
+  "generated_at": "2026-12-23T12:17:17.970Z",
   "actions": [
+    {
+      "type": "campagne pauzeren",
+      "priority": "high",
+      "campaign": "Bol Sponsored Products",
+      "reason": "Bol Ads ROAS laatste 7 dagen is 0; controleer zoektermen en biedingen voordat budget omhoog gaat."
+    },
     {
       "type": "product controleren",
       "priority": "high",
-      "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
-      "sku": "3DTS-DSS501-GRA",
-      "reason": "Bol commissie ontbreekt voor order #3dts2112; winst kan te hoog lijken."
+      "product_name": "Wandbeugel geschikt voor Unifi U6 Pro - Wit",
+      "sku": "3DTS-U6PRO",
+      "reason": "Bol commissie ontbreekt voor order #3dts2113; winst kan te hoog lijken."
     },
     {
       "type": "product controleren",
@@ -16,24 +22,17 @@
       "reason": "Bol commissie ontbreekt voor order #3dts2102; winst kan te hoog lijken."
     },
     {
-      "type": "bundel maken",
-      "priority": "medium",
-      "product_name": "Adaptateur de rail pour scie circulaire Makita DSS501 - PETG",
+      "type": "product controleren",
+      "priority": "high",
+      "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
       "sku": "3DTS-DSS501-GRA",
-      "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
+      "reason": "Bol commissie ontbreekt voor order #3dts2112; winst kan te hoog lijken."
     },
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Accuhouder geschikt voor Hilti Nuron 22V - Wandmontage",
-      "sku": "Hiltinuronaccu3dts.shop",
-      "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
-    },
-    {
-      "type": "bundel maken",
-      "priority": "medium",
-      "product_name": "UniFi Access Point Wandbeugel – Kantelbaar / Verstelbare Mount – Geschikt voor UAP-AC-LR, U6-LR, U6-Lite en U7-Lite – Wit",
-      "sku": "Unifikant3DTS.shop",
+      "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
+      "sku": "3DTS-DSS501-GRA",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
     {
@@ -46,8 +45,22 @@
     {
       "type": "bundel maken",
       "priority": "medium",
+      "product_name": "UniFi Access Point Wandbeugel – Kantelbaar / Verstelbare Mount – Geschikt voor UAP-AC-LR, U6-LR, U6-Lite en U7-Lite – Wit",
+      "sku": "Unifikant3DTS.shop",
+      "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
+    },
+    {
+      "type": "bundel maken",
+      "priority": "medium",
       "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
       "sku": "dc18rc3dts.shop",
+      "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
+    },
+    {
+      "type": "bundel maken",
+      "priority": "medium",
+      "product_name": "Wandbeugel geschikt voor Unifi U6 Pro - Wit",
+      "sku": "3DTS-U6PRO",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     }
   ]

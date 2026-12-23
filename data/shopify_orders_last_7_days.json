@@ -1,199 +1,18 @@
 {
-  "generated_at": "2026-12-22T12:40:41.880Z",
+  "generated_at": "2026-12-23T12:17:04.852Z",
   "period": "last_7_days",
-  "date_from": "2026-12-16",
-  "date_to_exclusive": "2026-12-23",
+  "date_from": "2026-12-17",
+  "date_to_exclusive": "2026-12-24",
   "timezone": "Europe/Amsterdam",
   "warnings": [],
   "totals": {
     "order_count": 26,
-    "item_count": 28,
-    "total_order_amount": 636.87,
-    "shipping_paid_by_customer": 11.75,
-    "discount": 0
+    "item_count": 33,
+    "total_order_amount": 634.25,
+    "shipping_paid_by_customer": 4.65,
+    "discount": 5.85
   },
   "orders": [
-    {
-      "order_number": "#3dts2087",
-      "date": "2026-12-16T11:24:21Z",
-      "channel_source": "bol",
-      "customer_country_code": "NL",
-      "customer_country": "Netherlands",
-      "shipping_paid_by_customer": 0,
-      "shipping_title": null,
-      "discount": 0,
-      "total_order_amount": 50.98,
-      "currency": "EUR",
-      "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
-      "tags": [
-        "Bol",
-        "Bol-C000N6NHPW",
-        "judgeme_excluded"
-      ],
-      "landing_site": null,
-      "referring_site": null,
-      "referral_code": null,
-      "line_items": [
-        {
-          "product_name": "Accuhouder geschikt voor Hilti Nuron 22V - Wandmontage",
-          "variant_id": "58706483183965",
-          "variant_gid": "gid://shopify/ProductVariant/58706483183965",
-          "sku": "Hiltinuronaccu3dts.shop",
-          "barcode": "08721516390066",
-          "ean": "08721516390066",
-          "quantity": 2,
-          "product_sale_price": 25.49,
-          "original_unit_price": 25.49,
-          "line_discount": 0,
-          "currency": "EUR"
-        }
-      ]
-    },
-    {
-      "order_number": "#3dts2088",
-      "date": "2026-12-16T11:31:23Z",
-      "channel_source": "web",
-      "customer_country_code": "NL",
-      "customer_country": "Netherlands",
-      "shipping_paid_by_customer": 7.1,
-      "shipping_title": "Pakket",
-      "discount": 0,
-      "total_order_amount": 45,
-      "currency": "EUR",
-      "payment_status": "PAID",
-      "fulfillment_status": "FULFILLED",
-      "tags": [],
-      "landing_site": "https://3dts.shop/",
-      "referring_site": "https://www.google.com/",
-      "referral_code": null,
-      "line_items": [
-        {
-          "product_name": "Accuhouder Hilti Nuron voor wandmontage",
-          "variant_id": "58706483183965",
-          "variant_gid": "gid://shopify/ProductVariant/58706483183965",
-          "sku": "Hiltinuronaccu3dts.shop",
-          "barcode": "08721516390066",
-          "ean": "08721516390066",
-          "quantity": 2,
-          "product_sale_price": 18.95,
-          "original_unit_price": 18.95,
-          "line_discount": 0,
-          "currency": "EUR"
-        }
-      ]
-    },
-    {
-      "order_number": "#3dts2089",
-      "date": "2026-12-16T15:44:21Z",
-      "channel_source": "bol",
-      "customer_country_code": "NL",
-      "customer_country": "Netherlands",
-      "shipping_paid_by_customer": 0,
-      "shipping_title": null,
-      "discount": 0,
-      "total_order_amount": 19.95,
-      "currency": "EUR",
-      "payment_status": "PAID",
-      "fulfillment_status": "FULFILLED",
-      "tags": [
-        "Bol",
-        "Bol-C000N775K6",
-        "judgeme_excluded"
-      ],
-      "landing_site": null,
-      "referring_site": null,
-      "referral_code": null,
-      "line_items": [
-        {
-          "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
-          "variant_id": "58085095440733",
-          "variant_gid": "gid://shopify/ProductVariant/58085095440733",
-          "sku": "dc18rd3dts.shop",
-          "barcode": "8721516390004",
-          "ean": "8721516390004",
-          "quantity": 1,
-          "product_sale_price": 19.95,
-          "original_unit_price": 19.95,
-          "line_discount": 0,
-          "currency": "EUR"
-        }
-      ]
-    },
-    {
-      "order_number": "#3dts2090",
-      "date": "2026-12-16T19:29:36Z",
-      "channel_source": "amazon",
-      "customer_country_code": "BE",
-      "customer_country": "Belgium",
-      "shipping_paid_by_customer": 0,
-      "shipping_title": "Amazon Standard",
-      "discount": 0,
-      "total_order_amount": 20.5,
-      "currency": "EUR",
-      "payment_status": "PAID",
-      "fulfillment_status": "FULFILLED",
-      "tags": [
-        "Amazon",
-        "Amazon-BE",
-        "FBM"
-      ],
-      "landing_site": null,
-      "referring_site": null,
-      "referral_code": null,
-      "line_items": [
-        {
-          "product_name": "Adaptateur de rail pour scie circulaire Makita DSS501 - PETG",
-          "variant_id": "66045779870045",
-          "variant_gid": "gid://shopify/ProductVariant/66045779870045",
-          "sku": "3DTS-DSS501-GRA",
-          "barcode": "8721516390691",
-          "ean": "8721516390691",
-          "quantity": 1,
-          "product_sale_price": 20.5,
-          "original_unit_price": 20.5,
-          "line_discount": 0,
-          "currency": "EUR"
-        }
-      ]
-    },
-    {
-      "order_number": "#3dts2091",
-      "date": "2026-12-16T20:39:20Z",
-      "channel_source": "bol",
-      "customer_country_code": "NL",
-      "customer_country": "Netherlands",
-      "shipping_paid_by_customer": 0,
-      "shipping_title": null,
-      "discount": 0,
-      "total_order_amount": 21.49,
-      "currency": "EUR",
-      "payment_status": "PAID",
-      "fulfillment_status": "FULFILLED",
-      "tags": [
-        "Bol",
-        "Bol-C000N7X15P",
-        "judgeme_excluded"
-      ],
-      "landing_site": null,
-      "referring_site": null,
-      "referral_code": null,
-      "line_items": [
-        {
-          "product_name": "Accuhouder - geschikt voor Bosch Professional 18V - 4 accu's - 4-voudig",
-          "variant_id": "57884320072029",
-          "variant_gid": "gid://shopify/ProductVariant/57884320072029",
-          "sku": "3DTS-BP18V-4",
-          "barcode": "8721516390585",
-          "ean": "8721516390585",
-          "quantity": 1,
-          "product_sale_price": 21.49,
-          "original_unit_price": 21.49,
-          "line_discount": 0,
-          "currency": "EUR"
-        }
-      ]
-    },
     {
       "order_number": "#3dts2092",
       "date": "2026-12-17T08:49:08Z",
@@ -963,6 +782,227 @@
           "quantity": 1,
           "product_sale_price": 23.55,
           "original_unit_price": 23.55,
+          "line_discount": 0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "order_number": "#3dts2113",
+      "date": "2026-12-22T20:18:32Z",
+      "channel_source": "bol",
+      "customer_country_code": "BE",
+      "customer_country": "Belgium",
+      "shipping_paid_by_customer": 0,
+      "shipping_title": null,
+      "discount": 0,
+      "total_order_amount": 34.8,
+      "currency": "EUR",
+      "payment_status": "PAID",
+      "fulfillment_status": "FULFILLED",
+      "tags": [
+        "Bol",
+        "Bol-C000NP7M95",
+        "judgeme_excluded"
+      ],
+      "landing_site": null,
+      "referring_site": null,
+      "referral_code": null,
+      "line_items": [
+        {
+          "product_name": "Wandbeugel geschikt voor Unifi U6 Pro - Wit",
+          "variant_id": "57415992607069",
+          "variant_gid": "gid://shopify/ProductVariant/57415992607069",
+          "sku": "3DTS-U6PRO",
+          "barcode": "8721516390127",
+          "ean": "8721516390127",
+          "quantity": 2,
+          "product_sale_price": 17.4,
+          "original_unit_price": 17.4,
+          "line_discount": 0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "order_number": "#3dts2114",
+      "date": "2026-12-23T06:24:22Z",
+      "channel_source": "bol",
+      "customer_country_code": "BE",
+      "customer_country": "Belgium",
+      "shipping_paid_by_customer": 0,
+      "shipping_title": null,
+      "discount": 0,
+      "total_order_amount": 24.3,
+      "currency": "EUR",
+      "payment_status": "PAID",
+      "fulfillment_status": "UNFULFILLED",
+      "tags": [
+        "Bol",
+        "Bol-C000NPPMRW",
+        "judgeme_excluded"
+      ],
+      "landing_site": null,
+      "referring_site": null,
+      "referral_code": null,
+      "line_items": [
+        {
+          "product_name": "Wandhouder voor Makita DUB186 bladblazer met 18V-accuhouder – zwart mat PETG",
+          "variant_id": "66776508105053",
+          "variant_gid": "gid://shopify/ProductVariant/66776508105053",
+          "sku": "3DTS-B6699809804B4DCC",
+          "barcode": "8721516390752",
+          "ean": "8721516390752",
+          "quantity": 1,
+          "product_sale_price": 24.3,
+          "original_unit_price": 24.3,
+          "line_discount": 0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "order_number": "#3dts2115",
+      "date": "2026-12-23T07:04:23Z",
+      "channel_source": "bol",
+      "customer_country_code": "BE",
+      "customer_country": "Belgium",
+      "shipping_paid_by_customer": 0,
+      "shipping_title": null,
+      "discount": 0,
+      "total_order_amount": 24.3,
+      "currency": "EUR",
+      "payment_status": "PAID",
+      "fulfillment_status": "UNFULFILLED",
+      "tags": [
+        "Bol",
+        "Bol-C000NPT03N",
+        "judgeme_excluded"
+      ],
+      "landing_site": null,
+      "referring_site": null,
+      "referral_code": null,
+      "line_items": [
+        {
+          "product_name": "Wandhouder voor Makita DUB186 bladblazer met 18V-accuhouder – zwart mat PETG",
+          "variant_id": "66776508105053",
+          "variant_gid": "gid://shopify/ProductVariant/66776508105053",
+          "sku": "3DTS-B6699809804B4DCC",
+          "barcode": "8721516390752",
+          "ean": "8721516390752",
+          "quantity": 1,
+          "product_sale_price": 24.3,
+          "original_unit_price": 24.3,
+          "line_discount": 0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "order_number": "#3dts2116",
+      "date": "2026-12-23T10:01:01Z",
+      "channel_source": "web",
+      "customer_country_code": "NL",
+      "customer_country": "Netherlands",
+      "shipping_paid_by_customer": 0,
+      "shipping_title": "Gratis Verzending",
+      "discount": 5.85,
+      "total_order_amount": 52.7,
+      "currency": "EUR",
+      "payment_status": "PAID",
+      "fulfillment_status": "UNFULFILLED",
+      "tags": [],
+      "landing_site": null,
+      "referring_site": null,
+      "referral_code": null,
+      "line_items": [
+        {
+          "product_name": "Wandhouder Makita multitool – DTM51 / DTM52 - DTM52",
+          "variant_id": "58791176110429",
+          "variant_gid": "gid://shopify/ProductVariant/58791176110429",
+          "sku": "587911761104_FB99",
+          "barcode": "8721516390233",
+          "ean": "8721516390233",
+          "quantity": 1,
+          "product_sale_price": 8.2,
+          "original_unit_price": 8.2,
+          "line_discount": 0,
+          "currency": "EUR"
+        },
+        {
+          "product_name": "Machinehouder Makita 18V LXT voor wandmontage - Zwart",
+          "variant_id": "57418014097757",
+          "variant_gid": "gid://shopify/ProductVariant/57418014097757",
+          "sku": "MachineLXT18V3DTS.shop",
+          "barcode": "08721516390035",
+          "ean": "08721516390035",
+          "quantity": 3,
+          "product_sale_price": 9.5,
+          "original_unit_price": 9.5,
+          "line_discount": 0,
+          "currency": "EUR"
+        },
+        {
+          "product_name": "Machinehouder Makita 12V CXT voor wandmontage",
+          "variant_id": "57653302624605",
+          "variant_gid": "gid://shopify/ProductVariant/57653302624605",
+          "sku": "576533026246_E457",
+          "barcode": "8721516390875",
+          "ean": "8721516390875",
+          "quantity": 2,
+          "product_sale_price": 5.95,
+          "original_unit_price": 5.95,
+          "line_discount": 0,
+          "currency": "EUR"
+        },
+        {
+          "product_name": "Universele Decoupeerzaag Wandhouder – 3D Geprint (PETG)",
+          "variant_id": "64020374389085",
+          "variant_gid": "gid://shopify/ProductVariant/64020374389085",
+          "sku": "640203743890_05A3",
+          "barcode": "8721516390639",
+          "ean": "8721516390639",
+          "quantity": 1,
+          "product_sale_price": 9.95,
+          "original_unit_price": 9.95,
+          "line_discount": 0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "order_number": "#3dts2117",
+      "date": "2026-12-23T11:51:22Z",
+      "channel_source": "amazon",
+      "customer_country_code": "NL",
+      "customer_country": "Netherlands",
+      "shipping_paid_by_customer": 0,
+      "shipping_title": "Amazon Standard",
+      "discount": 0,
+      "total_order_amount": 19.2,
+      "currency": "EUR",
+      "payment_status": "PAID",
+      "fulfillment_status": "UNFULFILLED",
+      "tags": [
+        "A1S25ADMT138N3",
+        "Amazon",
+        "Amazon-NL",
+        "FBM"
+      ],
+      "landing_site": null,
+      "referring_site": null,
+      "referral_code": null,
+      "line_items": [
+        {
+          "product_name": "Wandhouder geschikt voor Makita DC18RD duo-oplader - PETG zwart",
+          "variant_id": "58085095440733",
+          "variant_gid": "gid://shopify/ProductVariant/58085095440733",
+          "sku": "dc18rd3dts.shop",
+          "barcode": "8721516390004",
+          "ean": "8721516390004",
+          "quantity": 1,
+          "product_sale_price": 19.2,
+          "original_unit_price": 19.2,
           "line_discount": 0,
           "currency": "EUR"
         }
