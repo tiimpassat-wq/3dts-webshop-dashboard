@@ -1,20 +1,65 @@
 {
-  "generated_at": "2026-12-23T12:17:08.351Z",
+  "generated_at": "2026-12-24T12:25:33.433Z",
   "period": "daily",
-  "date_from": "2026-12-22",
-  "date_to_exclusive": "2026-12-23",
+  "date_from": "2026-12-23",
+  "date_to_exclusive": "2026-12-24",
   "source_files": {
     "shopify": "shopify_orders_daily.json",
     "bol_raw": "bol_orders_raw_daily.json"
   },
   "summary": {
-    "bol_orders": 0,
-    "matched_orders": 0,
+    "bol_orders": 1,
+    "matched_orders": 1,
     "missing_in_shopify": 0,
-    "total_bol_revenue": 0,
-    "total_bol_commission": 0
+    "total_bol_revenue": 24.3,
+    "total_bol_commission": 4.8
   },
   "warnings": [],
-  "matches": [],
+  "matches": [
+    {
+      "match_status": "matched",
+      "match_method": "identifier_or_sku_tag_source",
+      "confidence": 0.95,
+      "shopify_order_number": "#3dts2114",
+      "shopify_order_date": "2026-12-23T06:24:22Z",
+      "shopify_total_order_amount": 24.3,
+      "channel": "bol.com",
+      "bol": {
+        "bol_order_id": "C000NPPMRW",
+        "order_placed_at": "2026-12-23T07:21:32+01:00",
+        "customer_country_code": "BE",
+        "pickup_point": false,
+        "total_order_amount": 24.3,
+        "total_commission": 4.8,
+        "eans": [
+          "8721516390752"
+        ],
+        "offer_references": [
+          "3DTS-B6699809804B4DCC"
+        ],
+        "line_items": [
+          {
+            "bol_order_item_id": "4060067009",
+            "ean": "8721516390752",
+            "product_name": "Wandhouder voor Makita DUB186 bladblazer met 18V-accuhouder – zwart mat PETG",
+            "offer_id": "3d93db0f-a4ef-49ff-9c0a-0e20dee1e0c7",
+            "offer_reference": "3DTS-B6699809804B4DCC",
+            "sku": "3DTS-B6699809804B4DCC",
+            "quantity": 1,
+            "quantity_shipped": 0,
+            "quantity_cancelled": 1,
+            "unit_price": 24.3,
+            "total_price": 24.3,
+            "commission": 4.8,
+            "fulfilment_method": "FBR",
+            "distribution_party": "RETAILER",
+            "cancellation_request": true,
+            "latest_changed_at": "2026-12-23T08:08:34+01:00"
+          }
+        ]
+      },
+      "warnings": []
+    }
+  ],
   "unmatched_bol_orders": []
 }

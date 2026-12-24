@@ -1,24 +1,28 @@
 # 3DTS Morning Report
 
-Gegenereerd: 2026-12-23T12:17:17.969Z
+Gegenereerd: 2026-12-24T12:25:44.760Z
 
 ## Samenvatting gisteren
 
-- Omzet gisteren: EUR 34.80
-- Betrouwbare nettowinst gisteren: EUR 20.39
+- Omzet gisteren: EUR 211.80
+- Betrouwbare nettowinst gisteren: EUR 112.77
 - Geschatte/onvolledige nettowinst gisteren: EUR 0.00
-- Totale nettowinstindicatie gisteren: EUR 20.39
-- Orders gisteren: 1
-- Orders met betrouwbare kostprijs gisteren: 1
-- Orders met Shopify kostprijs gisteren: 1
+- Totale nettowinstindicatie gisteren: EUR 112.77
+- Orders gisteren: 7
+- Orders met betrouwbare kostprijs gisteren: 7
+- Orders met Shopify kostprijs gisteren: 7
 - Orders met fallback kostprijs gisteren: 0
 - Orders met ontbrekende kostprijs gisteren: 0
 - Winststatus gisteren: betrouwbaar
-- Gemiddelde winst per order: EUR 20.39
+- Gemiddelde winst per order: EUR 16.11
 
 ## Top 5 winstgevende producten (indicatief)
 
-- Wandbeugel geschikt voor Unifi U6 Pro - Wit (3DTS-U6PRO): EUR 20.39 nettowinst, 58.59% marge
+- Wandhouder - geschikt voor Makita DC18RC oplader - zwart (dc18rc3dts.shop): EUR 29.21 nettowinst, 66.09% marge
+- 3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart (3DTS-DSS501-GRA): EUR 25.92 nettowinst, 55.03% marge
+- Wandhouder voor Makita DUB186 bladblazer met 18V-accuhouder – zwart mat PETG (3DTS-B6699809804B4DCC): EUR 18.90 nettowinst, 38.89% marge
+- Machinehouder Makita 18V LXT voor wandmontage - Zwart (MachineLXT18V3DTS.shop): EUR 15.63 nettowinst, 54.84% marge
+- Wandhouder geschikt voor Makita DC18RD duo-oplader - PETG zwart (dc18rd3dts.shop): EUR 9.84 nettowinst, 51.25% marge
 
 ## Producten met lage marge (indicatief)
 
@@ -26,28 +30,28 @@ Gegenereerd: 2026-12-23T12:17:17.969Z
 
 ## Shopify vs Google Ads
 
-- Shopify omzet gisteren: EUR 34.80
-- Shopify direct omzet gisteren: EUR 0.00
+- Shopify omzet gisteren: EUR 211.80
+- Shopify direct omzet gisteren: EUR 52.70
 - Google Ads kosten gisteren: EUR 0.00
 - Google Ads ROAS gisteren: onbekend
-- Laatste 7 dagen omzet: EUR 634.25
+- Laatste 7 dagen omzet: EUR 701.85
 - Laatste 7 dagen Google Ads kosten: EUR 0.00
-- Laatste 7 dagen betrouwbare nettowinst: EUR 255.66
+- Laatste 7 dagen betrouwbare nettowinst: EUR 287.64
 - Laatste 7 dagen geschatte/onvolledige nettowinst: EUR 0.00
 
 ## Bol.com
 
-- Bol omzet gisteren: EUR 34.80
-- Bol winst gisteren: EUR 20.39
-- Bol commissie gisteren: EUR 0.00
+- Bol omzet gisteren: EUR 139.90
+- Bol winst gisteren: EUR 74.03
+- Bol commissie gisteren: EUR 4.80
 - Bol Ads kosten gisteren: EUR 0.00
-- Winst na Bol Ads gisteren: EUR 20.39
-- Bol omzet laatste 7 dagen: EUR 538.75
-- Bol winst laatste 7 dagen: EUR 207.24
-- Bol commissie laatste 7 dagen: EUR 76.35
+- Winst na Bol Ads gisteren: EUR 74.03
+- Bol omzet laatste 7 dagen: EUR 629.95
+- Bol winst laatste 7 dagen: EUR 248.90
+- Bol commissie laatste 7 dagen: EUR 94.64
 - Bol Ads kosten laatste 7 dagen: EUR 1.85
 - Bol Ads ROAS laatste 7 dagen: 0
-- Bol orders gematcht laatste 7 dagen: 21
+- Bol orders gematcht laatste 7 dagen: 24
 - Bol orders niet in Shopify gevonden laatste 7 dagen: 0
 
 ## AI-adviezen
