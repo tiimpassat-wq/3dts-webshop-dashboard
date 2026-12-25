@@ -1,92 +1,18 @@
 {
-  "generated_at": "2026-12-24T12:25:29.752Z",
+  "generated_at": "2026-12-25T12:11:32.242Z",
   "period": "last_7_days",
-  "date_from": "2026-12-18",
-  "date_to_exclusive": "2026-12-25",
+  "date_from": "2026-12-19",
+  "date_to_exclusive": "2026-12-26",
   "timezone": "Europe/Amsterdam",
   "warnings": [],
   "totals": {
-    "order_count": 28,
-    "item_count": 36,
-    "total_order_amount": 701.85,
+    "order_count": 26,
+    "item_count": 34,
+    "total_order_amount": 659.6,
     "shipping_paid_by_customer": 0,
     "discount": 5.85
   },
   "orders": [
-    {
-      "order_number": "#3dts2095",
-      "date": "2026-12-18T09:34:39Z",
-      "channel_source": "bol",
-      "customer_country_code": "BE",
-      "customer_country": "Belgium",
-      "shipping_paid_by_customer": 0,
-      "shipping_title": null,
-      "discount": 0,
-      "total_order_amount": 18.7,
-      "currency": "EUR",
-      "payment_status": "PAID",
-      "fulfillment_status": "FULFILLED",
-      "tags": [
-        "Bol",
-        "Bol-C000NCDF73",
-        "judgeme_excluded"
-      ],
-      "landing_site": null,
-      "referring_site": null,
-      "referral_code": null,
-      "line_items": [
-        {
-          "product_name": "UniFi Access Point Wandbeugel – Kantelbaar / Verstelbare Mount – Geschikt voor UAP-AC-LR, U6-LR, U6-Lite en U7-Lite – Wit",
-          "variant_id": "63739025588573",
-          "variant_gid": "gid://shopify/ProductVariant/63739025588573",
-          "sku": "Unifikant3DTS.shop",
-          "barcode": "8721516390592",
-          "ean": "8721516390592",
-          "quantity": 1,
-          "product_sale_price": 18.7,
-          "original_unit_price": 18.7,
-          "line_discount": 0,
-          "currency": "EUR"
-        }
-      ]
-    },
-    {
-      "order_number": "#3dts2096",
-      "date": "2026-12-18T13:59:22Z",
-      "channel_source": "bol",
-      "customer_country_code": "NL",
-      "customer_country": "Netherlands",
-      "shipping_paid_by_customer": 0,
-      "shipping_title": null,
-      "discount": 0,
-      "total_order_amount": 23.55,
-      "currency": "EUR",
-      "payment_status": "PAID",
-      "fulfillment_status": "FULFILLED",
-      "tags": [
-        "Bol",
-        "Bol-C000ND0LM4",
-        "judgeme_excluded"
-      ],
-      "landing_site": null,
-      "referring_site": null,
-      "referral_code": null,
-      "line_items": [
-        {
-          "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
-          "variant_id": "66045779870045",
-          "variant_gid": "gid://shopify/ProductVariant/66045779870045",
-          "sku": "3DTS-DSS501-GRA",
-          "barcode": "8721516390691",
-          "ean": "8721516390691",
-          "quantity": 1,
-          "product_sale_price": 23.55,
-          "original_unit_price": 23.55,
-          "line_discount": 0,
-          "currency": "EUR"
-        }
-      ]
-    },
     {
       "order_number": "#3dts2097",
       "date": "2026-12-18T23:04:21Z",

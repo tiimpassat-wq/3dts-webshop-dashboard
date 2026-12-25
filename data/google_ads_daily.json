@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T12:25:28.826Z",
+  "generated_at": "2026-12-25T12:11:31.216Z",
   "period": "daily",
-  "date_from": "2026-12-23",
-  "date_to": "2026-12-23",
+  "date_from": "2026-12-24",
+  "date_to": "2026-12-24",
   "timezone": "Europe/Amsterdam",
   "status": "error",
   "data_quality": "google_ads_unavailable",
