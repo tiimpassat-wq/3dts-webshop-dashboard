@@ -1,24 +1,24 @@
 # 3DTS Morning Report
 
-Gegenereerd: 2026-12-25T12:11:50.349Z
+Gegenereerd: 2026-12-26T11:40:09.632Z
 
 ## Samenvatting gisteren
 
-- Omzet gisteren: EUR 47.00
-- Betrouwbare nettowinst gisteren: EUR 18.72
+- Omzet gisteren: EUR 24.30
+- Betrouwbare nettowinst gisteren: EUR 16.01
 - Geschatte/onvolledige nettowinst gisteren: EUR 0.00
-- Totale nettowinstindicatie gisteren: EUR 18.72
-- Orders gisteren: 2
-- Orders met betrouwbare kostprijs gisteren: 2
-- Orders met Shopify kostprijs gisteren: 2
+- Totale nettowinstindicatie gisteren: EUR 16.01
+- Orders gisteren: 1
+- Orders met betrouwbare kostprijs gisteren: 1
+- Orders met Shopify kostprijs gisteren: 1
 - Orders met fallback kostprijs gisteren: 0
 - Orders met ontbrekende kostprijs gisteren: 0
 - Winststatus gisteren: betrouwbaar
-- Gemiddelde winst per order: EUR 9.36
+- Gemiddelde winst per order: EUR 16.01
 
 ## Top 5 winstgevende producten (indicatief)
 
-- Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart (dc18rd3dts.shop): EUR 18.72 nettowinst, 39.83% marge
+- Wandhouder voor Makita DUB186 bladblazer met 18V-accuhouder – zwart mat PETG (3DTS-B6699809804B4DCC): EUR 16.01 nettowinst, 65.88% marge
 
 ## Producten met lage marge (indicatief)
 
@@ -26,28 +26,28 @@ Gegenereerd: 2026-12-25T12:11:50.349Z
 
 ## Shopify vs Google Ads
 
-- Shopify omzet gisteren: EUR 47.00
+- Shopify omzet gisteren: EUR 24.30
 - Shopify direct omzet gisteren: EUR 0.00
 - Google Ads kosten gisteren: EUR 0.00
 - Google Ads ROAS gisteren: onbekend
-- Laatste 7 dagen omzet: EUR 659.60
+- Laatste 7 dagen omzet: EUR 618.60
 - Laatste 7 dagen Google Ads kosten: EUR 0.00
-- Laatste 7 dagen betrouwbare nettowinst: EUR 273.13
+- Laatste 7 dagen betrouwbare nettowinst: EUR 259.10
 - Laatste 7 dagen geschatte/onvolledige nettowinst: EUR 0.00
 
 ## Bol.com
 
-- Bol omzet gisteren: EUR 47.00
-- Bol winst gisteren: EUR 18.72
-- Bol commissie gisteren: EUR 9.36
-- Bol Ads kosten gisteren: EUR 0.19
-- Winst na Bol Ads gisteren: EUR 18.72
-- Bol omzet laatste 7 dagen: EUR 587.70
-- Bol winst laatste 7 dagen: EUR 234.39
-- Bol commissie laatste 7 dagen: EUR 89.88
-- Bol Ads kosten laatste 7 dagen: EUR 0.92
+- Bol omzet gisteren: EUR 24.30
+- Bol winst gisteren: EUR 16.01
+- Bol commissie gisteren: EUR 0.00
+- Bol Ads kosten gisteren: EUR 0.23
+- Winst na Bol Ads gisteren: EUR 16.01
+- Bol omzet laatste 7 dagen: EUR 546.70
+- Bol winst laatste 7 dagen: EUR 220.36
+- Bol commissie laatste 7 dagen: EUR 87.38
+- Bol Ads kosten laatste 7 dagen: EUR 1.09
 - Bol Ads ROAS laatste 7 dagen: 0
-- Bol orders gematcht laatste 7 dagen: 22
+- Bol orders gematcht laatste 7 dagen: 21
 - Bol orders niet in Shopify gevonden laatste 7 dagen: 0
 
 ## AI-adviezen

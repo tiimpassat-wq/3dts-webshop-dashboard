@@ -1,37 +1,37 @@
 {
-  "generated_at": "2026-12-25T12:11:38.048Z",
+  "generated_at": "2026-12-26T11:39:58.385Z",
   "period": "daily",
-  "date_from": "2026-12-24",
-  "date_to": "2026-12-24",
+  "date_from": "2026-12-25",
+  "date_to": "2026-12-25",
   "source": "bol.com Advertising API Sponsored Products advertiser performance",
   "supported": true,
   "totals": {
-    "impressions": 14,
-    "clicks": 2,
+    "impressions": 17,
+    "clicks": 1,
     "conversions": 0,
     "direct_conversions": 0,
     "indirect_conversions": 0,
     "sales": 0,
-    "cost": 0.19,
-    "average_cpc": 0.1,
+    "cost": 0.23,
+    "average_cpc": 0.23,
     "acos": null,
     "roas": 0,
-    "ctr": 0.1429
+    "ctr": 0.0588
   },
   "raw": {
-    "impressions": 14,
-    "clicks": 2,
-    "ctr": 0.1429,
+    "impressions": 17,
+    "clicks": 1,
+    "ctr": 0.0588,
     "conversions14d": 0,
     "directConversions14d": 0,
     "indirectConversions14d": 0,
     "conversionRate14d": 0,
-    "averageCpc": 0.1,
+    "averageCpc": 0.23,
     "sales14d": 0,
-    "cost": 0.19,
+    "cost": 0.23,
     "acos14d": null,
     "roas14d": 0,
-    "averageWinningBid": 0.57
+    "averageWinningBid": 0.56
   },
   "warnings": []
 }

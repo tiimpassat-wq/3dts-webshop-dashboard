@@ -1,84 +1,15 @@
 {
-  "generated_at": "2026-12-25T12:11:34.073Z",
+  "generated_at": "2026-12-26T11:39:57.566Z",
   "period": "daily",
-  "date_from": "2026-12-24",
-  "date_to_exclusive": "2026-12-25",
+  "date_from": "2026-12-25",
+  "date_to_exclusive": "2026-12-26",
   "source": "bol.com Retailer API",
-  "orders": [
-    {
-      "bol_order_id": "C000NTD0PD",
-      "order_placed_at": "2026-12-24T12:07:08+01:00",
-      "customer_country_code": "NL",
-      "pickup_point": false,
-      "total_order_amount": 23.5,
-      "total_commission": 4.68,
-      "eans": [
-        "9509658425575"
-      ],
-      "offer_references": [
-        "U0-INRG-KJHL"
-      ],
-      "line_items": [
-        {
-          "bol_order_item_id": "4060718513",
-          "ean": "9509658425575",
-          "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
-          "offer_id": "d50f0199-3a3a-4761-9008-56332bff4cc4",
-          "offer_reference": "U0-INRG-KJHL",
-          "sku": "U0-INRG-KJHL",
-          "quantity": 1,
-          "quantity_shipped": 0,
-          "quantity_cancelled": 0,
-          "unit_price": 23.5,
-          "total_price": 23.5,
-          "commission": 4.68,
-          "fulfilment_method": "FBR",
-          "distribution_party": "RETAILER",
-          "cancellation_request": false,
-          "latest_changed_at": "2026-12-24T12:07:17+01:00"
-        }
-      ]
-    },
-    {
-      "bol_order_id": "C000NT9C15",
-      "order_placed_at": "2026-12-24T10:58:33+01:00",
-      "customer_country_code": "NL",
-      "pickup_point": false,
-      "total_order_amount": 23.5,
-      "total_commission": 4.68,
-      "eans": [
-        "9509658425575"
-      ],
-      "offer_references": [
-        "U0-INRG-KJHL"
-      ],
-      "line_items": [
-        {
-          "bol_order_item_id": "4060693125",
-          "ean": "9509658425575",
-          "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
-          "offer_id": "d50f0199-3a3a-4761-9008-56332bff4cc4",
-          "offer_reference": "U0-INRG-KJHL",
-          "sku": "U0-INRG-KJHL",
-          "quantity": 1,
-          "quantity_shipped": 0,
-          "quantity_cancelled": 0,
-          "unit_price": 23.5,
-          "total_price": 23.5,
-          "commission": 4.68,
-          "fulfilment_method": "FBR",
-          "distribution_party": "RETAILER",
-          "cancellation_request": false,
-          "latest_changed_at": "2026-12-24T10:59:16+01:00"
-        }
-      ]
-    }
-  ],
+  "orders": [],
   "warnings": [],
   "credentials_configured": true,
   "totals": {
-    "order_count": 2,
-    "total_order_amount": 47,
-    "total_commission": 9.36
+    "order_count": 0,
+    "total_order_amount": 0,
+    "total_commission": 0
   }
 }

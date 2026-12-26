@@ -1,34 +1,34 @@
 {
-  "generated_at": "2026-12-25T12:11:31.871Z",
+  "generated_at": "2026-12-26T11:39:55.593Z",
   "period": "daily",
-  "date_from": "2026-12-24",
-  "date_to_exclusive": "2026-12-25",
+  "date_from": "2026-12-25",
+  "date_to_exclusive": "2026-12-26",
   "timezone": "Europe/Amsterdam",
   "warnings": [],
   "totals": {
-    "order_count": 2,
-    "item_count": 2,
-    "total_order_amount": 47,
+    "order_count": 1,
+    "item_count": 1,
+    "total_order_amount": 24.3,
     "shipping_paid_by_customer": 0,
     "discount": 0
   },
   "orders": [
     {
-      "order_number": "#3dts2121",
-      "date": "2026-12-24T09:59:21Z",
+      "order_number": "#3dts2123",
+      "date": "2026-12-25T12:19:21Z",
       "channel_source": "bol",
       "customer_country_code": "NL",
       "customer_country": "Netherlands",
       "shipping_paid_by_customer": 0,
       "shipping_title": null,
       "discount": 0,
-      "total_order_amount": 23.5,
+      "total_order_amount": 24.3,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NT9C15",
+        "Bol-C000NW69X9",
         "judgeme_excluded"
       ],
       "landing_site": null,
@@ -36,52 +36,15 @@
       "referral_code": null,
       "line_items": [
         {
-          "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
-          "variant_id": "58085095440733",
-          "variant_gid": "gid://shopify/ProductVariant/58085095440733",
-          "sku": "dc18rd3dts.shop",
-          "barcode": "8721516390004",
-          "ean": "8721516390004",
+          "product_name": "Wandhouder voor Makita DUB186 bladblazer met 18V-accuhouder – zwart mat PETG",
+          "variant_id": "66776508105053",
+          "variant_gid": "gid://shopify/ProductVariant/66776508105053",
+          "sku": "3DTS-B6699809804B4DCC",
+          "barcode": "8721516390752",
+          "ean": "8721516390752",
           "quantity": 1,
-          "product_sale_price": 23.5,
-          "original_unit_price": 23.5,
-          "line_discount": 0,
-          "currency": "EUR"
-        }
-      ]
-    },
-    {
-      "order_number": "#3dts2122",
-      "date": "2026-12-24T11:09:21Z",
-      "channel_source": "bol",
-      "customer_country_code": "NL",
-      "customer_country": "Netherlands",
-      "shipping_paid_by_customer": 0,
-      "shipping_title": null,
-      "discount": 0,
-      "total_order_amount": 23.5,
-      "currency": "EUR",
-      "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
-      "tags": [
-        "Bol",
-        "Bol-C000NTD0PD",
-        "judgeme_excluded"
-      ],
-      "landing_site": null,
-      "referring_site": null,
-      "referral_code": null,
-      "line_items": [
-        {
-          "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
-          "variant_id": "58085095440733",
-          "variant_gid": "gid://shopify/ProductVariant/58085095440733",
-          "sku": "dc18rd3dts.shop",
-          "barcode": "8721516390004",
-          "ean": "8721516390004",
-          "quantity": 1,
-          "product_sale_price": 23.5,
-          "original_unit_price": 23.5,
+          "product_sale_price": 24.3,
+          "original_unit_price": 24.3,
           "line_discount": 0,
           "currency": "EUR"
         }

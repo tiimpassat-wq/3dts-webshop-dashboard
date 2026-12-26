@@ -1,109 +1,21 @@
 {
-  "generated_at": "2026-12-25T12:11:49.648Z",
+  "generated_at": "2026-12-26T11:40:08.814Z",
   "period": "last_7_days",
-  "date_from": "2026-12-19",
-  "date_to_exclusive": "2026-12-26",
+  "date_from": "2026-12-20",
+  "date_to_exclusive": "2026-12-27",
   "source_files": {
     "shopify": "shopify_orders_last_7_days.json",
     "bol_raw": "bol_orders_raw_last_7_days.json"
   },
   "summary": {
-    "bol_orders": 22,
-    "matched_orders": 22,
+    "bol_orders": 21,
+    "matched_orders": 21,
     "missing_in_shopify": 0,
-    "total_bol_revenue": 545.55,
-    "total_bol_commission": 89.88
+    "total_bol_revenue": 522.75,
+    "total_bol_commission": 87.38
   },
   "warnings": [],
   "matches": [
-    {
-      "match_status": "matched",
-      "match_method": "identifier_or_sku_tag_source",
-      "confidence": 0.95,
-      "shopify_order_number": "#3dts2097",
-      "shopify_order_date": "2026-12-18T23:04:21Z",
-      "shopify_total_order_amount": 23.55,
-      "channel": "bol.com",
-      "bol": {
-        "bol_order_id": "C000NDX56K",
-        "order_placed_at": "2026-12-19T00:03:33+01:00",
-        "customer_country_code": "NL",
-        "pickup_point": false,
-        "total_order_amount": 23.55,
-        "total_commission": 3.65,
-        "eans": [
-          "8721516390691"
-        ],
-        "offer_references": [
-          "3DTS-DSS501-GRA"
-        ],
-        "line_items": [
-          {
-            "bol_order_item_id": "4056641882",
-            "ean": "8721516390691",
-            "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
-            "offer_id": "83f38fe8-6b9c-4d2e-ae39-522f5c37a04d",
-            "offer_reference": "3DTS-DSS501-GRA",
-            "sku": "3DTS-DSS501-GRA",
-            "quantity": 1,
-            "quantity_shipped": 1,
-            "quantity_cancelled": 0,
-            "unit_price": 23.55,
-            "total_price": 23.55,
-            "commission": 3.65,
-            "fulfilment_method": "FBR",
-            "distribution_party": "RETAILER",
-            "cancellation_request": false,
-            "latest_changed_at": "2026-12-19T15:07:24+01:00"
-          }
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "match_status": "matched",
-      "match_method": "identifier_or_sku_tag_source",
-      "confidence": 0.95,
-      "shopify_order_number": "#3dts2099",
-      "shopify_order_date": "2026-12-19T18:39:39Z",
-      "shopify_total_order_amount": 23.5,
-      "channel": "bol.com",
-      "bol": {
-        "bol_order_id": "C000NH8HWP",
-        "order_placed_at": "2026-12-19T19:35:35+01:00",
-        "customer_country_code": "BE",
-        "pickup_point": false,
-        "total_order_amount": 23.5,
-        "total_commission": 4.68,
-        "eans": [
-          "9509658425575"
-        ],
-        "offer_references": [
-          "U0-INRG-KJHL"
-        ],
-        "line_items": [
-          {
-            "bol_order_item_id": "4057241002",
-            "ean": "9509658425575",
-            "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
-            "offer_id": "d50f0199-3a3a-4761-9008-56332bff4cc4",
-            "offer_reference": "U0-INRG-KJHL",
-            "sku": "U0-INRG-KJHL",
-            "quantity": 1,
-            "quantity_shipped": 1,
-            "quantity_cancelled": 0,
-            "unit_price": 23.5,
-            "total_price": 23.5,
-            "commission": 4.68,
-            "fulfilment_method": "FBR",
-            "distribution_party": "RETAILER",
-            "cancellation_request": false,
-            "latest_changed_at": "2026-12-20T22:05:31+01:00"
-          }
-        ]
-      },
-      "warnings": []
-    },
     {
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
@@ -236,8 +148,8 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2100",
-      "shopify_order_date": "2026-12-19T20:19:20Z",
+      "shopify_order_number": "#3dts2101",
+      "shopify_order_date": "2026-12-20T10:14:30Z",
       "shopify_total_order_amount": 23.55,
       "channel": "bol.com",
       "bol": {
@@ -280,8 +192,8 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2101",
-      "shopify_order_date": "2026-12-20T10:14:30Z",
+      "shopify_order_number": "#3dts2103",
+      "shopify_order_date": "2026-12-20T12:14:22Z",
       "shopify_total_order_amount": 23.55,
       "channel": "bol.com",
       "bol": {
@@ -324,8 +236,8 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2103",
-      "shopify_order_date": "2026-12-20T12:14:22Z",
+      "shopify_order_number": "#3dts2104",
+      "shopify_order_date": "2026-12-20T13:44:21Z",
       "shopify_total_order_amount": 23.55,
       "channel": "bol.com",
       "bol": {
@@ -368,8 +280,8 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2104",
-      "shopify_order_date": "2026-12-20T13:44:21Z",
+      "shopify_order_number": "#3dts2105",
+      "shopify_order_date": "2026-12-20T14:34:21Z",
       "shopify_total_order_amount": 23.55,
       "channel": "bol.com",
       "bol": {
@@ -412,9 +324,9 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2098",
-      "shopify_order_date": "2026-12-19T06:26:34Z",
-      "shopify_total_order_amount": 18.2,
+      "shopify_order_number": "#3dts2102",
+      "shopify_order_date": "2026-12-20T10:59:21Z",
+      "shopify_total_order_amount": 18.7,
       "channel": "bol.com",
       "bol": {
         "bol_order_id": "C000NJ4957",
@@ -456,8 +368,8 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2105",
-      "shopify_order_date": "2026-12-20T14:34:21Z",
+      "shopify_order_number": "#3dts2106",
+      "shopify_order_date": "2026-12-20T15:04:21Z",
       "shopify_total_order_amount": 23.55,
       "channel": "bol.com",
       "bol": {
@@ -491,50 +403,6 @@
             "distribution_party": "RETAILER",
             "cancellation_request": false,
             "latest_changed_at": "2026-12-21T10:35:35+01:00"
-          }
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "match_status": "matched",
-      "match_method": "identifier_or_sku_tag_source",
-      "confidence": 0.95,
-      "shopify_order_number": "#3dts2106",
-      "shopify_order_date": "2026-12-20T15:04:21Z",
-      "shopify_total_order_amount": 23.55,
-      "channel": "bol.com",
-      "bol": {
-        "bol_order_id": "C000NHF8K6",
-        "order_placed_at": "2026-12-19T21:15:08+01:00",
-        "customer_country_code": "NL",
-        "pickup_point": false,
-        "total_order_amount": 23.55,
-        "total_commission": 3.65,
-        "eans": [
-          "8721516390691"
-        ],
-        "offer_references": [
-          "3DTS-DSS501-GRA"
-        ],
-        "line_items": [
-          {
-            "bol_order_item_id": "4057312226",
-            "ean": "8721516390691",
-            "product_name": "3DTS Geleiderailadapter - Geschikt voor Makita DSS501 - Zwart",
-            "offer_id": "83f38fe8-6b9c-4d2e-ae39-522f5c37a04d",
-            "offer_reference": "3DTS-DSS501-GRA",
-            "sku": "3DTS-DSS501-GRA",
-            "quantity": 1,
-            "quantity_shipped": 1,
-            "quantity_cancelled": 0,
-            "unit_price": 23.55,
-            "total_price": 23.55,
-            "commission": 3.65,
-            "fulfilment_method": "FBR",
-            "distribution_party": "RETAILER",
-            "cancellation_request": false,
-            "latest_changed_at": "2026-12-21T10:30:39+01:00"
           }
         ]
       },
@@ -720,94 +588,6 @@
       "match_status": "matched",
       "match_method": "identifier_or_sku_tag_source",
       "confidence": 0.95,
-      "shopify_order_number": "#3dts2122",
-      "shopify_order_date": "2026-12-24T11:09:21Z",
-      "shopify_total_order_amount": 23.5,
-      "channel": "bol.com",
-      "bol": {
-        "bol_order_id": "C000NTD0PD",
-        "order_placed_at": "2026-12-24T12:07:08+01:00",
-        "customer_country_code": "NL",
-        "pickup_point": false,
-        "total_order_amount": 23.5,
-        "total_commission": 4.68,
-        "eans": [
-          "9509658425575"
-        ],
-        "offer_references": [
-          "U0-INRG-KJHL"
-        ],
-        "line_items": [
-          {
-            "bol_order_item_id": "4060718513",
-            "ean": "9509658425575",
-            "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
-            "offer_id": "d50f0199-3a3a-4761-9008-56332bff4cc4",
-            "offer_reference": "U0-INRG-KJHL",
-            "sku": "U0-INRG-KJHL",
-            "quantity": 1,
-            "quantity_shipped": 0,
-            "quantity_cancelled": 0,
-            "unit_price": 23.5,
-            "total_price": 23.5,
-            "commission": 4.68,
-            "fulfilment_method": "FBR",
-            "distribution_party": "RETAILER",
-            "cancellation_request": false,
-            "latest_changed_at": "2026-12-24T12:07:17+01:00"
-          }
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "match_status": "matched",
-      "match_method": "identifier_or_sku_tag_source",
-      "confidence": 0.95,
-      "shopify_order_number": "#3dts2121",
-      "shopify_order_date": "2026-12-24T09:59:21Z",
-      "shopify_total_order_amount": 23.5,
-      "channel": "bol.com",
-      "bol": {
-        "bol_order_id": "C000NT9C15",
-        "order_placed_at": "2026-12-24T10:58:33+01:00",
-        "customer_country_code": "NL",
-        "pickup_point": false,
-        "total_order_amount": 23.5,
-        "total_commission": 4.68,
-        "eans": [
-          "9509658425575"
-        ],
-        "offer_references": [
-          "U0-INRG-KJHL"
-        ],
-        "line_items": [
-          {
-            "bol_order_item_id": "4060693125",
-            "ean": "9509658425575",
-            "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
-            "offer_id": "d50f0199-3a3a-4761-9008-56332bff4cc4",
-            "offer_reference": "U0-INRG-KJHL",
-            "sku": "U0-INRG-KJHL",
-            "quantity": 1,
-            "quantity_shipped": 0,
-            "quantity_cancelled": 0,
-            "unit_price": 23.5,
-            "total_price": 23.5,
-            "commission": 4.68,
-            "fulfilment_method": "FBR",
-            "distribution_party": "RETAILER",
-            "cancellation_request": false,
-            "latest_changed_at": "2026-12-24T10:59:16+01:00"
-          }
-        ]
-      },
-      "warnings": []
-    },
-    {
-      "match_status": "matched",
-      "match_method": "identifier_or_sku_tag_source",
-      "confidence": 0.95,
       "shopify_order_number": "#3dts2112",
       "shopify_order_date": "2026-12-21T17:04:21Z",
       "shopify_total_order_amount": 23.55,
@@ -973,6 +753,182 @@
             "distribution_party": "RETAILER",
             "cancellation_request": false,
             "latest_changed_at": "2026-12-24T07:31:01+01:00"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "match_status": "matched",
+      "match_method": "identifier_or_sku_tag_source",
+      "confidence": 0.95,
+      "shopify_order_number": "#3dts2124",
+      "shopify_order_date": "2026-12-26T00:29:20Z",
+      "shopify_total_order_amount": 23.5,
+      "channel": "bol.com",
+      "bol": {
+        "bol_order_id": "C000NWN75L",
+        "order_placed_at": "2026-12-26T01:28:38+01:00",
+        "customer_country_code": "NL",
+        "pickup_point": false,
+        "total_order_amount": 23.5,
+        "total_commission": 4.68,
+        "eans": [
+          "9509658425575"
+        ],
+        "offer_references": [
+          "U0-INRG-KJHL"
+        ],
+        "line_items": [
+          {
+            "bol_order_item_id": "4061243820",
+            "ean": "9509658425575",
+            "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
+            "offer_id": "d50f0199-3a3a-4761-9008-56332bff4cc4",
+            "offer_reference": "U0-INRG-KJHL",
+            "sku": "U0-INRG-KJHL",
+            "quantity": 1,
+            "quantity_shipped": 1,
+            "quantity_cancelled": 0,
+            "unit_price": 23.5,
+            "total_price": 23.5,
+            "commission": 4.68,
+            "fulfilment_method": "FBR",
+            "distribution_party": "RETAILER",
+            "cancellation_request": false,
+            "latest_changed_at": "2026-12-26T11:55:03+01:00"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "match_status": "matched",
+      "match_method": "identifier_or_sku_tag_source",
+      "confidence": 0.95,
+      "shopify_order_number": "#3dts2122",
+      "shopify_order_date": "2026-12-24T11:09:21Z",
+      "shopify_total_order_amount": 23.5,
+      "channel": "bol.com",
+      "bol": {
+        "bol_order_id": "C000NTD0PD",
+        "order_placed_at": "2026-12-24T12:07:08+01:00",
+        "customer_country_code": "NL",
+        "pickup_point": false,
+        "total_order_amount": 23.5,
+        "total_commission": 4.68,
+        "eans": [
+          "9509658425575"
+        ],
+        "offer_references": [
+          "U0-INRG-KJHL"
+        ],
+        "line_items": [
+          {
+            "bol_order_item_id": "4060718513",
+            "ean": "9509658425575",
+            "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
+            "offer_id": "d50f0199-3a3a-4761-9008-56332bff4cc4",
+            "offer_reference": "U0-INRG-KJHL",
+            "sku": "U0-INRG-KJHL",
+            "quantity": 1,
+            "quantity_shipped": 1,
+            "quantity_cancelled": 0,
+            "unit_price": 23.5,
+            "total_price": 23.5,
+            "commission": 4.68,
+            "fulfilment_method": "FBR",
+            "distribution_party": "RETAILER",
+            "cancellation_request": false,
+            "latest_changed_at": "2026-12-26T11:50:02+01:00"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "match_status": "matched",
+      "match_method": "identifier_or_sku_tag_source",
+      "confidence": 0.95,
+      "shopify_order_number": "#3dts2121",
+      "shopify_order_date": "2026-12-24T09:59:21Z",
+      "shopify_total_order_amount": 23.5,
+      "channel": "bol.com",
+      "bol": {
+        "bol_order_id": "C000NT9C15",
+        "order_placed_at": "2026-12-24T10:58:33+01:00",
+        "customer_country_code": "NL",
+        "pickup_point": false,
+        "total_order_amount": 23.5,
+        "total_commission": 4.68,
+        "eans": [
+          "9509658425575"
+        ],
+        "offer_references": [
+          "U0-INRG-KJHL"
+        ],
+        "line_items": [
+          {
+            "bol_order_item_id": "4060693125",
+            "ean": "9509658425575",
+            "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
+            "offer_id": "d50f0199-3a3a-4761-9008-56332bff4cc4",
+            "offer_reference": "U0-INRG-KJHL",
+            "sku": "U0-INRG-KJHL",
+            "quantity": 1,
+            "quantity_shipped": 1,
+            "quantity_cancelled": 0,
+            "unit_price": 23.5,
+            "total_price": 23.5,
+            "commission": 4.68,
+            "fulfilment_method": "FBR",
+            "distribution_party": "RETAILER",
+            "cancellation_request": false,
+            "latest_changed_at": "2026-12-26T11:46:00+01:00"
+          }
+        ]
+      },
+      "warnings": []
+    },
+    {
+      "match_status": "matched",
+      "match_method": "identifier_or_sku_tag_source",
+      "confidence": 0.95,
+      "shopify_order_number": "#3dts2123",
+      "shopify_order_date": "2026-12-25T12:19:21Z",
+      "shopify_total_order_amount": 24.3,
+      "channel": "bol.com",
+      "bol": {
+        "bol_order_id": "C000NW69X9",
+        "order_placed_at": "2026-12-25T13:14:05+01:00",
+        "customer_country_code": "NL",
+        "pickup_point": false,
+        "total_order_amount": 24.3,
+        "total_commission": 4.8,
+        "eans": [
+          "8721516390752"
+        ],
+        "offer_references": [
+          "3DTS-B6699809804B4DCC"
+        ],
+        "line_items": [
+          {
+            "bol_order_item_id": "4061042083",
+            "ean": "8721516390752",
+            "product_name": "Wandhouder voor Makita DUB186 bladblazer met 18V-accuhouder – zwart mat PETG",
+            "offer_id": "3d93db0f-a4ef-49ff-9c0a-0e20dee1e0c7",
+            "offer_reference": "3DTS-B6699809804B4DCC",
+            "sku": "3DTS-B6699809804B4DCC",
+            "quantity": 1,
+            "quantity_shipped": 1,
+            "quantity_cancelled": 0,
+            "unit_price": 24.3,
+            "total_price": 24.3,
+            "commission": 4.8,
+            "fulfilment_method": "FBR",
+            "distribution_party": "RETAILER",
+            "cancellation_request": false,
+            "latest_changed_at": "2026-12-26T11:31:02+01:00"
           }
         ]
       },
