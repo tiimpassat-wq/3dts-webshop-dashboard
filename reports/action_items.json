@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:47:10.255Z",
+  "generated_at": "2026-12-28T14:14:41.923Z",
   "actions": [
     {
       "type": "campagne pauzeren",
@@ -17,15 +17,8 @@
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
+      "product_name": "Wandhouder geschikt voor Makita DC18RD duo-oplader - PETG zwart",
       "sku": "dc18rd3dts.shop",
-      "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
-    },
-    {
-      "type": "bundel maken",
-      "priority": "medium",
-      "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
-      "sku": "dc18rc3dts.shop",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
     {
@@ -33,6 +26,13 @@
       "priority": "medium",
       "product_name": "Wandhouder voor Makita DUB186 bladblazer met 18V-accuhouder – zwart mat PETG",
       "sku": "3DTS-B6699809804B4DCC",
+      "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
+    },
+    {
+      "type": "bundel maken",
+      "priority": "medium",
+      "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
+      "sku": "dc18rc3dts.shop",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
     {
