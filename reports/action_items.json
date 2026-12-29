@@ -1,11 +1,12 @@
 {
-  "generated_at": "2026-12-28T14:14:41.923Z",
+  "generated_at": "2026-12-29T13:30:18.938Z",
   "actions": [
     {
-      "type": "campagne pauzeren",
+      "type": "product controleren",
       "priority": "high",
-      "campaign": "Bol Sponsored Products",
-      "reason": "Bol Ads ROAS laatste 7 dagen is 0; controleer zoektermen en biedingen voordat budget omhoog gaat."
+      "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
+      "sku": "dc18rc3dts.shop",
+      "reason": "Bol commissie ontbreekt voor order #3dts2130; winst kan te hoog lijken."
     },
     {
       "type": "bundel maken",
@@ -24,13 +25,6 @@
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Wandhouder voor Makita DUB186 bladblazer met 18V-accuhouder – zwart mat PETG",
-      "sku": "3DTS-B6699809804B4DCC",
-      "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
-    },
-    {
-      "type": "bundel maken",
-      "priority": "medium",
       "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
       "sku": "dc18rc3dts.shop",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
@@ -38,8 +32,15 @@
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Wandbeugel geschikt voor Unifi U6 Pro - Wit",
-      "sku": "3DTS-U6PRO",
+      "product_name": "Wandhouder voor Makita DUB186 bladblazer met 18V-accuhouder – zwart mat PETG",
+      "sku": "3DTS-B6699809804B4DCC",
+      "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
+    },
+    {
+      "type": "bundel maken",
+      "priority": "medium",
+      "product_name": "Machinehouder Makita 18V LXT voor wandmontage - Zwart",
+      "sku": "MachineLXT18V3DTS.shop",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     }
   ]
