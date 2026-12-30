@@ -1,13 +1,6 @@
 {
-  "generated_at": "2026-12-29T13:30:18.938Z",
+  "generated_at": "2026-12-30T12:49:16.911Z",
   "actions": [
-    {
-      "type": "product controleren",
-      "priority": "high",
-      "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
-      "sku": "dc18rc3dts.shop",
-      "reason": "Bol commissie ontbreekt voor order #3dts2130; winst kan te hoog lijken."
-    },
     {
       "type": "bundel maken",
       "priority": "medium",
@@ -18,15 +11,8 @@
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Wandhouder geschikt voor Makita DC18RD duo-oplader - PETG zwart",
+      "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
       "sku": "dc18rd3dts.shop",
-      "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
-    },
-    {
-      "type": "bundel maken",
-      "priority": "medium",
-      "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
-      "sku": "dc18rc3dts.shop",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     },
     {
@@ -39,8 +25,15 @@
     {
       "type": "bundel maken",
       "priority": "medium",
-      "product_name": "Machinehouder Makita 18V LXT voor wandmontage - Zwart",
-      "sku": "MachineLXT18V3DTS.shop",
+      "product_name": "Wandhouder - geschikt voor Makita DC18RC oplader - zwart",
+      "sku": "dc18rc3dts.shop",
+      "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
+    },
+    {
+      "type": "bundel maken",
+      "priority": "medium",
+      "product_name": "Plafondbeugel geschikt voor Unifi AC LitenanoHD, AC LR & U6 Lite",
+      "sku": "Unifimountlite3DTS.shop",
       "reason": "Meerdere verkopen in 7 dagen; test een bundel of 2-pack om verzendkosten per stuk te verlagen."
     }
   ]
