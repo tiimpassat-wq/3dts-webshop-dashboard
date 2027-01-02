@@ -1,21 +1,193 @@
 {
-  "generated_at": "2027-01-01T13:38:21.286Z",
+  "generated_at": "2027-01-02T12:12:06.337Z",
   "period": "daily",
-  "date_from": "2026-12-31",
-  "date_to_exclusive": "2027-01-01",
+  "date_from": "2027-01-01",
+  "date_to_exclusive": "2027-01-02",
   "timezone": "Europe/Amsterdam",
   "warnings": [],
   "totals": {
-    "order_count": 1,
-    "item_count": 1,
-    "total_order_amount": 23.55,
-    "shipping_paid_by_customer": 0,
-    "discount": 0
+    "order_count": 6,
+    "item_count": 14,
+    "total_order_amount": 212.51,
+    "shipping_paid_by_customer": 7.1,
+    "discount": 0.47
   },
   "orders": [
     {
-      "order_number": "#3dts2143",
-      "date": "2026-12-31T16:29:21Z",
+      "order_number": "#3dts2144",
+      "date": "2027-01-01T10:24:50Z",
+      "channel_source": "web",
+      "customer_country_code": "NL",
+      "customer_country": "Netherlands",
+      "shipping_paid_by_customer": 0,
+      "shipping_title": "Gratis Verzending",
+      "discount": 0.47,
+      "total_order_amount": 68.96,
+      "currency": "EUR",
+      "payment_status": "PAID",
+      "fulfillment_status": "FULFILLED",
+      "tags": [],
+      "landing_site": "https://3dts.shop/products/makita-lxt-opbergset-dc18rd-bundel",
+      "referring_site": "https://facebook.com/",
+      "referral_code": null,
+      "line_items": [
+        {
+          "product_name": "Machinehouder Makita 18V LXT voor wandmontage - Zwart",
+          "variant_id": "57418014097757",
+          "variant_gid": "gid://shopify/ProductVariant/57418014097757",
+          "sku": "MachineLXT18V3DTS.shop",
+          "barcode": "08721516390035",
+          "ean": "08721516390035",
+          "quantity": 1,
+          "product_sale_price": 9.03,
+          "original_unit_price": 9.5,
+          "line_discount": 0.47,
+          "currency": "EUR"
+        },
+        {
+          "product_name": "Accuhouder Makita 18V LXT – 3- of 4-voudig - 3-voudig",
+          "variant_id": "57871575253341",
+          "variant_gid": "gid://shopify/ProductVariant/57871575253341",
+          "sku": "Makita4v3dts.shop3CB02",
+          "barcode": "8721516390899",
+          "ean": "8721516390899",
+          "quantity": 1,
+          "product_sale_price": 9.75,
+          "original_unit_price": 9.75,
+          "line_discount": 0,
+          "currency": "EUR"
+        },
+        {
+          "product_name": "Wandhouder voor Makita DC18RC oplader",
+          "variant_id": "57512098234717",
+          "variant_gid": "gid://shopify/ProductVariant/57512098234717",
+          "sku": "dc18rc3dts.shop",
+          "barcode": "8721516390011",
+          "ean": "8721516390011",
+          "quantity": 1,
+          "product_sale_price": 9.95,
+          "original_unit_price": 9.95,
+          "line_discount": 0,
+          "currency": "EUR"
+        },
+        {
+          "product_name": "Accuhouder Makita 18V LXT – 3- of 4-voudig - 4-voudig",
+          "variant_id": "57872304963933",
+          "variant_gid": "gid://shopify/ProductVariant/57872304963933",
+          "sku": "Makita4v3dts.shop",
+          "barcode": "8721516390097",
+          "ean": "8721516390097",
+          "quantity": 1,
+          "product_sale_price": 12.47,
+          "original_unit_price": 12.47,
+          "line_discount": 0,
+          "currency": "EUR"
+        },
+        {
+          "product_name": "Machinehouder Makita 18V LXT voor wandmontage - Zwart",
+          "variant_id": "57418014097757",
+          "variant_gid": "gid://shopify/ProductVariant/57418014097757",
+          "sku": "MachineLXT18V3DTS.shop",
+          "barcode": "08721516390035",
+          "ean": "08721516390035",
+          "quantity": 2,
+          "product_sale_price": 8.52,
+          "original_unit_price": 8.52,
+          "line_discount": 0,
+          "currency": "EUR"
+        },
+        {
+          "product_name": "Wandhouder voor Makita DC18RD duo oplader",
+          "variant_id": "58085095440733",
+          "variant_gid": "gid://shopify/ProductVariant/58085095440733",
+          "sku": "dc18rd3dts.shop",
+          "barcode": "8721516390004",
+          "ean": "8721516390004",
+          "quantity": 1,
+          "product_sale_price": 10.72,
+          "original_unit_price": 10.72,
+          "line_discount": 0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "order_number": "#3dts2145",
+      "date": "2027-01-01T12:44:20Z",
+      "channel_source": "bol",
+      "customer_country_code": "NL",
+      "customer_country": "Netherlands",
+      "shipping_paid_by_customer": 0,
+      "shipping_title": null,
+      "discount": 0,
+      "total_order_amount": 45,
+      "currency": "EUR",
+      "payment_status": "PAID",
+      "fulfillment_status": "UNFULFILLED",
+      "tags": [
+        "Bol",
+        "Bol-C000P6460M",
+        "judgeme_excluded"
+      ],
+      "landing_site": null,
+      "referring_site": null,
+      "referral_code": null,
+      "line_items": [
+        {
+          "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
+          "variant_id": "58085095440733",
+          "variant_gid": "gid://shopify/ProductVariant/58085095440733",
+          "sku": "dc18rd3dts.shop",
+          "barcode": "8721516390004",
+          "ean": "8721516390004",
+          "quantity": 2,
+          "product_sale_price": 22.5,
+          "original_unit_price": 22.5,
+          "line_discount": 0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "order_number": "#3dts2146",
+      "date": "2027-01-01T12:54:20Z",
+      "channel_source": "bol",
+      "customer_country_code": "NL",
+      "customer_country": "Netherlands",
+      "shipping_paid_by_customer": 0,
+      "shipping_title": null,
+      "discount": 0,
+      "total_order_amount": 23.5,
+      "currency": "EUR",
+      "payment_status": "PAID",
+      "fulfillment_status": "FULFILLED",
+      "tags": [
+        "Bol",
+        "Bol-C000P64KCM",
+        "judgeme_excluded"
+      ],
+      "landing_site": null,
+      "referring_site": null,
+      "referral_code": null,
+      "line_items": [
+        {
+          "product_name": "Wandhouder - geschikt voor Makita DC18RD Duo oplader - zwart",
+          "variant_id": "58085095440733",
+          "variant_gid": "gid://shopify/ProductVariant/58085095440733",
+          "sku": "dc18rd3dts.shop",
+          "barcode": "8721516390004",
+          "ean": "8721516390004",
+          "quantity": 1,
+          "product_sale_price": 23.5,
+          "original_unit_price": 23.5,
+          "line_discount": 0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "order_number": "#3dts2147",
+      "date": "2027-01-01T16:24:21Z",
       "channel_source": "bol",
       "customer_country_code": "NL",
       "customer_country": "Netherlands",
@@ -25,10 +197,10 @@
       "total_order_amount": 23.55,
       "currency": "EUR",
       "payment_status": "PAID",
-      "fulfillment_status": "UNFULFILLED",
+      "fulfillment_status": "FULFILLED",
       "tags": [
         "Bol",
-        "Bol-C000NNX4WX",
+        "Bol-C000P6CJ9L",
         "judgeme_excluded"
       ],
       "landing_site": null,
@@ -45,6 +217,76 @@
           "quantity": 1,
           "product_sale_price": 23.55,
           "original_unit_price": 23.55,
+          "line_discount": 0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "order_number": "#3dts2148",
+      "date": "2027-01-01T17:52:44Z",
+      "channel_source": "web",
+      "customer_country_code": "NL",
+      "customer_country": "Netherlands",
+      "shipping_paid_by_customer": 7.1,
+      "shipping_title": "Pakket",
+      "discount": 0,
+      "total_order_amount": 27,
+      "currency": "EUR",
+      "payment_status": "PAID",
+      "fulfillment_status": "UNFULFILLED",
+      "tags": [],
+      "landing_site": "https://3dts.shop/products/makita-lxt-opbergset-dc18rd-bundel",
+      "referring_site": "http://m.facebook.com/",
+      "referral_code": null,
+      "line_items": [
+        {
+          "product_name": "Wandhouder voor Makita DC18RC oplader",
+          "variant_id": "57512098234717",
+          "variant_gid": "gid://shopify/ProductVariant/57512098234717",
+          "sku": "dc18rc3dts.shop",
+          "barcode": "8721516390011",
+          "ean": "8721516390011",
+          "quantity": 2,
+          "product_sale_price": 9.95,
+          "original_unit_price": 9.95,
+          "line_discount": 0,
+          "currency": "EUR"
+        }
+      ]
+    },
+    {
+      "order_number": "#3dts2149",
+      "date": "2027-01-01T20:34:21Z",
+      "channel_source": "bol",
+      "customer_country_code": "NL",
+      "customer_country": "Netherlands",
+      "shipping_paid_by_customer": 0,
+      "shipping_title": null,
+      "discount": 0,
+      "total_order_amount": 24.5,
+      "currency": "EUR",
+      "payment_status": "PAID",
+      "fulfillment_status": "UNFULFILLED",
+      "tags": [
+        "Bol",
+        "Bol-C000P6LF02",
+        "judgeme_excluded"
+      ],
+      "landing_site": null,
+      "referring_site": null,
+      "referral_code": null,
+      "line_items": [
+        {
+          "product_name": "Wandhouder - geschikt voor Bosch 4A fietsoplader - zwart - BPC3400",
+          "variant_id": "58800397255005",
+          "variant_gid": "gid://shopify/ProductVariant/58800397255005",
+          "sku": "Bosch4a-3DTS",
+          "barcode": "8721516390257",
+          "ean": "8721516390257",
+          "quantity": 1,
+          "product_sale_price": 24.5,
+          "original_unit_price": 24.5,
           "line_discount": 0,
           "currency": "EUR"
         }
